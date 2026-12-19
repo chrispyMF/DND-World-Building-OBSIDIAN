@@ -286,4 +286,8 @@ The session ends with the characters going with either the Syndicate or the Varg
     
     - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
         
-    - **Lucius:** TBD.
+    - **Lucius:**
+        
+        - *Baylock ending:* the Baylocks say there's a sickness going around in Samudra.
+            
+        - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.

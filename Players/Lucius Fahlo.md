@@ -20,6 +20,7 @@ aliases: [Fahlo, Lucius]
 - **Outlook:** a man of faith who thinks devotion means little without action. He doesn't want to be a hero.
 
 ## DM threads
+- Pull toward [[Samudra]] after [[Session 0]]: if the party sides with the Baylocks, they say there's a sickness going around there; if with [[The Vargborn]], the Vargborn tell him the Baylocks harm and even kill innocent people there.
 - What became of Elian Voss and the Voss mining family? (Likely tied to [[Impact Mining]].)
 - Where is Lucius's family now, inside the Wall or out?
 - Why he left the Hand of the Divine, and whether it wants him back.
