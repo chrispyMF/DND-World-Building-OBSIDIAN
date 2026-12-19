@@ -130,6 +130,9 @@ This scene runs in parallel with group one at Cedric's camp: both happen at the 
 > [!quote] Read aloud
 > The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when he was interrupted.
 
+> [!quote] Read aloud (to Surelya)
+> Surelya, you've been standing in front of this desk for the better part of five minutes. Word around the fort is that the commander knows something about your son, and every time you ask, he insists that he does. Yet somehow the answer never quite arrives. You've been pressing him for it all the same, and haggling hard on the side, because if you're going to do this man's work, you mean to be paid in coin as well as in answers.
+
 - The side doors lead to storage and a bedroom. He doesn't need to be told; he can infer it.
     
 - He's found in his "office" at the front of his quarters. When the Wanderer enters, Holloway is sitting at a table with [[Surelya Dráagestew|Surelya]] standing in front of it, mid-conversation about information on her son.
