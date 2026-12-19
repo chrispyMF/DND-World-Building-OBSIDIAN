@@ -205,3 +205,13 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
         - The guards and commander say this because they simply don't have enough volunteers to protect the convoy, and they don't want to sacrifice their own men to do it.
             
 - The convoy sets off, with Surelya and the Wanderer marching alongside it.
+
+#### The Ambush
+
+The only combat encounter of the session. Both groups converge here while the convoy is on its route.
+
+- [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
+    
+- The players have to choose a side. Neither side is fully good, and neither is fully bad.
+    
+- If the players choose no side, they are all knocked out.
