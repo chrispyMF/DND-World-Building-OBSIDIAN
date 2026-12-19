@@ -210,6 +210,14 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
 
 The only combat encounter of the session. Both groups converge here while the convoy is on its route.
 
+> [!quote] Read aloud
+> The road winds down into a valley between two snow-capped mountains. On either side, the forest has closed in, dense tundra pine standing thick and dark against the white, so close that you can't see more than a few paces into it.
+
+- At some point, the Syndicate comes up and stops the convoy. The disguised members reveal themselves and give an ultimatum:
+    
+    - ***Baylocks*** "Either you join us, or we kill you."
+        
+
 - [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
     
 - The Vargborn are after the convoy because they know the Syndicate has been routinely intercepting the convoys for a long time.
