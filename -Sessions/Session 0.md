@@ -1,5 +1,8 @@
 #### Cedric's Camp of Vagrants
 
+> [!quote] Read aloud
+> You wake slowly, groggy, your head heavy, beneath a layer of animal pelts. Thin beams of chilly autumn morning light slip into the tent around you. From outside comes the sound of chatter, ordinary voices that now and then rise loud. Much closer, practically right beside you, someone is snoring. And there's a smell hanging in the air: something burning. It smells like burnt hair.
+
 It's a chilly autumn morning, light beams into a tent as the smell of burnt hair fills the air. A groggy eyed [[Nol Zerik]] awakens beneath a layer of animal pelts. As he rubs his eyes, he sees an odd humanoid, dark as night glaring at him from the corner of the tent. As he becomes fully conscious, Cedric enters his tent as the being disappears.
 
 Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the People." He was formerly a member of the [[Augustinian Military]], Cedric abandoned his post when he was ordered to slaughter anyone trying to leave [[Enderaal]].
@@ -20,13 +23,24 @@ Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the P
 - Edward is an extremely friendly and social person, often joking and taking situations very light heartedly.
     
 - He offers to talk very briefly with Nol but leaves after noticing the burning smell. Storming out demanding who decided to start cooking without him.
+        
+    - ***Edward*** "Oh no, why did they start cooking without me?" He's sad that whatever they're cooking is burnt.
     
 
 ##### Outside the Tent
 
-Stepping outside of the tent reveals beautiful snow covered plains lined sparsely with trees that have long since shed their leaves. The scenery gives way to a campfire set up in the middle of the campsite, roaring high in the cold morning. A spit with a boar on it lays across the top of the fire. Beside the fire sits three people: Edward Lau as well as a pair of elves, one male one female.
+> [!quote] Read aloud
+> You step out of the tent into the cold. Around you stretches a sparse forest, its trees few and far between, and a thin layer of snow covers the ground as more drifts lightly down. Directly in front of the tent's opening, in the middle of the camp, a campfire burns. Atop it, a wild boar has been impaled on a spit and is slowly being turned over the flames. The source of that burnt smell is now very clear.
+
+- The boar was presumably put on the fire by Elator and Nerira, who have no clue how to cook. Edward Lau is usually the camp cook, but he was asleep.
+
+Stepping outside of the tent reveals a beautiful, sparse forest, its snow covered ground lined with trees that have long since shed their leaves. The scenery gives way to a campfire set up in the middle of the campsite, roaring high in the cold morning. A spit with a boar on it lays across the top of the fire. Beside the fire sits four people: Edward Lau, a pair of elves, one male one female, and a quiet man in weathered clerical robes sitting a little apart from the others.
 
 Before the announcement from Cedric, Nol is given a brief time to prepare and talk to the other patrons of the camp.
+
+**[[Lucius Fahlo]] -** Lucius is a slim, fit human man (5'8") with blue eyes, black hair scattered with gray, and slowly graying facial hair. He wears weathered clerical robes partially covered by colorful garments from his travels, with a backpack and a modest blade at his side.
+
+- Lucius sits silently by the fire, minding his own business. He doesn't really know these people; he only just met them on the road.
 
 **[[Elator Vaelen]] -** Elator is a medium sized (for an elf) slender elven male with messy blonde hair, emanating a refined and elegant look. From his appearance alone it's easy to tell that he is more of a scholar than a fighter. Despite this, he wears an elegant leather jerkin with a rapier sheathed at his hip. Elator is the younger brother to [[Nerira Vaelen]] .
 
@@ -42,7 +56,277 @@ Before the announcement from Cedric, Nol is given a brief time to prepare and ta
             
     - He will never reveal any info about his sister's special powers or who is looking for them.
         
+        - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer.
+        
     - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
         
 
-**[[Nerira Vaelen]] -** Nerira shares many of the same characteristics with her brother, most prominently the refined, scholarly look. Unlike her brother however she has extremely blonde, almost ashen hair. She's donned in a light blue robe-like dress with a simple dagger sheathed at her waist
+**[[Nerira Vaelen]] -** Nerira shares many of the same characteristics with her brother, most prominently the refined, scholarly look. Unlike her brother however she has extremely blonde, almost ashen hair. She's donned in a light blue robe-like dress with a simple dagger sheathed at her waist.
+
+- Unlike her quiet, reserved brother, Nerira is more outspoken.
+    
+- She is still somewhat secretive about who she is and what her "condition" is.
+    
+    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Summoning]].
+    
+If Nol or Lucius chooses to speak to her:
+
+- ***Nerira*** (bright, direct, quick to smile) "Oh good, you're awake. Cedric was starting to worry he'd carried a corpse back to camp."
+    - To Lucius: "You've barely said a word since we met on the road. Either you're very wise or very tired."
+- If asked about herself:
+    - ***Nerira*** "Nerira. The quiet one is my brother, Elator. He's a scholar, not a fighter, so go easy on him. The last few years haven't been kind to him."
+    - "Some highwaymen got a little too friendly with us a while back. Cedric stepped in, and we've been with him ever since."
+- If asked where they're from or why they're in Enderaal:
+    - ***Nerira*** "Somewhere a good deal warmer than this, I promise you." (She deflects and changes the subject.)
+- If pressed about why they're on the run, or about her "condition":
+    - ***Nerira*** (her smile tightens) "Everyone in the Madlands is running from something. Let's leave it at that, shall we?"
+    - "I'm perfectly fine. Elator worries enough for the both of us."
+- If Nol mentions his dog tags, or she notices them:
+    - ***Nerira*** "Augustinian tags, and new ones. Cedric's very curious about you. Honestly? So am I."
+- Insight (DC 14): she's hiding something heavier than she lets on, and glances at Elator whenever the talk turns to why they're here.
+
+##### Cedric's Announcement
+
+Cedric gathers everyone around the fire for his "announcement."
+
+- The monthly supply convoy is coming through.
+    
+- Cedric hopes to intercept it and "aid" it, because he knows that many of these convoys, if not all of them, never make it to their intended destination.
+    
+- He tells them about the supplies the convoy carries, and that convoys rarely make it to their destination because they're often intercepted.
+    
+- He asks the group how they'd like to go about it. Two options:
+    
+    - **Sneaky:** hide in the bushes along the route, wait for the convoy to be intercepted, then jump in and help the guards.
+        
+    - **Head-on:** actively protect the convoy alongside the guards, acting as a scout unit that goes ahead of it.
+        
+- If the players refuse to go along with him (unlikely), Cedric can quietly remind them that he saved them and they owe him a favor. Keep this low-key.
+    
+- After a little time for talk and role play, the group heads out immediately.
+    
+- We next see this group when the convoy is being ambushed.
+
+#### Ironmouth Gate
+
+> [!quote] Read aloud
+> Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
+
+The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. The fort is home to a garrison of Augustinian soldiers.
+
+This scene runs in parallel with group one at Cedric's camp: both happen at the same time that morning. The two groups converge at one point while the convoy is making its way to its destination.
+
+**[[The Wanderer]] -** At some point in his journey, the Wanderer found a posted sheet saying the Augustinian Military is looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. He comes to the fort's guards in answer to it.
+
+- He shows the posting to two very well armored soldiers standing at the front gate with halberds. They're ready to strike him down, since he's a very mysterious figure, but they won't attack him on sight.
+    
+- The gate soldiers tell the Wanderer to go talk to the commander, [[Bertram Holloway|Commander Bertram Holloway]].
+    
+
+> [!quote] Read aloud
+> Inside the walls, the fort is busier than its gate. Most of the buildings are made of wood and look hastily put up. They aren't shabby, and they're clearly meant to be permanent homes, but they have the look of something raised in a rush. Across the yard, soldiers train: archers loose arrows into straw dummies, and pairs of swordsmen spar. Many more huddle around fires, trying to keep warm in the cold autumn air.
+
+- Once inside, he overhears talk of a "distraught" woman who came into town looking for information about someone's son.
+    
+    - The rumors going around the fort are a game of telephone: the soldiers have heard it inaccurately, and the talk is of "someone's son," not specifically hers.
+
+> [!quote] Read aloud
+> Finding the commander's quarters isn't hard. At the far end of the fort, closest to the Wall and farthest from the gate you came in through, stands a house-like building far more carefully built than anything around it. Smoke billows from its chimney and disappears into the falling snow.
+
+- If he asks, soldiers will happily point him to it.
+
+**[[Bertram Holloway|Commander Bertram Holloway]] -** The commander of [[Ironmouth Gate]]. A heavyset human man with brown hair.
+
+> [!quote] Read aloud
+> The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when he was interrupted.
+
+> [!quote] Read aloud (to Surelya)
+> Surelya, you've been standing in front of this desk for the better part of five minutes. Word around the fort is that the commander knows something about your son, and every time you ask, he insists that he does. Yet somehow the answer never quite arrives. You've been pressing him for it all the same, and haggling hard on the side, because if you're going to do this man's work, you mean to be paid in coin as well as in answers.
+
+- The side doors lead to storage and a bedroom. He doesn't need to be told; he can infer it.
+    
+- He's found in his "office" at the front of his quarters. When the Wanderer enters, Holloway is sitting at a table with [[Surelya Dráagestew|Surelya]] standing in front of it, mid-conversation about information on her son.
+    
+- Holloway claims he knows something, or has heard things, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard the convoy.
+    
+    - **DM only:** it's a lie. Holloway knows nothing; he just wants someone to do the work for basically free.
+
+The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd trader, wants to be paid in information as well as money; the Wanderer is most likely after the money. Holloway keeps glancing at his steaming plate. He wants them out of his sight as fast as possible, so he's very easy to persuade, and he'll lie freely to get them out of his office sooner.
+
+- ***Holloway*** (gruff, impatient, eyes on his food) "Another one. Let me guess, you saw the posting."
+    - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
+- If Surelya presses about her son:
+    - ***Holloway*** "I told you, I've heard things. A boy, traveling in strange company. The details you get when the job's done."
+    - (He's only repeating the fort's garbled rumor.)
+- If either of them haggles over pay or terms:
+    - Persuasion (DC 8): he agrees to whatever they ask, as long as it gets them out the door.
+    - ***Holloway*** "Fine, fine. Double, on delivery. You have my word." (His word is worth nothing.)
+    - Insight (DC 12): he's agreeing far too easily, and he isn't paying attention to what he's promising.
+- If the Wanderer leans in, unsettles him, or just won't stop smiling under the bandages:
+    - ***Holloway*** (shifting in his chair) "I don't care what's under the wraps, so long as it's pointed the other way when the trouble starts."
+- If asked about the other volunteers:
+    - ***Holloway*** "Volunteers, same as you. I didn't ask for their life stories."
+- If asked about the route or its dangers:
+    - ***Holloway*** "Bandits, mostly. Sometimes worse. Why do you think I'm paying you?"
+- To end the meeting, he picks up his fork and waves it at the door:
+    - ***Holloway*** "Now, if that's everything, the convoy's waiting on you. Shut the door on your way out. You're letting the heat out."
+
+- Surelya accepts Holloway's deal, and she and the Wanderer team up. They can talk to each other in the office or after they leave it, but eventually they make their way down to the convoy.
+
+**The Convoy -** The convoys aren't really guarded by guards. The military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
+
+- The guards who go with a convoy are usually volunteers, sometimes military soldiers.
+    
+- **DM only:** the volunteer squad moving with this convoy is secretly a group of [[The Baylock Syndicate]] members in disguise.
+
+> [!quote] Read aloud
+> The snow keeps falling steadily as a horse-drawn wagon appears from the other side of the Wall, filled to the brim with barrels and crates of supplies. Prisoners push it through, each wrapped in a single pelt that is nowhere near warm enough; they look half-dead from the cold. As the wagon rolls inside, the iron gate slams down behind it. Waiting to meet it is a group of volunteers looking to guard it, a mixed lot. Some of them look a good deal more trustworthy than others.
+
+- The prisoners are borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
+    
+- If they inspect the wagon, they find wheat, barley and other grains, loads of fresh meat, and medicinal herbs, among other supplies.
+    
+- **DM only:** every one of the volunteers around the wagon, trustworthy-looking or not, is a member of [[The Baylock Syndicate]].
+    
+- Group two has two options:
+    
+    - **Option 1:** simply protect the convoy as they were hired to, unaware that the disguised Baylocks are "protecting" it alongside them.
+        
+    - **Option 2:** unlocked by a Perception check (DC 15). They overhear some of the disguised Baylocks:
+        
+        - trying to recruit the prisoners into the Syndicate.
+            
+        - talking among themselves about their plan: the Syndicate will intercept the convoy, take the supplies back to [[Samudra]], and resell them at a markup to the people who need them, getting rich.
+            
+        - If they find out, they'll presumably consult the guards, and possibly the commander. The guards dismiss them and tell them to talk to the commander.
+            
+        - Holloway is nearly asleep after devouring his meal. His advice: "If they're as untrustworthy as you tell me, then follow behind at a distance, and if anything sketchy happens, intervene."
+            
+        - The guards and commander say this because they simply don't have enough volunteers to protect the convoy, and they don't want to sacrifice their own men to do it.
+            
+- The convoy sets off, with Surelya and the Wanderer marching alongside it.
+
+#### On the Road
+
+> [!quote] Read aloud
+> Behind you, the gate slams closed. Over the sound of it, you catch whispers from the soldiers on the other side.
+
+- Passive Perception 13: the whispers are the soldiers wondering why they even bother sending the supplies in, if they never make it.
+
+> [!quote] Read aloud
+> The road ahead isn't much of a road at all: a dirt path, edged here and there with stones. Snow lies thick on either side, broken only by stands of trees. Every so often a weathered sign points the way, and the convoy follows them toward Samudra. The volunteer guards amble along beside the wagon in no kind of formation, sloppy and unhurried, chatting among themselves as if they haven't a care in the world. They don't look like especially well trained fighters.
+
+- The path heads in the direction of [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
+
+#### The Ambush
+
+The only combat encounter of the session. Both groups converge here while the convoy is on its route.
+
+> [!quote] Read aloud
+> The road winds down into a valley between two snow-capped mountains. On either side, the forest has closed in, dense tundra pine standing thick and dark against the white, so close that you can't see more than a few paces into it.
+
+- At some point, more Baylocks ride up on horseback, casually strolling toward the convoy, and stop the cart.
+    
+    - ***[[Corwin Hale]]*** (the Baylock captain; smooth, casual) "All right, boys, here we are. Drop the act."
+        
+- The disguised guards reveal who they are and give an ultimatum:
+    
+    - ***Baylocks*** "Either you join us, or we kill you."
+        
+- Several of the prisoners agree to join them. The rest are killed.
+    
+- The Baylocks then stop the players and start questioning them. As the players stall for time, a war horn sounds in the distance.
+    
+    - ***Baylocks*** "Oh, shit!"
+    
+- By this point, group one (Nol, Lucius, Cedric, Edward and the Vaelens) is either still hiding or has already come out to help fight the Baylocks.
+    
+> [!quote] Read aloud
+> Riders crest the horizon: the Vargborn, charging in on horseback, with their berserkers sprinting close behind. As they bear down on the convoy, the horse pulling the cart panics, rearing and kicking wildly. The cart flips over, and supplies spill across the road. The leading rider, the Jarl, drives his spear clean through one of the Baylocks.
+
+- ***[[Halvard Ulfsson|Jarl Halvard]]*** "Filthy criminal scum!"
+    - He calls on the players to aid the Vargborn in this fight against the criminals.
+        
+- **Freeze time here.** Give the players time to decide who to fight for.
+    
+        
+
+- [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
+    
+- The Vargborn are after the convoy because they know the Syndicate has been routinely intercepting the convoys for a long time.
+    
+- They're out for both: stopping the Syndicate and taking the supplies. They aren't altruistic and won't hand the supplies out to the people they were meant for; they'll mostly keep them for themselves. It's essentially a turf war between two gangs.
+    
+- The players have to choose a side. Neither side is fully good, and neither is fully bad.
+    
+- Cedric, Edward, Elator and Nerira fight on whichever side the players pick. They recognize they can't take down both sides, so they need to pick one.
+    
+- The Vargborn don't know exactly where the convoy is. They only know roughly when it left, because it always leaves at the same time. They ride in on horseback just in time to intercept the interception.
+    
+- They wear a mix of leather, chain and metal-ish armor. They're basically bandits, though somewhat stronger ones.
+    
+    - Stat blocks: Thugs (called Toughs in the 2024 Monster Manual) as the rank and file, a Berserker or two as elites, and a Bandit Captain leading them. Quick reference (2024 / SRD 5.2):
+        
+        - **Tough** (CR 1/2): AC 12, HP 32 (5d8+10), Speed 30 ft. *Pack Tactics* (advantage when an ally is within 5 ft. of the target). Mace +4, 5 (1d6+2) bludgeoning. Heavy Crossbow +3, range 100/400, 6 (1d10+1) piercing. [aidedd](https://www.aidedd.org/monster/tough)
+            
+        - **Berserker** (CR 2): AC 13 (hide), HP 67 (9d8+27), Speed 30 ft. *Bloodied Frenzy* (while Bloodied, advantage on attacks and saves). Greataxe +5, 9 (1d12+3) slashing. [aidedd](https://www.aidedd.org/monster/berserker)
+            
+        - **Bandit Captain** (CR 2): AC 15, HP 52 (8d8+16), Speed 30 ft. Multiattack: two attacks, Scimitar +5, 6 (1d6+3) slashing, or Pistol +5, range 30/90, 8 (1d10+3) piercing. Reaction *Parry*: +2 AC against one melee hit. [aidedd](https://www.aidedd.org/monster/bandit-captain)
+            
+            - The 2024 Bandit Captain carries a pistol; swap it for a shortbow or throwing axes if firearms don't fit Enderaal.
+                
+        - **Riding Horse** (CR 1/4): AC 10, HP 13 (2d10+2), Speed 60 ft. Hooves +5, 8 (2d4+3) bludgeoning. [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
+        
+    - Most ride Riding Horses; some walk behind on foot.
+    
+- If the players choose no side, they are all knocked out.
+    
+- **Numbers (party starts at level 3):**
+    
+    - **Baylocks:** 10 Bandits, 2 Toughs, 1 Bandit Captain.
+        
+    - **Vargborn:** 6 Toughs (most mounted), 2 Berserkers, 1 Bandit Captain leading them.
+        
+    - Most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Toughs). Keep the leaders away from the players until the end.
+        
+    - No PC deaths this session; downed or unconscious is fine. Both sides knock people out rather than kill, the losing side retreats once its leader falls or half its fighters are down, and the NPCs drag downed players clear.
+    
+##### Aftermath
+
+After the fight, the leader of whichever faction they fought for approaches them and asks them to join the journey back: to the Vargborn's camp, or to [[Samudra]] with the Baylocks.
+
+The session ends with the characters going with either the Syndicate or the Vargborn. Either way, the plot leads into [[Samudra]]. The difference is the rewards for picking each side.
+
+- **The Baylock Syndicate** (led here by [[Corwin Hale]]): essentially runs Samudra and is a very big organization, so having them as an ally would be good.
+    
+    - The characters don't know this unless they make an Insight check while making their decision.
+        
+    - If the players side with the Syndicate, it offers them money, and they do get paid. But the Syndicate doesn't really see them as "members." It still doesn't trust them, and it will make them do some very morally questionable things.
+        
+- **The Vargborn:** a well-known tribe of warriors. They're friendly enough to people who aren't against them and willing to trade, and they're known as the protectors of the roads. They know a lot about the geography of the world, including where smaller settlements are located.
+    
+    - The players will probably help the Vargborn. If they do, the Vargborn leader, [[Halvard Ulfsson|Jarl Halvard Ulfsson]], senses something is off about [[Nol Zerik|Nol]]. He finds it odd that a soldier is out here, and during combat he probably saw Nol casting spells as a warlock.
+        
+    - Halvard offers Nol answers through the tribe's seer, [[Ragna|Ragna the Seer]]: a medium who can see visions, like a crystal ball.
+
+##### Next Session Prep
+
+**DM only.** Session 0 ends before Nol gets to talk to Ragna.
+
+- When they do talk, [[Ragna|Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
+    
+- If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
+    
+- **Reasons to go to [[Samudra]]:** each character should want to go there. Many of these carry over between the two endings.
+    
+    - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
+        
+    - **Lucius:**
+        
+        - *Baylock ending:* the Baylocks say there's a sickness going around in Samudra.
+            
+        - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
+        
+    - **The Wanderer** (Vargborn ending): if he questions the Jarl, Halvard is open to telling him how people are treated in Samudra and about the power at play there.
+        
+        - Alternatively, a History check (DC 12) lets him recall how Samudra is run now.

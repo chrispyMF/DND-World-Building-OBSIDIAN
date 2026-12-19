@@ -152,7 +152,7 @@ The three major cities are still around although significantly changed from what
 19. How do survivors get food, trade and defend themselves?
     
 
-Survivors theoretically get food from weekly supply crates sent in from the outside world. These crates are carried in convoys and are the source of the only life that goes into the zone. The convoys are manned by convicts and prisoners as once they go in, they don’t come back out. Convoys are often lost or robbed on their way to their destinations.
+Survivors theoretically get food from monthly supply crates sent in from the outside world. These crates are carried in convoys and are the source of the only life that goes into the zone. The convoys are manned by convicts and prisoners as once they go in, they don’t come back out. Convoys are often lost or robbed on their way to their destinations.
 
 20. What currency is used inside the wall? Is coin still worth anything there?
     
