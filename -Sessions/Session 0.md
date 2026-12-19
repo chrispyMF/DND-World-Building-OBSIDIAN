@@ -24,9 +24,13 @@ Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the P
 
 ##### Outside the Tent
 
-Stepping outside of the tent reveals beautiful snow covered plains lined sparsely with trees that have long since shed their leaves. The scenery gives way to a campfire set up in the middle of the campsite, roaring high in the cold morning. A spit with a boar on it lays across the top of the fire. Beside the fire sits three people: Edward Lau as well as a pair of elves, one male one female.
+Stepping outside of the tent reveals beautiful snow covered plains lined sparsely with trees that have long since shed their leaves. The scenery gives way to a campfire set up in the middle of the campsite, roaring high in the cold morning. A spit with a boar on it lays across the top of the fire. Beside the fire sits four people: Edward Lau, a pair of elves, one male one female, and a quiet man in weathered clerical robes sitting a little apart from the others.
 
 Before the announcement from Cedric, Nol is given a brief time to prepare and talk to the other patrons of the camp.
+
+**[[Lucius Fahlo]] -** Lucius is a slim, fit human man (5'8") with blue eyes, black hair scattered with gray, and slowly graying facial hair. He wears weathered clerical robes partially covered by colorful garments from his travels, with a backpack and a modest blade at his side.
+
+- Lucius sits silently by the fire, minding his own business. He doesn't really know these people; he only just met them on the road.
 
 **[[Elator Vaelen]] -** Elator is a medium sized (for an elf) slender elven male with messy blonde hair, emanating a refined and elegant look. From his appearance alone it's easy to tell that he is more of a scholar than a fighter. Despite this, he wears an elegant leather jerkin with a rapier sheathed at his hip. Elator is the younger brother to [[Nerira Vaelen]] .
 
