@@ -170,8 +170,10 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
 - **DM only:** the volunteer squad moving with this convoy is secretly a group of [[The Baylock Syndicate]] members in disguise.
 
 > [!quote] Read aloud
-> Down by the gate waits the convoy: a horse-drawn wagon filled to the brim with barrels and crates of supplies. Gathered around it is a group of volunteers, a mixed lot. Some of them look a good deal more trustworthy than others.
+> The snow keeps falling steadily as a horse-drawn wagon appears from the other side of the Wall, filled to the brim with barrels and crates of supplies. Prisoners push it through, each wrapped in a single pelt that is nowhere near warm enough; they look half-dead from the cold. As the wagon rolls inside, the iron gate slams down behind it. Waiting to meet it is a group of volunteers looking to guard it, a mixed lot. Some of them look a good deal more trustworthy than others.
 
+- The prisoners are borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
+    
 - If they inspect the wagon, they find wheat, barley and other grains, loads of fresh meat, and medicinal herbs, among other supplies.
     
 - **DM only:** every one of the volunteers around the wagon, trustworthy-looking or not, is a member of [[The Baylock Syndicate]].
