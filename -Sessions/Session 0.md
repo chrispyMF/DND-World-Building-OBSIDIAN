@@ -98,54 +98,52 @@ Cedric gathers everyone around the fire for his "announcement."
 
 [[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers.
 
-***[[The Wanderer]] – PC*** - At some point in his journey, the Wanderer found a posted sheet saying the Augustinian Military is looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. Flyer in hand, he comes to the fort, but not to sign up: he waits outside for the convoy, then stalks it.
+***[[Surelya Dráagestew]] – PC*** - Surelya found a posted sheet saying the [[Augustinian Military]] is looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. Alongside the flyer, someone in the Augustinian Military told her the commander of this fort knows something about a child. She comes to the fort's guards in answer to it.
+
+- **DM only:** the tip is a lie. They just wanted to recruit somebody gullible enough to fall for it.
+- **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
+    - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
+
+***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come to sign up. He waits outside the fort for the convoy, then stalks it.
 
 - His reason for stalking the convoy: TBD.
-- **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
 
 **---INSIDE THE FORT---**
-
-Surelya is already in the commander's office when her part starts. Use these descriptions if anyone looks around the fort.
 
 > [!quote] Read aloud
 > Inside the walls, the fort is busier than its gate. Most of the buildings are made of wood and look hastily put up. They aren't shabby, and they're clearly meant to be permanent homes, but they have the look of something raised in a rush. Across the yard, soldiers train: archers loose arrows into straw dummies, and pairs of swordsmen spar. Many more huddle around fires, trying to keep warm in the cold autumn air.
 
-- **Rumors** – around the fort there's talk of a "distraught" woman who came into town looking for information about someone's son.
-    - The rumors are a game of telephone: the soldiers have heard it inaccurately, and the talk is of "someone's son," not specifically hers.
 - **The Barracks** – where the soldiers sleep.
 - **The Commander's Quarters** – a separate, nicer building.
 
 > [!quote] Read aloud
 > Finding the commander's quarters isn't hard. At the far end of the fort, closest to the Wall and farthest from the gate you came in through, stands a house-like building far more carefully built than anything around it. Smoke billows from its chimney and disappears into the falling snow.
 
-- If asked, soldiers will happily point the way.
+- If she asks, soldiers will happily point her to it.
 
 **---THE COMMANDER'S OFFICE---**
 
 > [!quote] Read aloud
-> The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when he was interrupted.
+> The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when you interrupted.
 
-> [!quote] Read aloud (to Surelya)
-> Surelya, you've been standing in front of this desk for the better part of five minutes. Word around the fort is that the commander knows something about your son, and every time you ask, he insists that he does. Yet somehow the answer never quite arrives. You've been pressing him for it all the same, and haggling hard on the side, because if you're going to do this man's work, you mean to be paid in coin as well as in answers.
-
-- The side doors lead to storage and a bedroom. Nobody needs to be told; they can infer it.
+- The side doors lead to storage and a bedroom. She doesn't need to be told; she can infer it.
 
 ***[[Bertram Holloway|Commander Bertram Holloway]] – Human Garrison Commander*** (gruff, impatient, eyes on his food) - A heavyset human man with brown hair, sitting behind his desk in his throne-like chair.
 
 - The commander of [[Ironmouth Gate]].
-- He's mid-conversation with [[Surelya Dráagestew|Surelya]] about information on her son.
-- He claims he knows something, or has heard things, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard it.
+- He claims he knows something, or has heard things, about her child, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard it.
     - **DM only:** it's a lie. Holloway knows nothing; he just wants someone to do the work for basically free.
-- He wants them out of his sight as fast as possible so he can eat. He's very easy to persuade, and he'll lie freely to get them out of his office sooner.
+- He wants her out of his sight as fast as possible so he can eat. He's very easy to persuade, and he'll lie freely to get her out of his office sooner.
 
 Surelya, a shrewd trader, wants to be paid in information as well as money.
 
-- ***Holloway*** (gruff, impatient) "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
-- If Surelya presses about her son:
-    - ***Holloway*** "I told you, I've heard things. A boy, traveling in strange company. The details you get when the job's done."
-        - He's only repeating the fort's garbled rumor.
+- ***Holloway*** (gruff, impatient) "Another one. Let me guess, you saw the posting."
+    - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
+- If Surelya presses about her child:
+    - ***Holloway*** "I've heard things. A boy, traveling in strange company. The details you get when the job's done."
+        - He knows nothing; he's just playing along with the tip she was given.
 - If she haggles over pay or terms:
-    - *Persuasion (DC 8)*: he agrees to whatever they ask, as long as it gets them out the door.
+    - *Persuasion (DC 8)*: he agrees to whatever she asks, as long as it gets her out the door.
         - ***Holloway*** "Fine, fine. Double, on delivery. You have my word." (His word is worth nothing.)
     - *Insight (DC 12)*: he's agreeing far too easily, and he isn't paying attention to what he's promising.
 - If asked about the other volunteers:
