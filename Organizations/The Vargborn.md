@@ -8,7 +8,7 @@ They're out for both: stopping the Syndicate and taking the supplies. They aren'
 
 They ride horses and wear a mix of leather, chain and metal-ish armor. In a fight they're basically bandits, though somewhat stronger ones.
 
-They are led by [[Halvard Ulfsson|Jarl Halvard Ulfsson]]. The tribe has a völva, a seer or medium who can see visions, like a crystal ball.
+They are led by [[Halvard Ulfsson|Jarl Halvard Ulfsson]]. The tribe has a seer, a medium who can see visions, like a crystal ball.
 
 Neither the Vargborn nor the Baylocks are fully good or fully bad.
 
