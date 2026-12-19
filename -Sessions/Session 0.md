@@ -228,6 +228,10 @@ The only combat encounter of the session. Both groups converge here while the co
     
 - The Vargborn don't know exactly where the convoy is. They only know roughly when it left, because it always leaves at the same time. They ride in on horseback just in time to intercept the interception.
     
-- They wear a mix of leather, chain and metal-ish armor. They're basically bandits, though somewhat stronger ones (stat blocks TBD).
+- They wear a mix of leather, chain and metal-ish armor. They're basically bandits, though somewhat stronger ones.
+    
+    - Stat blocks: Thugs (called Toughs in the 2024 Monster Manual) as the rank and file, a Berserker or two as elites, and a Bandit Captain leading them. Numbers TBD.
+        
+    - Most ride Riding Horses; some walk behind on foot.
     
 - If the players choose no side, they are all knocked out.
