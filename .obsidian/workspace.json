@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "-Sessions/Session 0.md",
+                "file": "zUnorganized/Enderaal Background & Info.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Session 0"
+              "title": "Enderaal Background & Info"
             }
           }
         ]
@@ -237,8 +237,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "edfdad978ad8ed38",
+  "active": "0eb2d0589cf1fa9d",
   "lastOpenFiles": [
+    "-Sessions/Session 0.md",
+    "zUnorganized/Enderaal Background & Info.md",
     "zUnorganized/The Fall of House Leovald.md",
     "zUnorganized/The Baylock Syndicate.md",
     "zUnorganized/Tau'Quan.md",
@@ -264,7 +266,6 @@
     "Civilizations/Samudra.md",
     "Civilizations/Girand.md",
     "Civilizations/Augustinian Oligarchy.md",
-    "-Sessions/Session 0.md",
     "People",
     "Organizations",
     "History",
@@ -273,7 +274,6 @@
     "Civilizations",
     "-Sessions",
     "Untitled.base",
-    "Sessions/Session 4 - Truth Seekers/Session 4 Plan.md",
     "Sessions/Session 4 - Truth Seekers",
     "Manor2F.jpg",
     "Manor1F.jpg",
