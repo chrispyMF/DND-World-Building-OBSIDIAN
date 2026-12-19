@@ -234,6 +234,10 @@ The only combat encounter of the session. Both groups converge here while the co
     - ***Baylocks*** "Either you join us, or we kill you."
         
 - Several of the prisoners agree to join them. The rest are killed.
+    
+- The Baylocks then stop the players and start questioning them. As the players stall for time, a war horn sounds in the distance.
+    
+    - ***Baylocks*** "Oh, shit!"
         
 
 - [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
