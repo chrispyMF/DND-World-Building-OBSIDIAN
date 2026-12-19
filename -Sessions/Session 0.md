@@ -23,6 +23,8 @@ Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the P
 - Edward is an extremely friendly and social person, often joking and taking situations very light heartedly.
     
 - He offers to talk very briefly with Nol but leaves after noticing the burning smell. Storming out demanding who decided to start cooking without him.
+        
+    - ***Edward*** "Oh no, why did they start cooking without me?" He's sad that whatever they're cooking is burnt.
     
 
 ##### Outside the Tent
