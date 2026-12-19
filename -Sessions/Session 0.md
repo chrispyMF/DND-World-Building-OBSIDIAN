@@ -110,6 +110,10 @@ The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wa
     
 - The gate soldiers tell the Wanderer to go talk to the commander, [[Bertram Holloway|Commander Bertram Holloway]].
     
+
+> [!quote] Read aloud
+> Inside the walls, the fort is busier than its gate. Most of the buildings are made of wood and look hastily put up. They aren't shabby, and they're clearly meant to be permanent homes, but they have the look of something raised in a rush. Across the yard, soldiers train: archers loose arrows into straw dummies, and pairs of swordsmen spar. Many more huddle around fires, trying to keep warm in the cold autumn air.
+
 - Once inside, he overhears talk of a "distraught" woman who came into town looking for information about someone's son.
     
     - The rumors going around the fort are a game of telephone: the soldiers have heard it inaccurately, and the talk is of "someone's son," not specifically hers.

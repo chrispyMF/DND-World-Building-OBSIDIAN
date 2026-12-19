@@ -4,4 +4,6 @@ The fort is manned by soldiers of the [[Augustinian Military]], who live there. 
 
 The fort is surprisingly well constructed, almost a fortress, with walls of big stone blocks and a turret on each corner. Two heavily armored soldiers stand guard at the front gate.
 
+Inside, most buildings are hastily built wooden structures, but permanent residences rather than shabby shacks. Soldiers train in the yard (archers shooting at dummies, swordsmen sparring), and many huddle around fires to keep warm.
+
 First appears in [[Session 0]].
