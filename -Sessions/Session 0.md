@@ -1,5 +1,8 @@
 #### Cedric's Camp of Vagrants
 
+> [!quote] Read aloud
+> You wake slowly, groggy, your head heavy, beneath a layer of animal pelts. Thin beams of chilly autumn morning light slip into the tent around you. From outside comes the sound of chatter, ordinary voices that now and then rise loud. Much closer, practically right beside you, someone is snoring. And there's a smell hanging in the air: something burning. It smells like burnt hair.
+
 It's a chilly autumn morning, light beams into a tent as the smell of burnt hair fills the air. A groggy eyed [[Nol Zerik]] awakens beneath a layer of animal pelts. As he rubs his eyes, he sees an odd humanoid, dark as night glaring at him from the corner of the tent. As he becomes fully conscious, Cedric enters his tent as the being disappears.
 
 Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the People." He was formerly a member of the [[Augustinian Military]], Cedric abandoned his post when he was ordered to slaughter anyone trying to leave [[Enderaal]].
