@@ -34,7 +34,7 @@ Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the P
 
 - The boar was presumably put on the fire by Elator and Nerira, who have no clue how to cook. Edward Lau is usually the camp cook, but he was asleep.
 
-Stepping outside of the tent reveals beautiful snow covered plains lined sparsely with trees that have long since shed their leaves. The scenery gives way to a campfire set up in the middle of the campsite, roaring high in the cold morning. A spit with a boar on it lays across the top of the fire. Beside the fire sits four people: Edward Lau, a pair of elves, one male one female, and a quiet man in weathered clerical robes sitting a little apart from the others.
+Stepping outside of the tent reveals a beautiful, sparse forest, its snow covered ground lined with trees that have long since shed their leaves. The scenery gives way to a campfire set up in the middle of the campsite, roaring high in the cold morning. A spit with a boar on it lays across the top of the fire. Beside the fire sits four people: Edward Lau, a pair of elves, one male one female, and a quiet man in weathered clerical robes sitting a little apart from the others.
 
 Before the announcement from Cedric, Nol is given a brief time to prepare and talk to the other patrons of the camp.
 
