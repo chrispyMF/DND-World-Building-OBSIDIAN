@@ -161,10 +161,19 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
 - To end the meeting, he picks up his fork and waves it at the door:
     - ***Holloway*** "Now, if that's everything, the convoy's waiting on you. Shut the door on your way out. You're letting the heat out."
 
+- Surelya accepts Holloway's deal, and she and the Wanderer team up. They can talk to each other in the office or after they leave it, but eventually they make their way down to the convoy.
+
 **The Convoy -** The convoys aren't really guarded by guards. The military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
 
 - The guards who go with a convoy are usually volunteers, sometimes military soldiers.
     
 - **DM only:** the volunteer squad moving with this convoy is secretly a group of [[The Baylock Syndicate]] members in disguise.
 
-- Surelya accepts Holloway's deal. She and the Wanderer team up and set out with the convoy, marching alongside its volunteer guards.
+> [!quote] Read aloud
+> Down by the gate waits the convoy: a horse-drawn wagon filled to the brim with barrels and crates of supplies. Gathered around it is a group of volunteers, a mixed lot. Some of them look a good deal more trustworthy than others.
+
+- If they inspect the wagon, they find wheat, barley and other grains, loads of fresh meat, and medicinal herbs, among other supplies.
+    
+- **DM only:** every one of the volunteers around the wagon, trustworthy-looking or not, is a member of [[The Baylock Syndicate]].
+    
+- The convoy sets off, with Surelya and the Wanderer marching alongside it.
