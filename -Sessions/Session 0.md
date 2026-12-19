@@ -270,4 +270,4 @@ The session ends with the characters going with either the Syndicate or the Varg
     
     - The players will probably help the Vargborn. If they do, the Vargborn leader, [[Halvard Ulfsson|Jarl Halvard Ulfsson]], senses something is off about [[Nol Zerik|Nol]]. He finds it odd that a soldier is out here, and during combat he probably saw Nol casting spells as a warlock.
         
-    - Halvard offers Nol answers through the tribe's völva: a seer, or medium, who can see visions, like a crystal ball.
+    - Halvard offers Nol answers through the tribe's seer, [[Ragna|Ragna the Seer]]: a medium who can see visions, like a crystal ball.
