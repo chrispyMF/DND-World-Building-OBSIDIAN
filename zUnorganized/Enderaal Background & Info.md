@@ -29,9 +29,9 @@ It’s important to mention that the normal world is not inhabited by any otherw
 
 [[Vampires]] are the Madness equivalent of humans. Vampires have very similar traits to humans except they feed off of the life essence of other living things. Vampires much like humans are the apex predators of their world. Despite not being the physically strongest creatures in the madness, they have superior intelligence that allows them to manufacture advanced technology.
 
-Not much was known about The Madness prior to [[The Summoning]] 3 years ago. To this day not much is known about the actual cause of The Summoning. The Summoning was an event that took place in [[The Madlands|Madlands]]/[[Enderaal]] in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
+Not much was known about The Madness prior to [[The Rift]] 3 years ago. To this day not much is known about the actual cause of The Rift. The Rift was an event that took place in [[The Madlands|Madlands]]/[[Enderaal]] in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
 
-Powerful vampires known only as “lords” rapidly lead their malicious armies through the unprepared Madlands/Enderaal. While the vampires universally saw humans as their enemies, they also warred with each other for dominance and control over sections of land. Their intentions were not known to the human world until the [Kingdom name] successfully captured and interrogated a vampire lord for information. From this, humans gained the insight that the vampires purpose here was to cause a phenomenon known as [[The Convergence]]. While The Summoning was contained only to Madlands/Enderaal, The Convergence is speculated to be an event where reality and The Madness combine into one plane of existence.
+Powerful vampires known only as “lords” rapidly lead their malicious armies through the unprepared Madlands/Enderaal. While the vampires universally saw humans as their enemies, they also warred with each other for dominance and control over sections of land. Their intentions were not known to the human world until the [Kingdom name] successfully captured and interrogated a vampire lord for information. From this, humans gained the insight that the vampires purpose here was to cause a phenomenon known as [[The Convergence]]. While The Rift was contained only to Madlands/Enderaal, The Convergence is speculated to be an event where reality and The Madness combine into one plane of existence.
 
 Until now, [Kingdom Name] had set up a large [[The Great Eastern Wall|wall]] manned with a majority of the kingdom’s total army. The army has been instructed not to let anyone through regardless of status, beliefs, occupation, age, gender, etc. Anyone who tries to cross the wall is to be immediately executed. The reasoning for this is that vampires are able to blend in with humans, they not only appear very similar but are also able to shapeshift and take on other forms. Nobody is allowed in or out of Madlands/Enderaal. 
 
@@ -39,7 +39,7 @@ Until now, [Kingdom Name] had set up a large [[The Great Eastern Wall|wall]] man
 
 ## Magic and its rise to prominence:
 
-Magic never existed as a force of nature or anything in reality prior to [[The Summoning]]. As up to date human knowledge goes, magic and its users were created as a result of The Summoning. Scholars' main theory to explain the existence of magic is that The Madness is home to “spiritual entities,” featureless and figureless beings constructed of pure power. During the Summoning it is speculated that these beings were transferred from The Madness to reality, happening to appear in the exact location of a person in reality. This would then merge the person with the entity, causing the person to become imbued with magical powers. These special people became known as sorcerers. From the original sorcerers came an entire wave of devout students and disciples of them that vowed to study sorcerers and magic in order to try and communicate with entities. These disciples have seen moderate success with their studies, although are not able to channel raw magic quite like the original sorcerers. 
+Magic never existed as a force of nature or anything in reality prior to [[The Rift]]. As up to date human knowledge goes, magic and its users were created as a result of The Rift. Scholars' main theory to explain the existence of magic is that The Madness is home to “spiritual entities,” featureless and figureless beings constructed of pure power. During the Rift it is speculated that these beings were transferred from The Madness to reality, happening to appear in the exact location of a person in reality. This would then merge the person with the entity, causing the person to become imbued with magical powers. These special people became known as sorcerers. From the original sorcerers came an entire wave of devout students and disciples of them that vowed to study sorcerers and magic in order to try and communicate with entities. These disciples have seen moderate success with their studies, although are not able to channel raw magic quite like the original sorcerers. 
 
 Warlocks are an interestingly rare group of people. Being very secretive to their techniques, very few exist. It’s unknown whether it’s because groups of warlocks are very selective of their initiates or if the initiates simply die during the process. Either way most speculate the process to have something to do with spiritual entities.
 
@@ -67,9 +67,9 @@ The kingdom is called [[Augustinian Oligarchy|Augustine]] or the Augustinian Oli
 2. What do people call the region now: Enderaal, the Madlands, or both? Who uses which name?
     
 
-While the province is still formally known as [[Enderaal]], the layman term for it is [[The Madlands|the Madlands]]. Most have chosen to call it this because Enderaal was ground zero for [[The Summoning]] and is essentially the only province where the Madness appeared.
+While the province is still formally known as [[Enderaal]], the layman term for it is [[The Madlands|the Madlands]]. Most have chosen to call it this because Enderaal was ground zero for [[The Rift]] and is essentially the only province where the Madness appeared.
 
-3. What was Enderaal like before the Summoning? How many people lived there, what were the major cities, and what was daily life like?
+3. What was Enderaal like before the Rift? How many people lived there, what were the major cities, and what was daily life like?
     
 
 Enderaal was a very important and resourcefully rich province of Augustine. Enderaal was essentially under the control of a select few monopolies, each dealing in a distinct resource. Main exports were ore, fish, and salt. Each company owned a third of the province, constantly “fighting” for the seat in Augustine.
@@ -89,7 +89,7 @@ Three major cities below:
 5. Why are the player characters inside the wall?
     
 
-Many people were simply trapped inside the [[The Great Eastern Wall|wall]] when [[Augustinian Oligarchy|the Oligarchy]] gave the order to isolate [[Enderaal]] two years after [[The Summoning]]. These people range very widely in profession and social class. Other people inside the wall chose to illegally pass into Enderaal in search of wealth, fame, power, or knowledge. Many small time smugglers, gangs, criminals, and bandits crossed into Enderaal in hopes of staking claim over some of the now abandoned land. Other illegal guests include many mages and academics, hoping to gain an insight into The Madness, spiritual entities, or [[Vampires|vampires]].
+Many people were simply trapped inside the [[The Great Eastern Wall|wall]] when [[Augustinian Oligarchy|the Oligarchy]] gave the order to isolate [[Enderaal]] two years after [[The Rift]]. These people range very widely in profession and social class. Other people inside the wall chose to illegally pass into Enderaal in search of wealth, fame, power, or knowledge. Many small time smugglers, gangs, criminals, and bandits crossed into Enderaal in hopes of staking claim over some of the now abandoned land. Other illegal guests include many mages and academics, hoping to gain an insight into The Madness, spiritual entities, or [[Vampires|vampires]].
 
 6. Which races can players choose? Are there any that don't exist in this world?
     
@@ -116,7 +116,7 @@ Sorcerer, Wizard, Warlock - Explained earlier
 
 Blood Hunter - People who have undergone secret trials in order to artificially infuse them with force entities. Trials are not known to the public, most see them in a similar way to other mages. Blood Hunters are very rare as %99.9 of candidates die during the trials.
 
-Paladin, Cleric - More culty than a mainstream religion. All of them were devout believers of some kind of deity (varying greatly by region/culture). After the summoning, believers who were merged with spiritual entities gained their “divine” powers. It is unknown to people at this time why the effects of merges were so different on these people. Most consolidated under the banner of the Hand of the Divine. The Hand is the religion encompassing every “pagan” into a singular order. The Hand as an order is less focused on worshiping gods now as much as the “worship” those blessed with holy powers. They believe their clerics and paladins to be messengers or executors of various gods’ wills.
+Paladin, Cleric - More culty than a mainstream religion. All of them were devout believers of some kind of deity (varying greatly by region/culture). After the rift, believers who were merged with spiritual entities gained their “divine” powers. It is unknown to people at this time why the effects of merges were so different on these people. Most consolidated under the banner of the Hand of the Divine. The Hand is the religion encompassing every “pagan” into a singular order. The Hand as an order is less focused on worshiping gods now as much as the “worship” those blessed with holy powers. They believe their clerics and paladins to be messengers or executors of various gods’ wills.
 
 Druids/Monks - Even more culty than The Hand. Druids are very odd secretive circles that meet only at natural landmarks in the world. Each circle has its own rules and beliefs and circles barely interact with each other. However, they all have one thing in common, a respect for nature and the matter of both worlds. Most believe them to be weird or even crazy. They often believe that The Convergence is already upon the world and have discovered ways to “reach into the other side” and draw on spiritual powers of nature.
 
@@ -162,14 +162,14 @@ Coins are valued for the physical metal that they’re made out of. Iron coins a
 21. What is scarce, and what is valuable?
     
 
-There is a shortage of almost every major resource. A lot of food comes from fishing however, these fish are not like they used to be. [[The Summoning]] caused something to happen to the oceans of [[Enderaal]] at first but seemingly spread to the entire oceans after 3 years. The oceans and large bodies of water have become so feared that even the bravest monster slayers, whalers, or navy admirals dares sail out into open water. The ocean is home to beasts larger and more deadly than most could imagine.
+There is a shortage of almost every major resource. A lot of food comes from fishing however, these fish are not like they used to be. [[The Rift]] caused something to happen to the oceans of [[Enderaal]] at first but seemingly spread to the entire oceans after 3 years. The oceans and large bodies of water have become so feared that even the bravest monster slayers, whalers, or navy admirals dares sail out into open water. The ocean is home to beasts larger and more deadly than most could imagine.
 
 22. Where are the rifts? Are they still open, and can they move or be closed?
     
 
 It is unknown to people from the normal world how these rifts open, only the most powerful vampires know how to tear open rifts. The good thing for humans is that the rifts seem to be hard to open and don’t last long once they’re opened.
 
-23. Has the land itself changed since the Summoning? If so, how?
+23. Has the land itself changed since the Rift? If so, how?
     
 
 The land hasn’t changed very much apart from new buildings being constructed by either humans or vampires. Most of these built on the ruins of small towns.
@@ -224,7 +224,7 @@ The vampire lord that was captured by the kingdom gave up some information about
 34. What are the earlier recorded vampire appearances in history?
     
 
-Occasionally there were tales or legends about blood drinking humans who killed others and feasted on them. Most were thought to be stories but [[The Summoning]] has cast some doubt as to them being fake.
+Occasionally there were tales or legends about blood drinking humans who killed others and feasted on them. Most were thought to be stories but [[The Rift]] has cast some doubt as to them being fake.
 
 ### The Convergence
 
@@ -248,7 +248,7 @@ Unknown
 
 Hopefully
 
-40. What actually caused the Summoning?
+40. What actually caused the Rift?
     
 
 Speculated to have been a [[Vampires|vampire]] who gained enough power in reality to open a tear.
@@ -278,7 +278,7 @@ Varies depending on the warlock initiation. Could be death, could be a torturous
 45. How are mages treated inside the Madlands compared with the rest of the kingdom?
     
 
-Still feared but generally respected as most are there under the idea of stopping [[The Summoning|the summoning]] and convergence, thus allowing people to leave.
+Still feared but generally respected as most are there under the idea of stopping [[The Rift|the rift]] and convergence, thus allowing people to leave.
 
 46. Are there laws about using magic?
     
@@ -312,7 +312,7 @@ Most fear it, others see a land of opportunity that waits to be taken advantage 
 
 Neighboring provinces have chosen to agree with [[Augustinian Oligarchy|the oligarchy]]’s decision to isolate [[Enderaal]] from the rest of the world.
 
-52. What religions existed before the Summoning, and how have they changed since?
+52. What religions existed before the Rift, and how have they changed since?
     
 
 See class explanation.

@@ -50,7 +50,7 @@ Stepping outside of the tent reveals a beautiful, sparse forest, its snow covere
 - He openly reveals that he was a student and apprentice at [[Bramwell Academy]] in [[Girand]].
 - He reveals no more information unless persuaded:
     - DC 10 – He's currently on the run with his sister. They coincidentally fell in with Cedric Smith and Edward Lau after they were cornered by highwaymen while attempting to migrate to another settlement.
-    - DC 17 – The whole story of how he and his sister came to be on the run. Their parents are nobles from [[Aleon]], and their uncle currently holds the province's seat in the [[Augustinian Oligarchy|Augustinian Government]]. His family had very friendly relations with the [[Bramwell Family]] before [[The Summoning|the Summoning]], so he was offered a place at the prestigious Bramwell Academy in Girand. He and Nerira have been trapped in Enderaal since the Wall went up a year ago.
+    - DC 17 – The whole story of how he and his sister came to be on the run. Their parents are nobles from [[Aleon]], and their uncle currently holds the province's seat in the [[Augustinian Oligarchy|Augustinian Government]]. His family had very friendly relations with the [[Bramwell Family]] before [[The Rift|the Rift]], so he was offered a place at the prestigious Bramwell Academy in Girand. He and Nerira have been trapped in Enderaal since the Wall went up a year ago.
 - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
 - Will never reveal: anything about his sister's special powers, or who is looking for them.
     - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer.
@@ -59,7 +59,7 @@ Stepping outside of the tent reveals a beautiful, sparse forest, its snow covere
 
 - Unlike her quiet, reserved brother, she is more outspoken.
 - She is still somewhat secretive about who she is and what her "condition" is.
-    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Summoning]].
+    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Rift]].
 
 If Nol or Lucius chooses to speak to her:
 
