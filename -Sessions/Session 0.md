@@ -212,6 +212,8 @@ The only combat encounter of the session. Both groups converge here while the co
 
 - [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
     
+- The Vargborn are after the convoy because they know the Syndicate has been routinely intercepting the convoys for a long time.
+    
 - The players have to choose a side. Neither side is fully good, and neither is fully bad.
     
 - If the players choose no side, they are all knocked out.
