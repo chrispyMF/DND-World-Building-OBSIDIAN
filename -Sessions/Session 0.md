@@ -114,3 +114,5 @@ The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wa
 - The guards who go with a convoy are usually volunteers, sometimes military soldiers.
     
 - **DM only:** the volunteer squad moving with this convoy is secretly a group of [[The Baylock Syndicate]] members in disguise.
+
+- Surelya accepts Holloway's deal. She and the Wanderer team up and set out with the convoy, marching alongside its volunteer guards.
