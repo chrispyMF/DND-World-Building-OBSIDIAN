@@ -226,4 +226,8 @@ The only combat encounter of the session. Both groups converge here while the co
     
 - The players have to choose a side. Neither side is fully good, and neither is fully bad.
     
+- The Vargborn don't know exactly where the convoy is. They only know roughly when it left, because it always leaves at the same time. They ride in on horseback just in time to intercept the interception.
+    
+- They wear a mix of leather, chain and metal-ish armor. They're basically bandits, though somewhat stronger ones (stat blocks TBD).
+    
 - If the players choose no side, they are all knocked out.
