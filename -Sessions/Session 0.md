@@ -54,3 +54,5 @@ Before the announcement from Cedric, Nol is given a brief time to prepare and ta
 - Unlike her quiet, reserved brother, Nerira is more outspoken.
     
 - She is still somewhat secretive about who she is and what her "condition" is.
+    
+    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Summoning]].
