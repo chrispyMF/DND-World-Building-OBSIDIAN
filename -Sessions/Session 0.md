@@ -206,6 +206,13 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
             
 - The convoy sets off, with Surelya and the Wanderer marching alongside it.
 
+#### On the Road
+
+> [!quote] Read aloud
+> Behind you, the gate slams closed. Over the sound of it, you catch whispers from the soldiers on the other side.
+
+- Passive Perception 13: the whispers are the soldiers wondering why they even bother sending the supplies in, if they never make it.
+
 #### The Ambush
 
 The only combat encounter of the session. Both groups converge here while the convoy is on its route.
