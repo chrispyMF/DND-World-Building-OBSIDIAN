@@ -2,20 +2,20 @@
 
 It's a chilly autumn morning, light beams into a tent as the smell of burnt hair fills the air. A groggy eyed Nol Zerik awakens beneath a layer of animal pelts. As he rubs his eyes, he sees an odd humanoid, dark as night glaring at him from the corner of the tent. As he becomes fully conscious, Cedric enters his tent as the being disappears.
 
-Cedric whose full name is Cedric Smith is a self proclaimed "Knight of the People." He was formerly a member of the Augustinian Military, Cedric abandoned his post when he was ordered to slaughter anyone trying to leave Enderaal.
+Cedric whose full name is [[Cedric Smith]] is a self proclaimed "Knight of the People." He was formerly a member of the [[Augustinian Military]], Cedric abandoned his post when he was ordered to slaughter anyone trying to leave [[Enderaal]].
 
-**Cedric -** Two days ago, Cedric and his "crew" found Nol unconscious in the ruins of an old house. He chose to rescue Nol because Cedric feels an obligation to save those who can't save themselves. He's especially interested in Nol because he was wearing relatively new Augustinian dog tags when he found him.
+**[[Cedric Smith|Cedric]] -** Two days ago, Cedric and his "crew" found Nol unconscious in the ruins of an old house. He chose to rescue Nol because Cedric feels an obligation to save those who can't save themselves. He's especially interested in Nol because he was wearing relatively new Augustinian dog tags when he found him.
 
 - Cedric is extremely curious as to why Nol presumably abandoned his post and why he was wandering through old ruins alone
     
 - He is the leader of a group of survivors, deserters, and "bandits" who roam Enderaal in search of a better life after becoming disillusioned with the new "leadership" in the major cities
     
-    - Specifically referencing the city of Samudra, if questioned he talks about how an organization known as The Baylock Syndicate or more simply the Baylocks rose to power after The Fall of House Leovald and the downturn of Deep Blue Piscary
+    - Specifically referencing the city of [[Samudra]], if questioned he talks about how an organization known as [[The Baylock Syndicate]] or more simply the Baylocks rose to power after [[The Fall of House Leovald]] and the downturn of [[Deep Blue Piscary]]
         
-- After talking, Cedric wants Nol to meet him with the rest of the group outside for an "announcement." He then kicks the "bed" of Edward Lau who is the chef of Cedric's crew along with being a master of Tau'Quan.
+- After talking, Cedric wants Nol to meet him with the rest of the group outside for an "announcement." He then kicks the "bed" of [[Edward Lau]] who is the chef of Cedric's crew along with being a master of [[Tau'Quan]].
     
 
-**Edward Lau -** Edward is a large rotund human from the province of Jin'Torei, a medium sized region composed predominantly of mountain and jungle. Edward has been traveling with Cedric for over 5 years. He was arrived in Enderaal and subsequently became trapped when the Eastern wall finished construction.
+**[[Edward Lau]] -** Edward is a large rotund human from the province of [[Jin'Torei]], a medium sized region composed predominantly of mountain and jungle. Edward has been traveling with Cedric for over 5 years. He was arrived in Enderaal and subsequently became trapped when the [[The Great Eastern Wall|Eastern wall]] finished construction.
 
 - Edward is an extremely friendly and social person, often joking and taking situations very light heartedly.
     
@@ -28,21 +28,21 @@ Stepping outside of the tent reveals beautiful snow covered plains lined sparsel
 
 Before the announcement from Cedric, Nol is given a brief time to prepare and talk to the other patrons of the camp.
 
-**Elator Vaelen -** Elator is a medium sized (for an elf) slender elven male with messy blonde hair, emanating a refined and elegant look. From his appearance alone it's easy to tell that he is more of a scholar than a fighter. Despite this, he wears an elegant leather jerkin with a rapier sheathed at his hip. Elator is the younger brother to Nerira Vaelen .
+**[[Elator Vaelen]] -** Elator is a medium sized (for an elf) slender elven male with messy blonde hair, emanating a refined and elegant look. From his appearance alone it's easy to tell that he is more of a scholar than a fighter. Despite this, he wears an elegant leather jerkin with a rapier sheathed at his hip. Elator is the younger brother to [[Nerira Vaelen]] .
 
 - Elator isn't extremely social and is very refined in the way he speaks. He clearly out of his comfort zone being on the run with his sister.
     
-- Elator openly reveals that he was a student and apprentice at Bramwell Academy in Girand
+- Elator openly reveals that he was a student and apprentice at [[Bramwell Academy]] in [[Girand]]
     
     - Elator reveals no more information unless persuaded
         
         - DC 10 - He reveals that he's currently on the run with his sister and coincidently fell in with Cedric Smith and Edward Lau after him and his sister were cornered by highway men while attempting to migrate to another settlement
             
-        - DC 17 - He reveals the entire story of how him and his sister came to be on the run. Their parents are nobles from Aleon with their uncle currently holding the provinces seat in the Augustinian Government. His family had very friendly relations with the Bramwell Family prior to the Summoning. As such, he was given an offer to study at the prestigious Bramwell Academy in Girand. Him and Nerira have been trapped in Enderaal since the wall went up a year ago.
+        - DC 17 - He reveals the entire story of how him and his sister came to be on the run. Their parents are nobles from [[Aleon]] with their uncle currently holding the provinces seat in the [[Augustinian Oligarchy|Augustinian Government]]. His family had very friendly relations with the [[Bramwell Family]] prior to [[The Summoning|the Summoning]]. As such, he was given an offer to study at the prestigious Bramwell Academy in Girand. Him and Nerira have been trapped in Enderaal since the wall went up a year ago.
             
     - He will never reveal any info about his sister's special powers or who is looking for them.
         
     - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
         
 
-**Nerira Vaelen -** Nerira shares many of the same characteristics with her brother, most prominently the refined, scholarly look. Unlike her brother however she has extremely blonde, almost ashen hair. She's donned in a light blue robe-like dress with a simple dagger sheathed at her waist
+**[[Nerira Vaelen]] -** Nerira shares many of the same characteristics with her brother, most prominently the refined, scholarly look. Unlike her brother however she has extremely blonde, almost ashen hair. She's donned in a light blue robe-like dress with a simple dagger sheathed at her waist
