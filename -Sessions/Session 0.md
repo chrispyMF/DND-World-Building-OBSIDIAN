@@ -202,4 +202,6 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
             
         - Holloway is nearly asleep after devouring his meal. His advice: "If they're as untrustworthy as you tell me, then follow behind at a distance, and if anything sketchy happens, intervene."
             
+        - The guards and commander say this because they simply don't have enough volunteers to protect the convoy, and they don't want to sacrifice their own men to do it.
+            
 - The convoy sets off, with Surelya and the Wanderer marching alongside it.
