@@ -282,7 +282,7 @@ The session ends with the characters going with either the Syndicate or the Varg
     
 - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     
-- **Reasons to go to [[Samudra]]:** each character should want to go there. Surelya and the Wanderer already have reasons.
+- **Reasons to go to [[Samudra]]:** each character should want to go there. Many of these carry over between the two endings.
     
     - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
         
@@ -291,3 +291,7 @@ The session ends with the characters going with either the Syndicate or the Varg
         - *Baylock ending:* the Baylocks say there's a sickness going around in Samudra.
             
         - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
+        
+    - **The Wanderer** (Vargborn ending): if he questions the Jarl, Halvard is open to telling him how people are treated in Samudra and about the power at play there.
+        
+        - Alternatively, a History check (DC 12) lets him recall how Samudra is run now.

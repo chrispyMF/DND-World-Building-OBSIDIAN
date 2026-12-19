@@ -25,6 +25,7 @@ aliases: [Wanderer]
 - Fond of children
 
 ## DM threads
+- Pull toward [[Samudra]] after [[Session 0]] (Vargborn ending): [[Halvard Ulfsson|Jarl Halvard]] will tell him how people are treated there and who holds power, or a History check (DC 12) lets him recall it.
 - The player says the character is deliberately open for now and will grow as they learn more about Enderaal. Check in after the first session.
 - The player won't kill things unless it makes sense.
 - Its anti-hierarchy goal touches the city powers ([[The Baylock Syndicate]], [[Impact Mining]], [[Augustinian Oligarchy]]) and the vampire lords.
