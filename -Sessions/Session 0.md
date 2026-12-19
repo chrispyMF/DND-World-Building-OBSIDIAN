@@ -91,64 +91,62 @@ Cedric gathers everyone around the fire for his "announcement."
 
 ---
 
-**IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. The Military pays volunteers on delivery.*
+**IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. Surelya comes for the job; the Wanderer waits outside.*
 
-> [!quote] Read aloud
-> Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
+[[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers. The Military pays volunteers on delivery.
 
-[[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers.
+***[[Surelya Dráagestew]] – PC*** - Before the session, Surelya found a posted sheet saying the [[Augustinian Military]] was looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. Alongside the flyer, a soldier of the Augustinian Military told her that the commander of this fort knew something about a child. That's why she has come.
 
-***[[The Wanderer]] – PC*** - At some point in his journey, the Wanderer found a posted sheet saying the Augustinian Military is looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. He comes to the fort's guards in answer to it.
+- **DM only:** the tip was a lie. They just wanted to recruit somebody gullible enough to fall for it.
 
-- **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike him down, since he's a very mysterious figure, but they won't attack him on sight.
-    - When he shows them the posting, they tell him to go talk to the commander, Commander Bertram Holloway.
+> [!quote] Read aloud (to Surelya)
+> You trudge through the snow toward the fort, the flyer folded in your pocket. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
+
+- **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
+    - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
+
+***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come in to sign up. He waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, he stalks it.
+
+- His reason for being here: TBD.
 
 **---INSIDE THE FORT---**
 
 > [!quote] Read aloud
 > Inside the walls, the fort is busier than its gate. Most of the buildings are made of wood and look hastily put up. They aren't shabby, and they're clearly meant to be permanent homes, but they have the look of something raised in a rush. Across the yard, soldiers train: archers loose arrows into straw dummies, and pairs of swordsmen spar. Many more huddle around fires, trying to keep warm in the cold autumn air.
 
-- **Rumors** – he overhears talk of a "distraught" woman who came into town looking for information about someone's son.
-    - The rumors are a game of telephone: the soldiers have heard it inaccurately, and the talk is of "someone's son," not specifically hers.
 - **The Barracks** – where the soldiers sleep.
 - **The Commander's Quarters** – a separate, nicer building.
 
 > [!quote] Read aloud
 > Finding the commander's quarters isn't hard. At the far end of the fort, closest to the Wall and farthest from the gate you came in through, stands a house-like building far more carefully built than anything around it. Smoke billows from its chimney and disappears into the falling snow.
 
-- If he asks, soldiers will happily point him to it.
+- If she asks, soldiers will happily point her to it.
 
 **---THE COMMANDER'S OFFICE---**
 
 > [!quote] Read aloud
-> The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when he was interrupted.
+> The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when you interrupted.
 
-> [!quote] Read aloud (to Surelya)
-> Surelya, you've been standing in front of this desk for the better part of five minutes. Word around the fort is that the commander knows something about your son, and every time you ask, he insists that he does. Yet somehow the answer never quite arrives. You've been pressing him for it all the same, and haggling hard on the side, because if you're going to do this man's work, you mean to be paid in coin as well as in answers.
-
-- The side doors lead to storage and a bedroom. The Wanderer doesn't need to be told; he can infer it.
+- The side doors lead to storage and a bedroom. She doesn't need to be told; she can infer it.
 
 ***[[Bertram Holloway|Commander Bertram Holloway]] – Human Garrison Commander*** (gruff, impatient, eyes on his food) - A heavyset human man with brown hair, sitting behind his desk in his throne-like chair.
 
 - The commander of [[Ironmouth Gate]].
-- When the Wanderer enters, he's mid-conversation with [[Surelya Dráagestew|Surelya]] about information on her son.
-- He claims he knows something, or has heard things, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard it.
+- He claims he knows something, or has heard things, about her child, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard it.
     - **DM only:** it's a lie. Holloway knows nothing; he just wants someone to do the work for basically free.
-- He wants them out of his sight as fast as possible so he can eat. He's very easy to persuade, and he'll lie freely to get them out of his office sooner.
+- He wants her out of his sight as fast as possible so he can eat. He's very easy to persuade, and he'll lie freely to get her out of his office sooner.
 
-The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd trader, wants to be paid in information as well as money; the Wanderer is most likely after the money.
+Surelya, a shrewd trader, wants to be paid in information as well as money.
 
 - ***Holloway*** (gruff, impatient) "Another one. Let me guess, you saw the posting."
     - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
-- If Surelya presses about her son:
-    - ***Holloway*** "I told you, I've heard things. A boy, traveling in strange company. The details you get when the job's done."
-        - He's only repeating the fort's garbled rumor.
-- If either of them haggles over pay or terms:
-    - *Persuasion (DC 8)*: he agrees to whatever they ask, as long as it gets them out the door.
+- If Surelya presses about her child:
+    - ***Holloway*** "I've heard things. A child, traveling in strange company. The details you get when the job's done."
+        - He knows nothing; he's just playing along with the tip she was given.
+- If she haggles over pay or terms:
+    - *Persuasion (DC 8)*: he agrees to whatever she asks, as long as it gets her out the door.
         - ***Holloway*** "Fine, fine. Double, on delivery. You have my word." (His word is worth nothing.)
     - *Insight (DC 12)*: he's agreeing far too easily, and he isn't paying attention to what he's promising.
-- If the Wanderer leans in, unsettles him, or just won't stop smiling under the bandages:
-    - ***Holloway*** (shifting in his chair) "I don't care what's under the wraps, so long as it's pointed the other way when the trouble starts."
 - If asked about the other volunteers:
     - ***Holloway*** "Volunteers, same as you. I didn't ask for their life stories."
 - If asked about the route or its dangers:
@@ -156,7 +154,7 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
 - To end the meeting, he picks up his fork and waves it at the door:
     - ***Holloway*** "Now, if that's everything, the convoy's waiting on you. Shut the door on your way out. You're letting the heat out."
 
-Surelya accepts Holloway's deal, and she and the Wanderer team up. They can talk to each other in the office or after they leave it, but eventually they make their way down to the convoy.
+Surelya accepts Holloway's deal and makes her way down to the convoy.
 
 **THE CONVOY.** - *Paid on delivery. Prisoners push it in; they never come back out.*
 
@@ -170,18 +168,18 @@ Surelya accepts Holloway's deal, and she and the Wanderer team up. They can talk
 - **The Volunteers** – the guards who go with a convoy are usually volunteers, sometimes military soldiers.
     - **DM only:** every one of the volunteers with this convoy, trustworthy-looking or not, is a member of [[The Baylock Syndicate]] in disguise.
 
-Group two has two options:
+Group two's options:
 
-- **Option 1** – simply protect the convoy as they were hired to, unaware that the disguised Baylocks are "protecting" it alongside them.
+- **Option 1** – Surelya simply protects the convoy as she was hired to, unaware that the disguised Baylocks are "protecting" it alongside them.
 - **Option 2** – unlocked by overhearing the disguised Baylocks.
-    - *Perception (DC 15)*: they overhear some of the volunteers:
+    - *Perception (DC 15)*: Surelya (or the Wanderer, while stalking) overhears some of the volunteers:
         - trying to recruit the prisoners into the Syndicate.
         - talking among themselves about their plan: the Syndicate will intercept the convoy, take the supplies back to [[Samudra]], and resell them at a markup to the people who need them, getting rich.
     - If they find out, they'll presumably consult the guards, and possibly the commander. The guards dismiss them and tell them to talk to the commander.
     - ***Holloway*** (nearly asleep after devouring his meal) "If they're as untrustworthy as you tell me, then follow behind at a distance, and if anything sketchy happens, intervene."
         - They say this because they simply don't have enough volunteers to protect the convoy, and they don't want to sacrifice their own men to do it.
 
-The convoy sets off, with Surelya and the Wanderer marching alongside it.
+The convoy sets off, with Surelya marching alongside it and the Wanderer stalking it from a distance.
 
 **ON THE ROAD.**
 
