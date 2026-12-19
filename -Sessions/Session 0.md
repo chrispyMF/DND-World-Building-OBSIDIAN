@@ -90,3 +90,5 @@ Cedric gathers everyone around the fire for his "announcement."
 #### Ironmouth Gate
 
 The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. The fort is home to a garrison of Augustinian soldiers.
+
+**[[The Wanderer]] -** At some point in his journey, the Wanderer found a posted sheet saying the Augustinian Military is looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. He comes to the fort's guards in answer to it.
