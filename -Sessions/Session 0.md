@@ -198,4 +198,8 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
             
         - talking among themselves about their plan: the Syndicate will intercept the convoy, take the supplies back to [[Samudra]], and resell them at a markup to the people who need them, getting rich.
             
+        - If they find out, they'll presumably consult the guards, and possibly the commander. The guards dismiss them and tell them to talk to the commander.
+            
+        - Holloway is nearly asleep after devouring his meal. His advice: "If they're as untrustworthy as you tell me, then follow behind at a distance, and if anything sketchy happens, intervene."
+            
 - The convoy sets off, with Surelya and the Wanderer marching alongside it.
