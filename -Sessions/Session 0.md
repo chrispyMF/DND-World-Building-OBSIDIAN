@@ -46,6 +46,8 @@ Before the announcement from Cedric, Nol is given a brief time to prepare and ta
             
     - He will never reveal any info about his sister's special powers or who is looking for them.
         
+        - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer.
+        
     - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
         
 
@@ -62,7 +64,7 @@ If Nol or Lucius chooses to speak to her:
 - ***Nerira*** (bright, direct, quick to smile) "Oh good, you're awake. Cedric was starting to worry he'd carried a corpse back to camp."
     - To Lucius: "You've barely said a word since we met on the road. Either you're very wise or very tired."
 - If asked about herself:
-    - ***Nerira*** "Nerira. The brooding one is my brother, Elator. Don't take it personally, he broods at everyone."
+    - ***Nerira*** "Nerira. The quiet one is my brother, Elator. He's a scholar, not a fighter, so go easy on him. The last few years haven't been kind to him."
     - "Some highwaymen got a little too friendly with us a while back. Cedric stepped in, and we've been with him ever since."
 - If asked where they're from or why they're in Enderaal:
     - ***Nerira*** "Somewhere a good deal warmer than this, I promise you." (She deflects and changes the subject.)
