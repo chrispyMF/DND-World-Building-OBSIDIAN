@@ -271,3 +271,11 @@ The session ends with the characters going with either the Syndicate or the Varg
     - The players will probably help the Vargborn. If they do, the Vargborn leader, [[Halvard Ulfsson|Jarl Halvard Ulfsson]], senses something is off about [[Nol Zerik|Nol]]. He finds it odd that a soldier is out here, and during combat he probably saw Nol casting spells as a warlock.
         
     - Halvard offers Nol answers through the tribe's seer, [[Ragna|Ragna the Seer]]: a medium who can see visions, like a crystal ball.
+
+##### Next Session Prep
+
+**DM only.** Session 0 ends before Nol gets to talk to Ragna.
+
+- When they do talk, [[Ragna|Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
+    
+- If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
