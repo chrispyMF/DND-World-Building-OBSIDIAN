@@ -232,7 +232,7 @@ The only combat encounter of the session. Both groups converge here while the co
     
 - They wear a mix of leather, chain and metal-ish armor. They're basically bandits, though somewhat stronger ones.
     
-    - Stat blocks: Thugs (called Toughs in the 2024 Monster Manual) as the rank and file, a Berserker or two as elites, and a Bandit Captain leading them. Numbers TBD. Quick reference (2024 / SRD 5.2):
+    - Stat blocks: Thugs (called Toughs in the 2024 Monster Manual) as the rank and file, a Berserker or two as elites, and a Bandit Captain leading them. Quick reference (2024 / SRD 5.2):
         
         - **Tough** (CR 1/2): AC 12, HP 32 (5d8+10), Speed 30 ft. *Pack Tactics* (advantage when an ally is within 5 ft. of the target). Mace +4, 5 (1d6+2) bludgeoning. Heavy Crossbow +3, range 100/400, 6 (1d10+1) piercing. [aidedd](https://www.aidedd.org/monster/tough)
             
@@ -247,6 +247,16 @@ The only combat encounter of the session. Both groups converge here while the co
     - Most ride Riding Horses; some walk behind on foot.
     
 - If the players choose no side, they are all knocked out.
+    
+- **Numbers (party starts at level 3):**
+    
+    - **Baylocks:** 10 Bandits, 2 Toughs, 1 Bandit Captain.
+        
+    - **Vargborn:** 6 Toughs (most mounted), 2 Berserkers, 1 Bandit Captain leading them.
+        
+    - Most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Toughs). Keep the leaders away from the players until the end.
+        
+    - No PC deaths this session; downed or unconscious is fine. Both sides knock people out rather than kill, the losing side retreats once its leader falls or half its fighters are down, and the NPCs drag downed players clear.
     
 ##### Aftermath
 
