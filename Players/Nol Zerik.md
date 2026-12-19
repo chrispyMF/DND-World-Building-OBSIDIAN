@@ -11,6 +11,7 @@ player:
 - **Background:** soldier of the [[Augustinian Military]], posted to [[The Great Eastern Wall|the Wall]].
 - **Why he's inside:** a drunk at a bar talked about the riches to be found inside the Wall. Nol spent all his coin to get smuggled in by **Asra Dolus**, a smuggler. He also wants to help the people he had to ignore as a guard.
 - **The pendant:** in the last house of an abandoned border town he found a pendant shaped like a sword, black as glass and warm as skin. Touching it gave him visions from the Madness, a sudden knowledge of magic, and an urge to go *toward* the Madness. Then he blacked out.
+- **Class:** Warlock.
 - **Patron:** the visions come from a patron in the Madness. Nol doesn't know who or what it is, or what it wants.
 - **Rescued by:** [[Cedric Smith]], who found him unconscious in ruins still wearing his Augustinian dog tags (see [[Session 0]]).
 - **Goal right now:** he needs money, so he's looking for work.
