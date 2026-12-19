@@ -230,7 +230,17 @@ The only combat encounter of the session. Both groups converge here while the co
     
 - They wear a mix of leather, chain and metal-ish armor. They're basically bandits, though somewhat stronger ones.
     
-    - Stat blocks: Thugs (called Toughs in the 2024 Monster Manual) as the rank and file, a Berserker or two as elites, and a Bandit Captain leading them. Numbers TBD.
+    - Stat blocks: Thugs (called Toughs in the 2024 Monster Manual) as the rank and file, a Berserker or two as elites, and a Bandit Captain leading them. Numbers TBD. Quick reference (2024 / SRD 5.2):
+        
+        - **Tough** (CR 1/2): AC 12, HP 32 (5d8+10), Speed 30 ft. *Pack Tactics* (advantage when an ally is within 5 ft. of the target). Mace +4, 5 (1d6+2) bludgeoning. Heavy Crossbow +3, range 100/400, 6 (1d10+1) piercing. [aidedd](https://www.aidedd.org/monster/tough)
+            
+        - **Berserker** (CR 2): AC 13 (hide), HP 67 (9d8+27), Speed 30 ft. *Bloodied Frenzy* (while Bloodied, advantage on attacks and saves). Greataxe +5, 9 (1d12+3) slashing. [aidedd](https://www.aidedd.org/monster/berserker)
+            
+        - **Bandit Captain** (CR 2): AC 15, HP 52 (8d8+16), Speed 30 ft. Multiattack: two attacks, Scimitar +5, 6 (1d6+3) slashing, or Pistol +5, range 30/90, 8 (1d10+3) piercing. Reaction *Parry*: +2 AC against one melee hit. [aidedd](https://www.aidedd.org/monster/bandit-captain)
+            
+            - The 2024 Bandit Captain carries a pistol; swap it for a shortbow or throwing axes if firearms don't fit Enderaal.
+                
+        - **Riding Horse** (CR 1/4): AC 10, HP 13 (2d10+2), Speed 60 ft. Hooves +5, 8 (2d4+3) bludgeoning. [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
         
     - Most ride Riding Horses; some walk behind on foot.
     
