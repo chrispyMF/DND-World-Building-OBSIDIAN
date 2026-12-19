@@ -247,3 +247,13 @@ The only combat encounter of the session. Both groups converge here while the co
     - Most ride Riding Horses; some walk behind on foot.
     
 - If the players choose no side, they are all knocked out.
+    
+##### Aftermath
+
+The session ends with the characters going with either the Syndicate or the Vargborn. Either way, the plot leads into [[Samudra]]. The difference is the rewards for picking each side.
+
+- **The Baylock Syndicate:** essentially runs Samudra and is a very big organization, so having them as an ally would be good.
+    
+    - The characters don't know this unless they make an Insight check while making their decision.
+        
+- **The Vargborn:** a well-known tribe of warriors. They're friendly enough to people who aren't against them and willing to trade, and they're known as the protectors of the roads. They know a lot about the geography of the world, including where smaller settlements are located.
