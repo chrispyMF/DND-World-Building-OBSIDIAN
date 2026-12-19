@@ -188,4 +188,14 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
     
 - **DM only:** every one of the volunteers around the wagon, trustworthy-looking or not, is a member of [[The Baylock Syndicate]].
     
+- Group two has two options:
+    
+    - **Option 1:** simply protect the convoy as they were hired to, unaware that the disguised Baylocks are "protecting" it alongside them.
+        
+    - **Option 2:** unlocked by a Perception check (DC 15). They overhear some of the disguised Baylocks:
+        
+        - trying to recruit the prisoners into the Syndicate.
+            
+        - talking among themselves about their plan: the Syndicate will intercept the convoy, take the supplies back to [[Samudra]], and resell them at a markup to the people who need them, getting rich.
+            
 - The convoy sets off, with Surelya and the Wanderer marching alongside it.

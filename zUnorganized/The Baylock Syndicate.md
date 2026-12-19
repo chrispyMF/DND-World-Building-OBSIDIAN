@@ -1,3 +1,4 @@
 The Baylock Syndicate, or more simply the Baylocks, rose to power in [[Samudra]] after [[The Fall of House Leovald]] and the downturn of [[Deep Blue Piscary]].
 
 - **DM only:** in [[Session 0]], the volunteer squad guarding the monthly supply convoy from [[Ironmouth Gate]] is secretly made up of Baylock members in disguise. The convoy is fought over by the Baylocks and a nomadic tribe.
+- **DM only:** their plan is to intercept the convoy, take the supplies back to [[Samudra]], and resell them at a markup to the people who need them. The disguised members also try to recruit the convoy's prisoners into the Syndicate.
