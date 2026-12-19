@@ -102,3 +102,9 @@ The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wa
     - The rumors going around the fort are a game of telephone: the soldiers have heard it inaccurately, and the talk is of "someone's son," not specifically hers.
 
 **[[Bertram Holloway|Commander Bertram Holloway]] -** The commander of [[Ironmouth Gate]]. A heavyset human man with brown hair.
+
+- He's found in his "office" in the barracks. When the Wanderer enters, Holloway is sitting at a table with [[Surelya Dráagestew|Surelya]] standing in front of it, mid-conversation about information on her son.
+    
+- Holloway claims he knows something, or has heard things, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard the convoy.
+    
+    - **DM only:** it's a lie. Holloway knows nothing; he just wants someone to do the work for basically free.
