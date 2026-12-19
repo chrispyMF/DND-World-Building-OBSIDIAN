@@ -225,9 +225,15 @@ The only combat encounter of the session. Both groups converge here while the co
 > [!quote] Read aloud
 > The road winds down into a valley between two snow-capped mountains. On either side, the forest has closed in, dense tundra pine standing thick and dark against the white, so close that you can't see more than a few paces into it.
 
-- At some point, the Syndicate comes up and stops the convoy. The disguised members reveal themselves and give an ultimatum:
+- At some point, more Baylocks ride up on horseback, casually strolling toward the convoy, and stop the cart.
+    
+    - ***Baylock rider*** "All right, boys, here we are. Drop the act."
+        
+- The disguised guards reveal who they are and give an ultimatum:
     
     - ***Baylocks*** "Either you join us, or we kill you."
+        
+- Several of the prisoners agree to join them. The rest are killed.
         
 
 - [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
