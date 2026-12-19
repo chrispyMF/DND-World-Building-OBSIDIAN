@@ -1,0 +1,288 @@
+{
+  "main": {
+    "id": "c56cd1c9da1ff494",
+    "type": "split",
+    "children": [
+      {
+        "id": "7eb39e37f3215141",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "edfdad978ad8ed38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "-Sessions/Session 0.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Session 0"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bd7c4d1b413ec2b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "1464e30e391dfeba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0eb2d0589cf1fa9d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "29cb63f28b81951b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "60ec1bc9cc723f06",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "872769d2854adf0c",
+    "type": "split",
+    "children": [
+      {
+        "id": "57d1e82782521e60",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1770f25ac400e829",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_7bf90a3a789a",
+                "ephemeral": {
+                  "viewing": null,
+                  "viewState": 0,
+                  "displaying": {
+                    "day": 15,
+                    "month": 2,
+                    "year": 1277
+                  },
+                  "displayDayNumber": true,
+                  "displaySeasonColors": false,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true
+                },
+                "id": "ID_3bcbe80aaa2a"
+              },
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "6a5bb299acee1911",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Sessions/Session 1 - Chapter 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Session 1 - Chapter 1"
+            }
+          },
+          {
+            "id": "e619480a3245caa3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Sessions/Session 1 - Chapter 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Session 1 - Chapter 1"
+            }
+          },
+          {
+            "id": "0b0a2757e0831e08",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bc2c32629e764481",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Sessions/Session 1 - Chapter 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Session 1 - Chapter 1"
+            }
+          },
+          {
+            "id": "d989a5621c7d99ad",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_5aa8b97ac838",
+                "ephemeral": {
+                  "viewState": 1,
+                  "displaying": {
+                    "day": 1,
+                    "month": 11,
+                    "year": 1276
+                  },
+                  "displayDayNumber": false,
+                  "displaySeasonColors": true,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true
+                },
+                "id": "ID_1bda2ba83908"
+              },
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
+            }
+          },
+          {
+            "id": "00d5618f2857d78c",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "publish:Publish changes...": false,
+      "calendarium:Open Calendarium": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "edfdad978ad8ed38",
+  "lastOpenFiles": [
+    "zUnorganized/The Fall of House Leovald.md",
+    "zUnorganized/The Baylock Syndicate.md",
+    "zUnorganized/Tau'Quan.md",
+    "zUnorganized/Nerira Vaelen.md",
+    "zUnorganized/Jin'Torei.md",
+    "zUnorganized/Elator Vaelen.md",
+    "zUnorganized/Edward Lau.md",
+    "zUnorganized/Bramwell Family.md",
+    "zUnorganized/Bramwell Academy.md",
+    "zUnorganized/Aleon.md",
+    "People/Cedric Smith.md",
+    "zUnorganized",
+    "Organizations/Augustinian Military.md",
+    "Organizations/Flatbed Harvesting.md",
+    "Organizations/Deep Blue Piscary.md",
+    "Organizations/Impact Mining.md",
+    "History/The Summoning.md",
+    "Geography/The Madlands.md",
+    "Geography/The Great Eastern Wall.md",
+    "Geography/Enderaal.md",
+    "Creatures & Beings/Vampires.md",
+    "Civilizations/Solyan.md",
+    "Civilizations/Samudra.md",
+    "Civilizations/Girand.md",
+    "Civilizations/Augustinian Oligarchy.md",
+    "-Sessions/Session 0.md",
+    "People",
+    "Organizations",
+    "History",
+    "Geography",
+    "Creatures & Beings",
+    "Civilizations",
+    "-Sessions",
+    "Untitled.base",
+    "Sessions/Session 4 - Truth Seekers/Session 4 Plan.md",
+    "Sessions/Session 4 - Truth Seekers",
+    "Manor2F.jpg",
+    "Manor1F.jpg",
+    "ManorFull.jpg",
+    "tree_dungeon.png",
+    "liraelsRest.png",
+    "Ironpine.png",
+    "caelinorChronicles.png",
+    "map4kGOOD.jpg",
+    "spear.png"
+  ]
+}

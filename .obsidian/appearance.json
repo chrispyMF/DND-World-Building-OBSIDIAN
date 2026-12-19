@@ -1,0 +1,8 @@
+{
+  "cssTheme": "ITS Theme",
+  "accentColor": "#863738",
+  "enabledCssSnippets": [
+    "imgAlign"
+  ],
+  "showRibbon": true
+}
