@@ -120,6 +120,11 @@ This scene runs in parallel with group one at Cedric's camp: both happen at the 
     
     - The rumors going around the fort are a game of telephone: the soldiers have heard it inaccurately, and the talk is of "someone's son," not specifically hers.
 
+> [!quote] Read aloud
+> Finding the commander's quarters isn't hard. At the far end of the fort, closest to the Wall and farthest from the gate you came in through, stands a house-like building far more carefully built than anything around it. Smoke billows from its chimney and disappears into the falling snow.
+
+- If he asks, soldiers will happily point him to it.
+
 **[[Bertram Holloway|Commander Bertram Holloway]] -** The commander of [[Ironmouth Gate]]. A heavyset human man with brown hair.
 
 - He's found in his "office" in the barracks. When the Wanderer enters, Holloway is sitting at a table with [[Surelya Dráagestew|Surelya]] standing in front of it, mid-conversation about information on her son.
