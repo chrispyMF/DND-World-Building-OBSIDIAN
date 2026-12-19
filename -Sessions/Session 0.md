@@ -93,8 +93,8 @@ Cedric gathers everyone around the fire for his "announcement."
 
 **IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. The Military pays volunteers on delivery.*
 
-> [!quote] Read aloud
-> Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
+> [!quote] Read aloud (to Surelya)
+> You trudge through the snow, the flyer folded in your pocket and the soldier's words about the commander still turning over in your head. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
 
 [[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers.
 
@@ -104,7 +104,7 @@ Cedric gathers everyone around the fire for his "announcement."
 - **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
     - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
 
-***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come to sign up. He waits outside the fort for the convoy, then stalks it.
+***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come to sign up. He lurks outside the fort, just waiting for the convoy to leave, then stalks it.
 
 - His reason for stalking the convoy: TBD.
 
