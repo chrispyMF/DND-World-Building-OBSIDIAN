@@ -72,3 +72,11 @@ If Nol or Lucius chooses to speak to her:
 - If Nol mentions his dog tags, or she notices them:
     - ***Nerira*** "Augustinian tags, and new ones. Cedric's very curious about you. Honestly? So am I."
 - Insight (DC 14): she's hiding something heavier than she lets on, and glances at Elator whenever the talk turns to why they're here.
+
+##### Cedric's Announcement
+
+Cedric gathers everyone around the fire for his "announcement."
+
+- The monthly supply convoy is coming through.
+    
+- Cedric hopes to intercept it and "aid" it, because he knows that many of these convoys, if not all of them, never make it to their intended destination.
