@@ -227,7 +227,7 @@ The only combat encounter of the session. Both groups converge here while the co
 
 - At some point, more Baylocks ride up on horseback, casually strolling toward the convoy, and stop the cart.
     
-    - ***Baylock rider*** "All right, boys, here we are. Drop the act."
+    - ***[[Corwin Hale]]*** (the Baylock captain; smooth, casual) "All right, boys, here we are. Drop the act."
         
 - The disguised guards reveal who they are and give an ultimatum:
     
@@ -297,7 +297,7 @@ After the fight, the leader of whichever faction they fought for approaches them
 
 The session ends with the characters going with either the Syndicate or the Vargborn. Either way, the plot leads into [[Samudra]]. The difference is the rewards for picking each side.
 
-- **The Baylock Syndicate:** essentially runs Samudra and is a very big organization, so having them as an ally would be good.
+- **The Baylock Syndicate** (led here by [[Corwin Hale]]): essentially runs Samudra and is a very big organization, so having them as an ally would be good.
     
     - The characters don't know this unless they make an Insight check while making their decision.
         
