@@ -127,7 +127,12 @@ This scene runs in parallel with group one at Cedric's camp: both happen at the 
 
 **[[Bertram Holloway|Commander Bertram Holloway]] -** The commander of [[Ironmouth Gate]]. A heavyset human man with brown hair.
 
-- He's found in his "office" in the barracks. When the Wanderer enters, Holloway is sitting at a table with [[Surelya Dráagestew|Surelya]] standing in front of it, mid-conversation about information on her son.
+> [!quote] Read aloud
+> The front door opens straight into an office, an odd layout but an efficient one, with a couple of doors leading off to the left and right. The room is very warm. A fire crackles in a fireplace on the left wall, and a bearskin rug is laid across the floor. Two chairs sit in front of a desk, and behind it, in a richly adorned, padded chair that's almost a throne, sits the commander. On the desk in front of him is a plate of roasted meat and vegetables, still steaming. He was clearly about to eat, or already eating, when he was interrupted.
+
+- The side doors lead to storage and a bedroom. He doesn't need to be told; he can infer it.
+    
+- He's found in his "office" at the front of his quarters. When the Wanderer enters, Holloway is sitting at a table with [[Surelya Dráagestew|Surelya]] standing in front of it, mid-conversation about information on her son.
     
 - Holloway claims he knows something, or has heard things, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard the convoy.
     
