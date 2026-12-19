@@ -213,6 +213,11 @@ The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd 
 
 - Passive Perception 13: the whispers are the soldiers wondering why they even bother sending the supplies in, if they never make it.
 
+> [!quote] Read aloud
+> The road ahead isn't much of a road at all: a dirt path, edged here and there with stones. Snow lies thick on either side, broken only by stands of trees. Every so often a weathered sign points the way, and the convoy follows them toward Samudra. The volunteer guards amble along beside the wagon in no kind of formation, sloppy and unhurried, chatting among themselves as if they haven't a care in the world. They don't look like especially well trained fighters.
+
+- The path heads in the direction of [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
+
 #### The Ambush
 
 The only combat encounter of the session. Both groups converge here while the convoy is on its route.
