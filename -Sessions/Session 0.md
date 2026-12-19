@@ -86,3 +86,7 @@ Cedric gathers everyone around the fire for his "announcement."
 - After a little time for talk and role play, the group heads out immediately.
     
 - We next see this group when the convoy is being ambushed.
+
+#### Ironmouth Gate
+
+The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. The fort is home to a garrison of Augustinian soldiers.
