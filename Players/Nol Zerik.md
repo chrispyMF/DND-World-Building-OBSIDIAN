@@ -17,6 +17,7 @@ player:
 - **Goal right now:** he needs money, so he's looking for work.
 
 ## DM threads
+- Next time he sleeps after [[Session 0]]: visions of a grand gothic castle along the coast, and a voice telling him to seek it and gain its power and knowledge. (Likely the vampire castle west of [[Samudra]].)
 - Who is Asra Dolus, and does he still run people across the Wall?
 - What is the pendant, and what does the patron want?
 - The shadowy humanoid watching Nol in the tent in [[Session 0]].

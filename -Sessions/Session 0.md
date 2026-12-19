@@ -281,3 +281,9 @@ The session ends with the characters going with either the Syndicate or the Varg
 - When they do talk, [[Ragna|Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
     
 - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
+    
+- **Reasons to go to [[Samudra]]:** each character should want to go there. Surelya and the Wanderer already have reasons.
+    
+    - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
+        
+    - **Lucius:** TBD.
