@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "zUnorganized/Enderaal Background & Info.md",
+                "file": "-Sessions/Session 0.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Enderaal Background & Info"
+              "title": "Session 0"
             }
           }
         ]
@@ -237,10 +237,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0eb2d0589cf1fa9d",
+  "active": "edfdad978ad8ed38",
   "lastOpenFiles": [
-    "-Sessions/Session 0.md",
     "zUnorganized/Enderaal Background & Info.md",
+    "-Sessions/Session 0.md",
     "zUnorganized/The Fall of House Leovald.md",
     "zUnorganized/The Baylock Syndicate.md",
     "zUnorganized/Tau'Quan.md",
