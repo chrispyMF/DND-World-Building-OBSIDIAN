@@ -17,7 +17,7 @@
 
 ## World:
 
-The Madlands (formerly Enderaal) was once a prosperous province of the Augustian Oligarchy with high exports of ores, minerals, and fish. The Madlands is the so-called “Thumb of the kingdom” due to it being a very large peninsula (Alaska type province). 
+[[The Madlands]] (formerly [[Enderaal]]) was once a prosperous province of the [[Augustinian Oligarchy|Augustian Oligarchy]] with high exports of ores, minerals, and fish. The Madlands is the so-called “Thumb of the kingdom” due to it being a very large peninsula (Alaska type province). 
 
   
 
@@ -27,19 +27,19 @@ The Madness, also referred to commonly by The Chaos, The Void, The Silence, and 
 
 It’s important to mention that the normal world is not inhabited by any otherworldly being. There are no undead, spirits, fairies, goblins, ghouls, or magic naturally. The only intelligent races around are humans, elves, dwarves, half-elves, drow, halflings, etc. Although they have differing names, all of these races are subsets of humans that have evolved to better suit the environments they live in. 
 
-Vampires are the Madness equivalent of humans. Vampires have very similar traits to humans except they feed off of the life essence of other living things. Vampires much like humans are the apex predators of their world. Despite not being the physically strongest creatures in the madness, they have superior intelligence that allows them to manufacture advanced technology.
+[[Vampires]] are the Madness equivalent of humans. Vampires have very similar traits to humans except they feed off of the life essence of other living things. Vampires much like humans are the apex predators of their world. Despite not being the physically strongest creatures in the madness, they have superior intelligence that allows them to manufacture advanced technology.
 
-Not much was known about The Madness prior to The Summoning 8 years ago. To this day not much is known about the actual cause of The Summoning. The Summoning was an event that took place in Madlands/Enderaal in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
+Not much was known about The Madness prior to [[The Summoning]] 3 years ago. To this day not much is known about the actual cause of The Summoning. The Summoning was an event that took place in [[The Madlands|Madlands]]/[[Enderaal]] in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
 
 Powerful vampires known only as “lords” rapidly lead their malicious armies through the unprepared Madlands/Enderaal. While the vampires universally saw humans as their enemies, they also warred with each other for dominance and control over sections of land. Their intentions were not known to the human world until the [Kingdom name] successfully captured and interrogated a vampire lord for information. From this, humans gained the insight that the vampires purpose here was to cause a phenomenon known as The Convergence. While The Summoning was contained only to Madlands/Enderaal, The Convergence is speculated to be an event where reality and The Madness combine into one plane of existence.
 
-Until now, [Kingdom Name] had set up a large wall manned with a majority of the kingdom’s total army. The army has been instructed not to let anyone through regardless of status, beliefs, occupation, age, gender, etc. Anyone who tries to cross the wall is to be immediately executed. The reasoning for this is that vampires are able to blend in with humans, they not only appear very similar but are also able to shapeshift and take on other forms. Nobody is allowed in or out of Madlands/Enderaal. 
+Until now, [Kingdom Name] had set up a large [[The Great Eastern Wall|wall]] manned with a majority of the kingdom’s total army. The army has been instructed not to let anyone through regardless of status, beliefs, occupation, age, gender, etc. Anyone who tries to cross the wall is to be immediately executed. The reasoning for this is that vampires are able to blend in with humans, they not only appear very similar but are also able to shapeshift and take on other forms. Nobody is allowed in or out of Madlands/Enderaal. 
 
   
 
 ## Magic and its rise to prominence:
 
-Magic never existed as a force of nature or anything in reality prior to The Summoning. As up to date human knowledge goes, magic and its users were created as a result of The Summoning. Scholars' main theory to explain the existence of magic is that The Madness is home to “spiritual entities,” featureless and figureless beings constructed of pure power. During the Summoning it is speculated that these beings were transferred from The Madness to reality, happening to appear in the exact location of a person in reality. This would then merge the person with the entity, causing the person to become imbued with magical powers. These special people became known as sorcerers. From the original sorcerers came an entire wave of devout students and disciples of them that vowed to study sorcerers and magic in order to try and communicate with entities. These disciples have seen moderate success with their studies, although are not able to channel raw magic quite like the original sorcerers. 
+Magic never existed as a force of nature or anything in reality prior to [[The Summoning]]. As up to date human knowledge goes, magic and its users were created as a result of The Summoning. Scholars' main theory to explain the existence of magic is that The Madness is home to “spiritual entities,” featureless and figureless beings constructed of pure power. During the Summoning it is speculated that these beings were transferred from The Madness to reality, happening to appear in the exact location of a person in reality. This would then merge the person with the entity, causing the person to become imbued with magical powers. These special people became known as sorcerers. From the original sorcerers came an entire wave of devout students and disciples of them that vowed to study sorcerers and magic in order to try and communicate with entities. These disciples have seen moderate success with their studies, although are not able to channel raw magic quite like the original sorcerers. 
 
 Warlocks are an interestingly rare group of people. Being very secretive to their techniques, very few exist. It’s unknown whether it’s because groups of warlocks are very selective of their initiates or if the initiates simply die during the process. Either way most speculate the process to have something to do with spiritual entities.
 
@@ -62,12 +62,12 @@ Regardless of magic class, most mages are looked down upon by the common eye. Al
 1. What is the kingdom called, and who rules it?
     
 
-The kingdom is called Augustine or the Augustinian Oligarchy. It is ruled by an oligarchy composed of the leaders from each province of the kingdom. While there are laws and rules imposed by the kingdom itself, each province has their own laws and may or may not actually enforce kingdom wide laws. Provinces have near autonomy when deciding what they do or do not want to do. Each elects their leader by ways they deem fit. 
+The kingdom is called [[Augustinian Oligarchy|Augustine]] or the Augustinian Oligarchy. It is ruled by an oligarchy composed of the leaders from each province of the kingdom. While there are laws and rules imposed by the kingdom itself, each province has their own laws and may or may not actually enforce kingdom wide laws. Provinces have near autonomy when deciding what they do or do not want to do. Each elects their leader by ways they deem fit. 
 
 2. What do people call the region now: Enderaal, the Madlands, or both? Who uses which name?
     
 
-While the province is still formally known as Enderaal, the layman term for it is the Madlands. Most have chosen to call it this because Enderaal was ground zero for The Summoning and is essentially the only province where the Madness appeared.
+While the province is still formally known as [[Enderaal]], the layman term for it is [[The Madlands|the Madlands]]. Most have chosen to call it this because Enderaal was ground zero for [[The Summoning]] and is essentially the only province where the Madness appeared.
 
 3. What was Enderaal like before the Summoning? How many people lived there, what were the major cities, and what was daily life like?
     
@@ -78,18 +78,18 @@ A vast majority of the citizens of Enderaal were common workers or peasants. Eve
 
 Three major cities below:
 
-Solyan, the city owned by Flatbed Harvesting, specializing in Salt exports. This city was one of the most popular cities in the world because of its cuisine. Its high exports in salt led to the city developing its own special cuisine that is still highly sought after in the outside world. This city is home to the Francis School for Culinary Arts, named after Francis Flatbed, one of the founding family members of Flatbed Harvesting. 
+[[Solyan]], the city owned by [[Flatbed Harvesting]], specializing in Salt exports. This city was one of the most popular cities in the world because of its cuisine. Its high exports in salt led to the city developing its own special cuisine that is still highly sought after in the outside world. This city is home to the Francis School for Culinary Arts, named after Francis Flatbed, one of the founding family members of Flatbed Harvesting. 
 
-Samudra, the city owned by Deep Blue Piscary, specializing in Fishing and all things ocean. Samudra was most known for having the training barracks for the now disbanded Augustine Navy. Many of its citizens served in the military and moved in due to favorable contracts with Deep Blue. Samudra and Solyan often had very friendly relationships, trading fish and salt back and forth alongside chefs and soldiers. 
+[[Samudra]], the city owned by [[Deep Blue Piscary]], specializing in Fishing and all things ocean. Samudra was most known for having the training barracks for the now disbanded Augustine Navy. Many of its citizens served in the military and moved in due to favorable contracts with Deep Blue. Samudra and Solyan often had very friendly relationships, trading fish and salt back and forth alongside chefs and soldiers. 
 
-Girand, the city owned by Impact Mining, specializing in all things ore and mineral related. Girand was the richest city in all of Enderaal, being one of Augustine's highest exporters of valuable minerals like gold and silver. Mining required lots of physical strength and as such Girand often poached ex-soldiers from Samudra. This rampant poaching often led to high tensions and conflict between the two cities. Girand was also usually at odds with Solyan, claiming that salt should be a resource managed by them over Flatbed. Despite clashing with the two rival cities, Girand often held the seat for Enderaal in the Augustine Oligarchy due to their sheer amount of wealth.
+[[Girand]], the city owned by [[Impact Mining]], specializing in all things ore and mineral related. Girand was the richest city in all of Enderaal, being one of Augustine's highest exporters of valuable minerals like gold and silver. Mining required lots of physical strength and as such Girand often poached ex-soldiers from Samudra. This rampant poaching often led to high tensions and conflict between the two cities. Girand was also usually at odds with Solyan, claiming that salt should be a resource managed by them over Flatbed. Despite clashing with the two rival cities, Girand often held the seat for Enderaal in the Augustine Oligarchy due to their sheer amount of wealth.
 
 ### For players
 
 5. Why are the player characters inside the wall?
     
 
-Many people were simply trapped inside the wall when the Oligarchy gave the order to isolate Enderaal two years after The Summoning. These people range very widely in profession and social class. Other people inside the wall chose to illegally pass into Enderaal in search of wealth, fame, power, or knowledge. Many small time smugglers, gangs, criminals, and bandits crossed into Enderaal in hopes of staking claim over some of the now abandoned land. Other illegal guests include many mages and academics, hoping to gain an insight into The Madness, spiritual entities, or vampires.
+Many people were simply trapped inside the [[The Great Eastern Wall|wall]] when [[Augustinian Oligarchy|the Oligarchy]] gave the order to isolate [[Enderaal]] two years after [[The Summoning]]. These people range very widely in profession and social class. Other people inside the wall chose to illegally pass into Enderaal in search of wealth, fame, power, or knowledge. Many small time smugglers, gangs, criminals, and bandits crossed into Enderaal in hopes of staking claim over some of the now abandoned land. Other illegal guests include many mages and academics, hoping to gain an insight into The Madness, spiritual entities, or [[Vampires|vampires]].
 
 6. Which races can players choose? Are there any that don't exist in this world?
     
@@ -122,7 +122,7 @@ Druids/Monks - Even more culty than The Hand. Druids are very odd secretive circ
 
 Bards - Bards are in an odd position where they themselves are not special by any means but their instruments are. Bardic instruments are special as they are made from spiritual infused resources. When spirit entities merge with certain types of resources such as specific tree types they infuse that resource with their raw energy. As such, tools, weapons, and objects made from these resources often have strange supernatural properties. Bards are no more than trained musicians using an extremely rare and expensive instrument to cast magic. They are not viewed as negatively as other mages.
 
-9. How can a wizard be any good after eight years of study at most?
+9. How can a wizard be any good after three years of study at most?
     
 
 Simple, naturally intelligent people have an easy time understanding magical studies. Some are better than others and most mages haven’t actually tapped into the true potential of magic.
@@ -142,12 +142,12 @@ Warlock patrons are usually unknown to the warlock themselves. Warlocks prior to
 17. Where does the wall run, and how long is it?
     
 
-The wall is along the entire eastern border of the province, spanning ocean to ocean.
+The [[The Great Eastern Wall|wall]] is along the entire eastern border of the province, spanning ocean to ocean.
 
 18. Which human settlements survived, and who leads them?
     
 
-The three major cities are still around although significantly changed from what they once were. Medium sized towns are usually either sparsely populated or seized by a vampire lord. Small towns are now ghost towns 90% of the time, typically home to: vampires, criminals/bandits, or Madness Monsters. The three major companies are husks of their former selves with all of them losing most of their power and control of their cities.
+The three major cities are still around although significantly changed from what they once were. Medium sized towns are usually either sparsely populated or seized by a [[Vampires|vampire]] lord. Small towns are now ghost towns 90% of the time, typically home to: vampires, criminals/bandits, or Madness Monsters. The three major companies are husks of their former selves with all of them losing most of their power and control of their cities.
 
 19. How do survivors get food, trade and defend themselves?
     
@@ -162,7 +162,7 @@ Coins are valued for the physical metal that they’re made out of. Iron coins a
 21. What is scarce, and what is valuable?
     
 
-There is a shortage of almost every major resource. A lot of food comes from fishing however, these fish are not like they used to be. The Summoning caused something to happen to the oceans of Enderaal at first but seemingly spread to the entire oceans after 8 years. The oceans and large bodies of water have become so feared that even the bravest monster slayers, whalers, or navy admirals dares sail out into open water. The ocean is home to beasts larger and more deadly than most could imagine.
+There is a shortage of almost every major resource. A lot of food comes from fishing however, these fish are not like they used to be. [[The Summoning]] caused something to happen to the oceans of [[Enderaal]] at first but seemingly spread to the entire oceans after 3 years. The oceans and large bodies of water have become so feared that even the bravest monster slayers, whalers, or navy admirals dares sail out into open water. The ocean is home to beasts larger and more deadly than most could imagine.
 
 22. Where are the rifts? Are they still open, and can they move or be closed?
     
@@ -179,7 +179,7 @@ The land hasn’t changed very much apart from new buildings being constructed b
 25. What does the Madness look like as a place?
     
 
-Most turned vampires describe it as a place not too dissimilar from Enderaal or the rest of the kingdom. The main differences being the inhabitants rather than the land itself. The Madness is home to large, dangerous beasts of all shapes and sizes.
+Most turned [[Vampires|vampires]] describe it as a place not too dissimilar from [[Enderaal]] or the rest of the kingdom. The main differences being the inhabitants rather than the land itself. The Madness is home to large, dangerous beasts of all shapes and sizes.
 
 26. How is vampire society organized?
     
@@ -224,7 +224,7 @@ The vampire lord that was captured by the kingdom gave up some information about
 34. What are the earlier recorded vampire appearances in history?
     
 
-Occasionally there were tales or legends about blood drinking humans who killed others and feasted on them. Most were thought to be stories but The Summoning has cast some doubt as to them being fake.
+Occasionally there were tales or legends about blood drinking humans who killed others and feasted on them. Most were thought to be stories but [[The Summoning]] has cast some doubt as to them being fake.
 
 ### The Convergence
 
@@ -251,7 +251,7 @@ Hopefully
 40. What actually caused the Summoning?
     
 
-Speculated to have been a vampire who gained enough power in reality to open a tear.
+Speculated to have been a [[Vampires|vampire]] who gained enough power in reality to open a tear.
 
 ### Magic and mages
 
@@ -278,7 +278,7 @@ Varies depending on the warlock initiation. Could be death, could be a torturous
 45. How are mages treated inside the Madlands compared with the rest of the kingdom?
     
 
-Still feared but generally respected as most are there under the idea of stopping the summoning and convergence, thus allowing people to leave.
+Still feared but generally respected as most are there under the idea of stopping [[The Summoning|the summoning]] and convergence, thus allowing people to leave.
 
 46. Are there laws about using magic?
     
@@ -290,7 +290,7 @@ Not really, most mages just choose not to display it in public as the commonfolk
 47. Who commands the wall, and what is morale like among the soldiers?
     
 
-Many sorcerers and mages have been hired to guard the wall. A lot of people wouldn’t dare try to fight someone with magical powers. Morale among soldiers remains high out of fear of losing their entire livelihoods to the vampires.
+Many sorcerers and mages have been hired to guard the [[The Great Eastern Wall|wall]]. A lot of people wouldn’t dare try to fight someone with magical powers. Morale among soldiers remains high out of fear of losing their entire livelihoods to the [[Vampires|vampires]].
 
 48. Has anyone ever made it across the wall?
     
@@ -310,7 +310,7 @@ Most fear it, others see a land of opportunity that waits to be taken advantage 
 51. Are there neighboring nations? How have they reacted to all this?
     
 
-Neighboring provinces have chosen to agree with the oligarchy’s decision to isolate Enderaal from the rest of the world.
+Neighboring provinces have chosen to agree with [[Augustinian Oligarchy|the oligarchy]]’s decision to isolate [[Enderaal]] from the rest of the world.
 
 52. What religions existed before the Summoning, and how have they changed since?
     
