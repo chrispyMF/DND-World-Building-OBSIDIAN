@@ -138,6 +138,26 @@ This scene runs in parallel with group one at Cedric's camp: both happen at the 
     
     - **DM only:** it's a lie. Holloway knows nothing; he just wants someone to do the work for basically free.
 
+The Wanderer's arrival turns it into a three-way negotiation. Surelya, a shrewd trader, wants to be paid in information as well as money; the Wanderer is most likely after the money. Holloway keeps glancing at his steaming plate. He wants them out of his sight as fast as possible, so he's very easy to persuade, and he'll lie freely to get them out of his office sooner.
+
+- ***Holloway*** (gruff, impatient, eyes on his food) "Another one. Let me guess, you saw the posting."
+    - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
+- If Surelya presses about her son:
+    - ***Holloway*** "I told you, I've heard things. A boy, traveling in strange company. The details you get when the job's done."
+    - (He's only repeating the fort's garbled rumor.)
+- If either of them haggles over pay or terms:
+    - Persuasion (DC 8): he agrees to whatever they ask, as long as it gets them out the door.
+    - ***Holloway*** "Fine, fine. Double, on delivery. You have my word." (His word is worth nothing.)
+    - Insight (DC 12): he's agreeing far too easily, and he isn't paying attention to what he's promising.
+- If the Wanderer leans in, unsettles him, or just won't stop smiling under the bandages:
+    - ***Holloway*** (shifting in his chair) "I don't care what's under the wraps, so long as it's pointed the other way when the trouble starts."
+- If asked about the other volunteers:
+    - ***Holloway*** "Volunteers, same as you. I didn't ask for their life stories."
+- If asked about the route or its dangers:
+    - ***Holloway*** "Bandits, mostly. Sometimes worse. Why do you think I'm paying you?"
+- To end the meeting, he picks up his fork and waves it at the door:
+    - ***Holloway*** "Now, if that's everything, the convoy's waiting on you. Shut the door on your way out. You're letting the heat out."
+
 **The Convoy -** The convoys aren't really guarded by guards. The military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
 
 - The guards who go with a convoy are usually volunteers, sometimes military soldiers.
