@@ -2,6 +2,7 @@ The Vargborn are a nomadic tribe in [[Enderaal]]. They are inspired by Vikings a
 
 In [[Session 0]], the Vargborn intercept [[The Baylock Syndicate]] while the Syndicate is intercepting the monthly supply convoy from [[Ironmouth Gate]].
 They're after the convoy because they know the Syndicate has been routinely intercepting the convoys for a long time.
+They're out for both: stopping the Syndicate and taking the supplies. They aren't altruistic and won't hand the supplies out to the people they were meant for; they'll mostly keep them for themselves. Their conflict with the Syndicate is essentially a turf war between two gangs.
 
 Neither the Vargborn nor the Baylocks are fully good or fully bad.
 
