@@ -238,6 +238,17 @@ The only combat encounter of the session. Both groups converge here while the co
 - The Baylocks then stop the players and start questioning them. As the players stall for time, a war horn sounds in the distance.
     
     - ***Baylocks*** "Oh, shit!"
+    
+- By this point, group one (Nol, Lucius, Cedric, Edward and the Vaelens) is either still hiding or has already come out to help fight the Baylocks.
+    
+> [!quote] Read aloud
+> Riders crest the horizon: the Vargborn, charging in on horseback, with their berserkers sprinting close behind. As they bear down on the convoy, the horse pulling the cart panics, rearing and kicking wildly. The cart flips over, and supplies spill across the road. The leading rider, the Jarl, drives his spear clean through one of the Baylocks.
+
+- ***[[Halvard Ulfsson|Jarl Halvard]]*** "Filthy criminal scum!"
+    - He calls on the players to aid the Vargborn in this fight against the criminals.
+        
+- **Freeze time here.** Give the players time to decide who to fight for.
+    
         
 
 - [[The Baylock Syndicate]] intercepts the convoy, and at the same time [[The Vargborn]], a nomadic tribe, intercept the Syndicate. The fight is between the two factions.
