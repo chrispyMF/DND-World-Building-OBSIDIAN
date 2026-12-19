@@ -293,6 +293,8 @@ The only combat encounter of the session. Both groups converge here while the co
     
 ##### Aftermath
 
+After the fight, the leader of whichever faction they fought for approaches them and asks them to join the journey back: to the Vargborn's camp, or to [[Samudra]] with the Baylocks.
+
 The session ends with the characters going with either the Syndicate or the Vargborn. Either way, the plot leads into [[Samudra]]. The difference is the rewards for picking each side.
 
 - **The Baylock Syndicate:** essentially runs Samudra and is a very big organization, so having them as an ally would be good.
