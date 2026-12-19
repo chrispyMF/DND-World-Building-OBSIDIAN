@@ -56,3 +56,19 @@ Before the announcement from Cedric, Nol is given a brief time to prepare and ta
 - She is still somewhat secretive about who she is and what her "condition" is.
     
     - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Summoning]].
+    
+If Nol or Lucius chooses to speak to her:
+
+- ***Nerira*** (bright, direct, quick to smile) "Oh good, you're awake. Cedric was starting to worry he'd carried a corpse back to camp."
+    - To Lucius: "You've barely said a word since we met on the road. Either you're very wise or very tired."
+- If asked about herself:
+    - ***Nerira*** "Nerira. The brooding one is my brother, Elator. Don't take it personally, he broods at everyone."
+    - "Some highwaymen got a little too friendly with us a while back. Cedric stepped in, and we've been with him ever since."
+- If asked where they're from or why they're in Enderaal:
+    - ***Nerira*** "Somewhere a good deal warmer than this, I promise you." (She deflects and changes the subject.)
+- If pressed about why they're on the run, or about her "condition":
+    - ***Nerira*** (her smile tightens) "Everyone in the Madlands is running from something. Let's leave it at that, shall we?"
+    - "I'm perfectly fine. Elator worries enough for the both of us."
+- If Nol mentions his dog tags, or she notices them:
+    - ***Nerira*** "Augustinian tags, and new ones. Cedric's very curious about you. Honestly? So am I."
+- Insight (DC 14): she's hiding something heavier than she lets on, and glances at Elator whenever the talk turns to why they're here.
