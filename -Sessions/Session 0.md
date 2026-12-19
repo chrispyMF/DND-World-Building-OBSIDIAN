@@ -82,3 +82,5 @@ Cedric gathers everyone around the fire for his "announcement."
 - The monthly supply convoy is coming through.
     
 - Cedric hopes to intercept it and "aid" it, because he knows that many of these convoys, if not all of them, never make it to their intended destination.
+    
+- After a little time for talk and role play, the group heads out immediately.
