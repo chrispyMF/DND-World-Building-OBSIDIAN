@@ -4,7 +4,7 @@ tags: [player]
 ---
 # Players
 
-The party's player characters (4 of 5 so far).
+The party's player characters (4 of 5 so far). They start the campaign at level 3.
 
 | Character | Hook |
 |---|---|
