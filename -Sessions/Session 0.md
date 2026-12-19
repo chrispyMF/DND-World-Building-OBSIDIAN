@@ -108,3 +108,9 @@ The second group begins at [[Ironmouth Gate]], a garrison fort built into the Wa
 - Holloway claims he knows something, or has heard things, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard the convoy.
     
     - **DM only:** it's a lie. Holloway knows nothing; he just wants someone to do the work for basically free.
+
+**The Convoy -** The convoys aren't really guarded by guards. The military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
+
+- The guards who go with a convoy are usually volunteers, sometimes military soldiers.
+    
+- **DM only:** the volunteer squad moving with this convoy is secretly a group of [[The Baylock Syndicate]] members in disguise.
