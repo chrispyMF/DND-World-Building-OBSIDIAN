@@ -91,22 +91,23 @@ Cedric gathers everyone around the fire for his "announcement."
 
 ---
 
-**IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. The Military pays volunteers on delivery.*
+**IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. Surelya comes for the job; the Wanderer waits outside.*
+
+[[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers. The Military pays volunteers on delivery.
+
+***[[Surelya Dráagestew]] – PC*** - Before the session, Surelya found a posted sheet saying the [[Augustinian Military]] was looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. Alongside the flyer, a soldier of the Augustinian Military told her that the commander of this fort knew something about a child. That's why she has come.
+
+- **DM only:** the tip was a lie. They just wanted to recruit somebody gullible enough to fall for it.
 
 > [!quote] Read aloud (to Surelya)
-> You trudge through the snow, the flyer folded in your pocket and the soldier's words about the commander still turning over in your head. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
+> You trudge through the snow toward the fort, the flyer folded in your pocket. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
 
-[[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers.
-
-***[[Surelya Dráagestew]] – PC*** - Surelya found a posted sheet saying the [[Augustinian Military]] is looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. Alongside the flyer, someone in the Augustinian Military told her the commander of this fort knows something about a child. She comes to the fort's guards in answer to it.
-
-- **DM only:** the tip is a lie. They just wanted to recruit somebody gullible enough to fall for it.
 - **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
     - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
 
-***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come to sign up. He lurks outside the fort, just waiting for the convoy to leave, then stalks it.
+***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come in to sign up. He waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, he stalks it.
 
-- His reason for stalking the convoy: TBD.
+- His reason for being here: TBD.
 
 **---INSIDE THE FORT---**
 
@@ -140,7 +141,7 @@ Surelya, a shrewd trader, wants to be paid in information as well as money.
 - ***Holloway*** (gruff, impatient) "Another one. Let me guess, you saw the posting."
     - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
 - If Surelya presses about her child:
-    - ***Holloway*** "I've heard things. A boy, traveling in strange company. The details you get when the job's done."
+    - ***Holloway*** "I've heard things. A child, traveling in strange company. The details you get when the job's done."
         - He knows nothing; he's just playing along with the tip she was given.
 - If she haggles over pay or terms:
     - *Persuasion (DC 8)*: he agrees to whatever she asks, as long as it gets her out the door.
