@@ -29,7 +29,7 @@ It’s important to mention that the normal world is not inhabited by any otherw
 
 [[Vampires]] are the Madness equivalent of humans. Vampires have very similar traits to humans except they feed off of the life essence of other living things. Vampires much like humans are the apex predators of their world. Despite not being the physically strongest creatures in the madness, they have superior intelligence that allows them to manufacture advanced technology.
 
-Not much was known about The Madness prior to [[The Summoning]] 8 years ago. To this day not much is known about the actual cause of The Summoning. The Summoning was an event that took place in [[The Madlands|Madlands]]/[[Enderaal]] in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
+Not much was known about The Madness prior to [[The Summoning]] 3 years ago. To this day not much is known about the actual cause of The Summoning. The Summoning was an event that took place in [[The Madlands|Madlands]]/[[Enderaal]] in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
 
 Powerful vampires known only as “lords” rapidly lead their malicious armies through the unprepared Madlands/Enderaal. While the vampires universally saw humans as their enemies, they also warred with each other for dominance and control over sections of land. Their intentions were not known to the human world until the [Kingdom name] successfully captured and interrogated a vampire lord for information. From this, humans gained the insight that the vampires purpose here was to cause a phenomenon known as The Convergence. While The Summoning was contained only to Madlands/Enderaal, The Convergence is speculated to be an event where reality and The Madness combine into one plane of existence.
 
@@ -122,7 +122,7 @@ Druids/Monks - Even more culty than The Hand. Druids are very odd secretive circ
 
 Bards - Bards are in an odd position where they themselves are not special by any means but their instruments are. Bardic instruments are special as they are made from spiritual infused resources. When spirit entities merge with certain types of resources such as specific tree types they infuse that resource with their raw energy. As such, tools, weapons, and objects made from these resources often have strange supernatural properties. Bards are no more than trained musicians using an extremely rare and expensive instrument to cast magic. They are not viewed as negatively as other mages.
 
-9. How can a wizard be any good after eight years of study at most?
+9. How can a wizard be any good after three years of study at most?
     
 
 Simple, naturally intelligent people have an easy time understanding magical studies. Some are better than others and most mages haven’t actually tapped into the true potential of magic.
@@ -162,7 +162,7 @@ Coins are valued for the physical metal that they’re made out of. Iron coins a
 21. What is scarce, and what is valuable?
     
 
-There is a shortage of almost every major resource. A lot of food comes from fishing however, these fish are not like they used to be. [[The Summoning]] caused something to happen to the oceans of [[Enderaal]] at first but seemingly spread to the entire oceans after 8 years. The oceans and large bodies of water have become so feared that even the bravest monster slayers, whalers, or navy admirals dares sail out into open water. The ocean is home to beasts larger and more deadly than most could imagine.
+There is a shortage of almost every major resource. A lot of food comes from fishing however, these fish are not like they used to be. [[The Summoning]] caused something to happen to the oceans of [[Enderaal]] at first but seemingly spread to the entire oceans after 3 years. The oceans and large bodies of water have become so feared that even the bravest monster slayers, whalers, or navy admirals dares sail out into open water. The ocean is home to beasts larger and more deadly than most could imagine.
 
 22. Where are the rifts? Are they still open, and can they move or be closed?
     
