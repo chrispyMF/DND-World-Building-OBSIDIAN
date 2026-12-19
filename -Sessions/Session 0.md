@@ -49,4 +49,8 @@ Before the announcement from Cedric, Nol is given a brief time to prepare and ta
     - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
         
 
-**[[Nerira Vaelen]] -** Nerira shares many of the same characteristics with her brother, most prominently the refined, scholarly look. Unlike her brother however she has extremely blonde, almost ashen hair. She's donned in a light blue robe-like dress with a simple dagger sheathed at her waist
+**[[Nerira Vaelen]] -** Nerira shares many of the same characteristics with her brother, most prominently the refined, scholarly look. Unlike her brother however she has extremely blonde, almost ashen hair. She's donned in a light blue robe-like dress with a simple dagger sheathed at her waist.
+
+- Unlike her quiet, reserved brother, Nerira is more outspoken.
+    
+- She is still somewhat secretive about who she is and what her "condition" is.
