@@ -140,6 +140,7 @@ Surelya, a shrewd trader, wants to be paid in information as well as money.
 
 - ***Holloway*** (gruff, impatient) "Another one. Let me guess, you saw the posting."
     - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
+        - **DM only:** on arrival in [[Samudra]], volunteers are supposed to be paid by the [[Augustinian Military]] that's theoretically in control there, or by its affiliated company, [[Deep Blue Piscary]]. That company hasn't really been around since just before the Wall went up, and the Military hasn't recognized that yet.
 - If Surelya presses about her child:
     - ***Holloway*** "I've heard things. A child, traveling in strange company. The details you get when the job's done."
         - He knows nothing; he's just playing along with the tip she was given.
