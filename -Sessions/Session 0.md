@@ -86,6 +86,7 @@ Cedric gathers everyone around the fire for his "announcement."
 - **The Plan** – he asks the group how they'd like to go about it. Two options:
     - **Sneaky** – hide in the bushes along the route, wait for the convoy to be intercepted, then jump in and help the guards.
     - **Head-on** – actively protect the convoy alongside the guards, acting as a scout unit that goes ahead of it.
+        - They scout the path the cart will take, so they don't meet group two before the ambush.
 - If the players refuse to go along with him (unlikely), Cedric can quietly remind them that he saved them and they owe him a favor. Keep this low-key.
 - After a little time for talk and role play, the group heads out immediately. We next see them when the convoy is being ambushed.
 
