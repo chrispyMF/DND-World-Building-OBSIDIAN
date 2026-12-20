@@ -23,7 +23,7 @@ It's a chilly autumn morning, light beams into a tent as the smell of burnt hair
 ***[[Edward Lau]] – Human Camp Chef*** (jovial, joking) - A large, rotund human from the province of [[Jin'Torei]], a medium sized region composed predominantly of mountain and jungle.
 
 - The chef of Cedric's crew and a master of [[Tau'Quan]].
-- He has been traveling with Cedric for over 5 years. He arrived in Enderaal and became trapped when the [[The Great Eastern Wall|Eastern Wall]] finished construction.
+- He and Cedric have been friends for over 5 years. They weren't traveling together before Cedric left the military. He arrived in Enderaal and became trapped when the [[The Great Eastern Wall|Eastern Wall]] finished construction.
 - He's an extremely friendly and social person, often joking and taking situations very light heartedly.
 - He offers to talk very briefly with Nol, but leaves after noticing the burning smell, storming out demanding to know who decided to start cooking without him.
     - ***Edward*** "Oh no, why did they start cooking without me?"
