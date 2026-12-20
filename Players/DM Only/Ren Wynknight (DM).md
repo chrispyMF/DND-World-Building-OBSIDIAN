@@ -7,7 +7,7 @@ tags: [player, pc, dm-only]
 **DM only.** Summary of [[Ren Wynknight]] for the DM.
 
 ## Summary
-Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], he was captured, and experiments inside [[Enderaal]] made him a blood hunter able to shape weapons from blood. He believes he was tossed out as a failure, but the [[Augustinian Oligarchy|Augustinian government]] made him to be a super weapon and released him on purpose. After 3 years searching for Rowan and Sarah, he has been caught again. Now, without knowing it, he's cargo bound for a secret blood hunter lab in [[Samudra]].
+Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], he was captured, and experiments inside [[Enderaal]] made him a blood hunter able to shape weapons from blood. He believes he was tossed out as a failure, but the [[Augustinian Oligarchy|Augustinian government]] made him to be a super weapon and released him on purpose. After 3 years searching for Rowan and Sarah, he was caught trying to cross the Wall out of Enderaal. Now, without knowing it, he's cargo bound for a secret blood hunter lab in [[Samudra]].
 
 ## The "orphanage"
 - Ren remembers it as an orphanage, or an orphanage-like experience. In reality, he was more like a child slave to a very powerful vampire lord.
@@ -23,11 +23,16 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - **The truth:** he's essentially meant to be a super weapon, manufactured by the [[Augustinian Oligarchy|Augustinian government]] in hopes of countering the vampires.
     - They run experiments on vampires they catch and mutate them, hoping to create a weapon to destroy the invading vampires.
     - They also want that weapon to be under their control.
-    - They threw him out on purpose. They wanted him to go out, cause chaos and destroy vampires.
+    - They released him on purpose; he did not escape. They wanted him to go out, cause chaos and destroy vampires.
+    - They hoped the experiments had rewired his brain so he'd never want to leave Enderaal and would focus purely on destroying vampires. Something didn't work as they expected.
+- He was caught trying to cross [[The Great Eastern Wall|the Wall]], because he feels something pulling him away from Enderaal.
 
 ## The convoy and the lab
-- Ren was caught again. Unbeknownst to him, he's cargo on the transport to [[Samudra]].
+- After his capture at the Wall, unbeknownst to him, he's cargo on the transport to [[Samudra]].
 - In Samudra there is a still-operational underground lab where they manufacture blood hunters and run experiments.
+
+## To do
+- [ ] Decide what is pulling Ren away from Enderaal.
 
 ## People they know
 - **His mother** – a human kidnapped into the vampire realm before the Rift. She died in prison a few years after he was born.
@@ -36,12 +41,13 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - **The "orphanage"** – about 15 kids and 4 adults, as he remembers it. In reality it served a powerful vampire lord.
 - **The army** – took the promising boys from the orphanage.
 - **His captors** – the [[Augustinian Oligarchy|Augustinian government]], which experiments on captured vampires to build weapons against them.
-- **Whoever caught him after his escape**, and the other convoy prisoners, in [[Session 0]].
+- **The Wall soldiers who caught him**, and the other convoy prisoners, in [[Session 0]].
 
 ## Places they've been
 - The vampire realm (the Madness): a prison where he was born and lived until about 8, then a year on the city streets, then an orphanage on the city's outskirts.
 - Wherever the experiments were done, inside Enderaal.
 - Enderaal for the past 3 years. He has never been outside the Wall.
+- [[The Great Eastern Wall]], where he was caught trying to cross out.
 - The convoy through [[Ironmouth Gate]], in [[Session 0]].
 
 ## Lore ties
