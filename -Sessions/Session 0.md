@@ -238,6 +238,7 @@ The Baylock riders stop the cart.
 - Cedric, Edward, Elator and Nerira fight on whichever side the players pick. They recognize they can't take down both sides, so they need to pick one.
 - If the players choose no side, they are all knocked out.
     - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
+    - The players wake up in the care of the Vargborn, who recognize that they aren't like the other people who were there. The Vargborn treat them as friendly enough, like acquaintances.
 
 **AFTERMATH.** - *Either way, the plot leads into Samudra.*
 
