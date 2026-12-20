@@ -1,0 +1,7 @@
+The Great Eastern Wall runs along the entire eastern border of [[Enderaal]], ocean to ocean (see [[Enderaal Background & Info]]).
+
+## Why it went up
+After [[The Rift]], some villages just across the border from Enderaal, in the neighboring province, were invaded by [[Vampires|vampires]]. They weren't very strong ones, and they were put down pretty quickly. But that's what caused the reaction to put the Wall up: the vampires could not be allowed to spread through the rest of the world, so they had to be contained.
+
+## Why people didn't leave
+A lot of people inside Enderaal thought the bad thing was only happening for now. It was isolated to one province, and they expected the government and the [[Augustinian Military|military]] to come in, kill everything and put it all down. The three companies were very big and basically had their own private militaries. And the vampires coming out at the beginning of the Rift weren't very strong, so people thought they were stronger than the vampires.
