@@ -278,7 +278,7 @@ After the fight, the leader of whichever faction they fought for approaches them
     - Nerira is an artificially created sorcerer, made by the Augustinian government's experiments; she and Elator are being hunted because she isn't doing what they wanted.
     - Holloway knows nothing about Surelya's son.
     - The volunteers are disguised Baylocks; the Syndicate resells convoy supplies in Samudra at a markup.
-    - The shadowy humanoid watching Nol in the tent.
+    - The shadowy humanoid watching Nol in the tent is, unbeknownst to him, his patron: the very powerful vampire he is now unknowingly a servant of, scrying on him.
     - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
     - **Cedric's crew** doesn't travel with the party. Cedric has other people to save. He wants to help Nerira and Elator, and he still wants to be friends with the party. Edward follows Cedric wherever he goes, and Elator follows Nerira.
