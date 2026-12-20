@@ -1,0 +1,31 @@
+---
+category: Player
+tags: [player, pc, dm-only]
+---
+# Surelya Dráagestew (DM only)
+
+**DM only.** Summary of [[Surelya Dráagestew]] for the DM.
+
+## Summary
+Surelya is a shrewd Enderaal trader in her mid-thirties who loves the danger of the road more than the profit. At [[The Rift]], something not of this world took her son Sawyer, and she now runs supplies across [[The Madlands]] while chasing rumors of a human child traveling with [[Vampires|vampires]].
+
+## People they know
+- **Harold** – her father, a modest trader who raised her and taught her to read trail signs and road postings.
+- **Sawyer** – her son, 4 at the Rift and about 7 now. Taken.
+- **Sawyer's father** – unnamed; he left because he wanted to settle down.
+- **Whoever took Sawyer** – "man or woman, but clearly not of this world."
+- **The soldier with the false tip** – an [[Augustinian Military]] soldier who told her the commander knew something about a child.
+- [[Bertram Holloway]] – strings her along about her child in [[Session 0]].
+- The people who work for her, back when she gave orders instead of riding the roads.
+
+## Places they've been
+- The family trade routes across Enderaal.
+- The road to [[Girand]], where the Rift tore open the sky while she was hauling mining equipment and explosives. Likely for [[Impact Mining]].
+- The settlements she supplies inside the Wall.
+- [[Ironmouth Gate]], in [[Session 0]].
+
+## Lore ties
+- **Trapped inside:** she's an Enderaal native who was likely trapped when the Wall went up. The isolation order came two years after the Rift.
+- **Coin:** inside the Wall, coin is valued for its metal. Silver and gold still count; iron gets melted down.
+- **Who took Sawyer:** the rumors she chases match what's known about vampires, who can pass as human and shapeshift.
+- **The convoys:** the monthly supply convoys are the only goods coming in from outside, and they're often robbed. That's her market and her competition.

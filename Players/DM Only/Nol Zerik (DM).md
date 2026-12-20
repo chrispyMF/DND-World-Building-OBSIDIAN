@@ -1,0 +1,30 @@
+---
+category: Player
+tags: [player, pc, dm-only]
+---
+# Nol Zerik (DM only)
+
+**DM only.** Summary of [[Nol Zerik]] for the DM.
+
+## Summary
+Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wall]] who paid to be smuggled into [[Enderaal]] for riches and to help the people he once ignored. In a ruined border town he picked up a sword-shaped pendant that made him a warlock bound to an unknown patron in the Madness, which is now pulling him toward it.
+
+## People they know
+- **Asra Dolus** – the smuggler who got him across the Wall.
+- **The drunk at the bar** – unnamed; his talk of riches sent Nol over the Wall.
+- [[Cedric Smith]] – found him unconscious in the ruins and took him in.
+- [[Edward Lau]], [[Elator Vaelen]], [[Nerira Vaelen]], [[Lucius Fahlo]] – the others at Cedric's camp in [[Session 0]].
+- **His patron** – unknown, somewhere in the Madness. Not yet met.
+- His fellow guards and officers at the Wall.
+
+## Places they've been
+- [[The Great Eastern Wall]] – his old post.
+- The bar outside the Wall where he heard about the riches.
+- An abandoned border town just inside the Wall, foggy and empty. The pendant was in the last house at the end of the road.
+- [[Session 0|Cedric's camp]].
+
+## Lore ties
+- **Desertion:** anyone who crosses the Wall is to be executed on sight, and his dog tags still mark him as a soldier (see [[Enderaal Background & Info]]).
+- **Smuggling:** smuggling people in is a real and fairly easy business, which fits Asra.
+- **Warlocks:** they're rare and secretive, and patrons usually keep their warlocks as near-slaves. Patrons are usually unknown to the warlock.
+- **Where this leads:** his visions point to the gothic castle on the coast, likely the vampire castle west of [[Samudra]]. [[Ragna]] can sense his tie to it.

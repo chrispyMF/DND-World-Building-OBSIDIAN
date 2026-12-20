@@ -24,6 +24,7 @@ aliases: [Ren, Renny]
 - **Outlook:** after the trials and his time in the vampire realm, he's very closed-off and untrusting.
 
 ## DM threads
+- DM-only summary: [[Ren Wynknight (DM)]]
 - Who ran the trials that infused him, and what results did they want?
 - Whose army took Rowan and the other boys, and what became of them?
 - Where is Sarah now? Did she stay at the orphanage?
