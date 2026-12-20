@@ -242,9 +242,10 @@ The Baylock riders stop the cart.
     - He calls on the players to aid the Vargborn in this fight against the criminals.
 - **Freeze time here.** Give the players time to decide who to fight for.
     - *Insight* while deciding: the Baylocks essentially run Samudra and are a very big organization, so having them as an ally would be good. The characters don't know this unless they make the check.
-- Cedric, Edward, Elator and Nerira fight on whichever side the players pick.
-    - Except Cedric: he refuses to fight for the Baylocks. If the players end up fighting him, he uses his teleportation scroll to escape.
-    - Edward, Elator and Nerira follow Cedric. Elator and Nerira don't know the players all that well. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks. They recognize they can't take down both sides, so they need to pick one.
+- Cedric, Edward, Elator and Nerira fight on whichever side the players pick. They recognize they can't take down both sides, so they need to pick one.
+    - Except Cedric: he refuses to fight for the Baylocks. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks.
+        - If the players end up fighting him, he uses his teleportation scroll to escape.
+        - Edward, Elator and Nerira follow Cedric. Elator and Nerira don't know the players all that well.
 - If the players choose no side, they are all knocked out.
     - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
     - The Vargborn bring them back to their camp. The players wake up there in the care of the Vargborn, who recognize that they aren't like the other people who were there. The Vargborn treat them as friendly enough, like acquaintances.
@@ -283,11 +284,11 @@ After the fight, the leader of whichever faction they fought for approaches them
     - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
     - **Cedric's crew** doesn't travel with the party. Cedric has other people to save. He wants to help Nerira and Elator, and he still wants to be friends with the party. Edward follows Cedric wherever he goes, and Elator follows Nerira.
+    - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
+    - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     - **Work in progress – the hook that keeps the party together:** when Nol talks to her, [[Ragna]] tells him something powerful is blocking her view of the entity inhabiting his pendant. That sets the party on a quest to a nearby settlement that's been overrun, say by undead. From there, they learn of a [[Vampires|vampire]] set up near [[Samudra]].
         - By this point Samudra is more or less under siege by that vampire. The Baylocks are doing their best to contain it, but it grows more powerful by the day and will eventually take Samudra.
         - The Wanderer would want to kill the vampire that's becoming a nuisance to Samudra.
-    - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
-    - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     - **Reasons to go to [[Samudra]]:** each character should want to go there. Many of these carry over between the two endings.
         - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
         - **Lucius:**
