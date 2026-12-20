@@ -9,3 +9,8 @@ A lot of people inside Enderaal thought the bad thing was only happening for now
 People also trusted the government. The [[Augustinian Oligarchy|Oligarchy]] is in control of every province, with no war between them, and people were very loyal to it and to their companies. The government told them it was fine and that it had everything contained. It never let the public know what was really going on.
 
 The isolation order, the law that says people must stay inside and cannot leave, is recent. It came two years after the Rift.
+
+## After the Wall
+When the Wall went up, loyalty dropped sharply. Enderaal had essentially been abandoned by its government. The three big companies ([[Impact Mining]], [[Deep Blue Piscary]] and [[Flatbed Harvesting]]) are now all gone, overthrown by various groups or evolved into completely different entities.
+
+Enderaal is cut off from the rest of the world in pretty much every way. The exceptions are the supply convoys and, secretly, the government's experiments (**DM only**, see [[Augustinian Oligarchy]]).
