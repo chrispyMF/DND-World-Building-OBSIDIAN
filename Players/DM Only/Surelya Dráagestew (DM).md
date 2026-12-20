@@ -10,7 +10,7 @@ tags: [player, pc, dm-only]
 Surelya is a shrewd Enderaal trader in her mid-thirties who loves the danger of the road more than the profit. At [[The Rift]], something not of this world took her son Sawyer, and she now runs supplies across [[The Madlands]] while chasing rumors of a human child traveling with [[Vampires|vampires]].
 
 ## Plans for later sessions (tentative)
-- Sawyer is alive. Much later, she'll find he has been put up for trial in experiments that try to artificially create sorcerers and mages by injecting people with concentrated force entities. He wasn't sacrificed, but he was put up for the trials. (Compare the blood hunter trials in [[Enderaal Background & Info]] and [[Ren Wynknight (DM)]].)
+- Sawyer is alive. Much later, she'll find he has been put up for trial in experiments that try to artificially create sorcerers and mages by injecting people with concentrated spirit entities. He wasn't sacrificed, but he was put up for the trials. (Compare the blood hunter trials in [[Enderaal Background & Info]] and [[Ren Wynknight (DM)]].)
 - Sawyer's father is also alive, and is probably going to be evil.
 
 ## People they know

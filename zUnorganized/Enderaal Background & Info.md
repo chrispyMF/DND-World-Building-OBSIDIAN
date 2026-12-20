@@ -114,7 +114,7 @@ Ranger - same as previous two
 
 Sorcerer, Wizard, Warlock - Explained earlier
 
-Blood Hunter - People who have undergone secret trials in order to artificially infuse them with force entities. Trials are not known to the public, most see them in a similar way to other mages. Blood Hunters are very rare as %99.9 of candidates die during the trials.
+Blood Hunter - People who have undergone secret trials in order to artificially infuse them with spirit entities. Trials are not known to the public, most see them in a similar way to other mages. Blood Hunters are very rare as %99.9 of candidates die during the trials.
 
 Paladin, Cleric - More culty than a mainstream religion. All of them were devout believers of some kind of deity (varying greatly by region/culture). After the rift, believers who were merged with spiritual entities gained their “divine” powers. It is unknown to people at this time why the effects of merges were so different on these people. Most consolidated under the banner of the Hand of the Divine. The Hand is the religion encompassing every “pagan” into a singular order. The Hand as an order is less focused on worshiping gods now as much as the “worship” those blessed with holy powers. They believe their clerics and paladins to be messengers or executors of various gods’ wills.
 

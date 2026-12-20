@@ -58,6 +58,6 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - **The Madness:** it's the vampire realm, described as not too different from Enderaal, with vampire society built around dominating others ([[Enderaal Background & Info]]).
 - **His mother's kidnapping:** it fits the old "tales or legends" of blood-drinking humans from before the Rift.
 - **Being half-vampire:** half-vampires normally must constantly feed and hide among humans, but Ren has been genetically modified so he doesn't need to drink blood. Fangs usually give vampires away, and mages can magically reveal them.
-- **Blood hunters:** they're made by secret trials that infuse "force entities," and 99.9% of candidates die.
+- **Blood hunters:** they're made by secret trials that infuse "spirit entities," and 99.9% of candidates die.
 - **The army:** the vampire lords led armies through Enderaal at the Rift. Rowan was taken into his lord's army before it.
 - **The convoy:** the convoys are pushed by convicts and prisoners who never come back out. The road heads toward [[Samudra]], where the lab is.

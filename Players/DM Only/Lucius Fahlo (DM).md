@@ -11,7 +11,7 @@ Lucius is an aging, Enderaal-born cleric from [[Girand]] who lost faith in the H
 
 ## His faith and his powers
 - Before the Rift there was no central religion, just many smaller, pagan-like faiths. Lucius was presumably a follower of one of them, and those faiths later consolidated into the Hand of the Divine.
-- At some point after [[The Rift]], he was infused with a force or spirit entity. That's where his powers come from.
+- At some point after [[The Rift]], he was infused with a spirit entity. That's where his powers come from.
     - How holy people get their powers is unknown to people in the world. They imagine it as being blessed by a god.
     - His sheet describes his magic as self-taught from old writings and scrolls; the entity is the real source of the power.
 
