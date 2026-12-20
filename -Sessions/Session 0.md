@@ -1,6 +1,6 @@
 # Session 0 – The Convoy
 
-The party starts split into two groups that run in parallel on the same morning. Group one ([[Nol Zerik|Nol]] & [[Lucius Fahlo|Lucius]]) is at Cedric's camp; group two ([[The Wanderer]] & [[Surelya Dráagestew|Surelya]]) is at [[Ironmouth Gate]]. The two groups converge at one point while the convoy is making its way to its destination. The 5th player slots into one of the groups once their character is ready.
+The party starts split into two groups that run in parallel on the same morning. Group one ([[Nol Zerik|Nol]] & [[Lucius Fahlo|Lucius]]) is at Cedric's camp; group two ([[The Wanderer]] & [[Surelya Dráagestew|Surelya]]) is at [[Ironmouth Gate]]. The two groups converge at one point while the convoy is making its way to its destination. [[Ren Wynknight|Ren]] joins on the convoy itself, as one of the prisoners pushing it.
 
 ---
 
@@ -165,6 +165,9 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
     - If they inspect it: wheat, barley and other grains, loads of fresh meat, and medicinal herbs, among other supplies.
 - **The Prisoners** – convoys aren't really guarded by guards. The Military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
     - They're borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
+
+***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He heard rumors that one of his friends may be in Enderaal, and was caught trying to cross the border into Enderaal without being detected.
+
 - **The Volunteers** – the guards who go with a convoy are usually volunteers, sometimes military soldiers.
     - **DM only:** every one of the volunteers with this convoy, trustworthy-looking or not, is a member of [[The Baylock Syndicate]] in disguise.
 
@@ -179,7 +182,7 @@ Group two's options:
     - ***Holloway*** (nearly asleep after devouring his meal) "If they're as untrustworthy as you tell me, then follow behind at a distance, and if anything sketchy happens, intervene."
         - They say this because they simply don't have enough volunteers to protect the convoy, and they don't want to sacrifice their own men to do it.
 
-The convoy sets off, with Surelya marching alongside it and the Wanderer stalking it from a distance.
+The convoy sets off, with Ren pushing it alongside the other prisoners, Surelya marching beside it, and the Wanderer stalking it from a distance.
 
 **ON THE ROAD.**
 
@@ -214,6 +217,7 @@ The Baylock riders stop the cart.
 - The disguised guards reveal who they are and give an ultimatum:
     - ***Baylocks*** "Either you join us, or we kill you."
 - Several of the prisoners agree to join them. The rest are killed.
+    - Ren gets the same ultimatum as the other prisoners.
 - The Baylocks then stop the players and start questioning them. As the players stall for time, a war horn sounds in the distance.
     - ***Baylocks*** "Oh, shit!"
 
@@ -270,3 +274,4 @@ After the fight, the leader of whichever faction they fought for approaches them
         - **The Wanderer** (Vargborn ending): if he questions the Jarl, Halvard is open to telling him how people are treated in Samudra and about the power at play there.
             - Alternatively, a *History check (DC 12)* lets him recall how Samudra is run now.
         - **Surelya:** TBD (she already has reasons of her own).
+        - **Ren:** TBD.
