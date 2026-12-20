@@ -9,6 +9,12 @@ tags: [player, pc, dm-only]
 ## Summary
 Lucius is an aging, Enderaal-born cleric from [[Girand]] who lost faith in the Hand of the Divine and now wanders to help people harmed by the Madness. He wants to uncover the origins of [[The Rift]] and restore Enderaal, but underneath that he hopes to find his lost family and his childhood friend Elian.
 
+## His faith and his powers
+- Before the Rift there was no central religion, just many smaller, pagan-like faiths. Lucius was presumably a follower of one of them, and those faiths later consolidated into the Hand of the Divine.
+- At some point after [[The Rift]], he was infused with a force or spirit entity. That's where his powers come from.
+    - How holy people get their powers is unknown to people in the world. They imagine it as being blessed by a god.
+    - His sheet describes his magic as self-taught from old writings and scrolls; the entity is the real source of the power.
+
 ## People they know
 - **His family** – modest. They moved to Girand through ties with the local mining families. He left them, and where they are now is unknown.
 - **Elian Voss** – his childhood best friend, the outgoing son of a Girand mining family. They promised to leave Girand together.
