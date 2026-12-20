@@ -166,7 +166,7 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
 - **The Prisoners** – convoys aren't really guarded by guards. The Military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
     - They're borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
 
-***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He survived the experiments that made him a blood hunter and escaped, but was caught again.
+***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He survived the experiments that made him a blood hunter and was tossed out, but was caught again.
 
 - **DM only:** unbeknownst to him, he's cargo on the transport to [[Samudra]], where a still-operational underground lab manufactures blood hunters and runs experiments.
 

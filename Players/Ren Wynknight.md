@@ -18,7 +18,7 @@ aliases: [Ren, Renny]
 - **Separation:** seven months before the Rift, the army came to the orphanage and took most of the boys who seemed promising. Rowan, athletic and naturally built, was taken. Ren wasn't.
 - **The trials:** after the Rift, he doesn't know how he ended up in the human realm. He remembers being experimented on and infused with forced entities. They didn't get the results they wanted and tossed him out into the human realm. The trials made him a blood hunter, with a unique ability to make weapons out of blood.
 - **Goal:** for the last 3 years he's been searching for Rowan and Sarah.
-- **Capture:** he survived the experiments and escaped, but was caught again. In [[Session 0]] he's one of the prisoners on the convoy. He has never been outside the Wall.
+- **Capture:** he survived the experiments and was tossed out, but was caught again. In [[Session 0]] he's one of the prisoners on the convoy. He has never been outside the Wall.
 - **Blood weapons:** reserved for when there's no other option. He uses normal gear to blend in.
 - **Look:** he has trained a lot over these 3 years and become pretty built.
 - **Outlook:** after the trials and his time in the vampire realm, he's very closed-off and untrusting.
