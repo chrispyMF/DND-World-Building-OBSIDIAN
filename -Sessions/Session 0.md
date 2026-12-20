@@ -278,6 +278,7 @@ After the fight, the leader of whichever faction they fought for approaches them
     - The shadowy humanoid watching Nol in the tent.
     - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
+    - **Work in progress – the hook that keeps the party together:** when Nol talks to her, [[Ragna]] tells him something powerful is blocking her view of the entity inhabiting his pendant. That sets the party on a quest to a nearby settlement that's been overrun, say by undead. From there, they learn of a [[Vampires|vampire]] set up near [[Samudra]].
     - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
     - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     - **Reasons to go to [[Samudra]]:** each character should want to go there. Many of these carry over between the two endings.
