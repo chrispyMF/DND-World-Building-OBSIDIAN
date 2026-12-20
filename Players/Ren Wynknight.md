@@ -26,7 +26,7 @@ aliases: [Ren, Renny]
 ## DM threads
 - DM-only summary: [[Ren Wynknight (DM)]]
 - Who ran the trials that infused him, and what results did they want? (See [[Ren Wynknight (DM)]].)
-- Whose army took Rowan and the other boys, and what became of them?
+- What became of Rowan and the other boys the army took? (See [[Ren Wynknight (DM)]].)
 - Where is Sarah now? Did she stay at the orphanage?
 - How did he cross into the human realm? (See [[Ren Wynknight (DM)]].)
 - His half-vampire side: does he need to feed, and does he have fangs to hide? (See Vampires/Half-Vampires in [[Enderaal Background & Info]].)

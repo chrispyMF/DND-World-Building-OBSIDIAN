@@ -13,6 +13,8 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - Ren remembers it as an orphanage, or an orphanage-like experience. In reality, he was more like a child slave to a very powerful vampire lord.
 - That's how vampire culture works on the other side. It's hyper-competitive and brutal about power, and everyone does what's in their own interest to gain it, including kidnapping children.
 - Rowan and Sarah are vampires.
+- The army that took Rowan, before the Rift, belonged to the same vampire lord they were enslaved to.
+- **Ren's end goal:** find where Rowan is.
 
 ## How he crossed over
 - Early in [[The Rift]], Ren came from the vampire world into the human world. He doesn't remember how.
@@ -33,13 +35,14 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 
 ## To do
 - [ ] Decide what is pulling Ren away from Enderaal.
+- [ ] Name the vampire lord who enslaved Ren, Rowan and Sarah.
 
 ## People they know
 - **His mother** – a human kidnapped into the vampire realm before the Rift. She died in prison a few years after he was born.
 - **Rowan** – a vampire, and his best friend, two years older. He called Ren "Renny." The army took him seven months before the Rift.
 - **Sarah** – a vampire, fourteen years older, and a mother figure. She found him on the streets and brought him to the orphanage.
 - **The "orphanage"** – about 15 kids and 4 adults, as he remembers it. In reality it served a powerful vampire lord.
-- **The army** – took the promising boys from the orphanage.
+- **The army** – the enslaving vampire lord's army. It took the promising boys from the orphanage before the Rift.
 - **His captors** – the [[Augustinian Oligarchy|Augustinian government]], which experiments on captured vampires to build weapons against them.
 - **The Wall soldiers who caught him**, and the other convoy prisoners, in [[Session 0]].
 
@@ -55,5 +58,5 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - **His mother's kidnapping:** it fits the old "tales or legends" of blood-drinking humans from before the Rift.
 - **Being half-vampire:** half-vampires must constantly feed and hide among humans. Fangs usually give vampires away, and mages can magically reveal them.
 - **Blood hunters:** they're made by secret trials that infuse "force entities," and 99.9% of candidates die.
-- **The army:** the vampire lords led armies through Enderaal at the Rift. Rowan may have come through with one.
+- **The army:** the vampire lords led armies through Enderaal at the Rift. Rowan was taken into his lord's army before it.
 - **The convoy:** the convoys are pushed by convicts and prisoners who never come back out. The road heads toward [[Samudra]], where the lab is.
