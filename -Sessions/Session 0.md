@@ -237,6 +237,7 @@ The Baylock riders stop the cart.
     - *Insight* while deciding: the Baylocks essentially run Samudra and are a very big organization, so having them as an ally would be good. The characters don't know this unless they make the check.
 - Cedric, Edward, Elator and Nerira fight on whichever side the players pick. They recognize they can't take down both sides, so they need to pick one.
 - If the players choose no side, they are all knocked out.
+    - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
 
 **AFTERMATH.** - *Either way, the plot leads into Samudra.*
 
