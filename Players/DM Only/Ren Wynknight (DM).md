@@ -30,7 +30,8 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - He was caught trying to cross [[The Great Eastern Wall|the Wall]], because he feels something pulling him away from Enderaal.
 
 ## The convoy and the lab
-- The "scan" isn't technology, just a spell like *detect evil and good*: a human reads as good, a vampire as evil. Ren reads oddly, as both, because half-vampires are especially rare.
+- The "scan" isn't technology, just a spell like *detect evil and good*: a human reads as good, a vampire as evil. On Ren it acts strangely: it won't say whether he's good or evil, human or vampire, because half-vampires are especially rare.
+- When he was caught, the guards took him to a superior officer. The officer recognized his name as a government experiment and knew what to do: send him back to the lab, on the assumption that he had escaped.
 - He's classified as government property. The people at the Wall are very loyal to the government, so instead of executing him they sent him back.
 - After his capture at the Wall, unbeknownst to him, he's cargo on the transport to [[Samudra]].
 - In Samudra there is a still-operational underground lab where they manufacture blood hunters and run experiments. It's run by the [[Augustinian Oligarchy|Augustinian government]], so the weapon they released is being brought back in.
