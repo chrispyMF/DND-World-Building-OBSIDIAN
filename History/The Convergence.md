@@ -1,6 +1,6 @@
 The Convergence is the grander event in which the two realities, reality and The Madness, fully merge into one and all hell breaks loose. Where [[The Rift]] opened tears between the two and was contained to [[Enderaal]], the Convergence would combine them into a single plane of existence.
 
-It hasn't happened yet. Humans first learned of it when the [Kingdom name] captured and interrogated a [[Vampires|vampire]] lord, who revealed that causing the Convergence is the vampires' purpose in reality. The lord died shortly after being interrogated.
+It hasn't happened yet. Humans first learned of it when the [[Augustinian Oligarchy]] captured and interrogated a [[Vampires|vampire]] lord, who revealed that causing the Convergence is the vampires' purpose in reality. The lord died shortly after being interrogated.
 
 The vampire lords war with each other because they believe that whoever starts the Convergence, or is the most powerful when it starts, will become the supreme ruler of the new world. In theory, they believe it will bring them power.
 

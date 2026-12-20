@@ -16,6 +16,7 @@ player:
 - **Tone (player's note):** this is a search, not a revenge story.
 
 ## DM threads
+- DM-only summary: [[Surelya Dráagestew (DM)]]
 - Who or what took Sawyer, and why a child?
 - Rumors of a human child in the company of vampires.
 - Her old trade contacts and routes. Who was the mining equipment for? (Likely [[Impact Mining]] in [[Girand]].)

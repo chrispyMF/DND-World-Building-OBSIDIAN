@@ -31,17 +31,17 @@ It’s important to mention that the normal world is not inhabited by any otherw
 
 Not much was known about The Madness prior to [[The Rift]] 3 years ago. To this day not much is known about the actual cause of The Rift. The Rift was an event that took place in [[The Madlands|Madlands]]/[[Enderaal]] in which the vampires were able to successfully open rifts/tears in reality and move between The Madness and reality. Although multiple appearances of vampires were recorded throughout history, this event ushered an unprecedented amount of them into reality. Following their vampire “lords” into reality was a large number of monstrous creatures. 
 
-Powerful vampires known only as “lords” rapidly lead their malicious armies through the unprepared Madlands/Enderaal. While the vampires universally saw humans as their enemies, they also warred with each other for dominance and control over sections of land. Their intentions were not known to the human world until the [Kingdom name] successfully captured and interrogated a vampire lord for information. From this, humans gained the insight that the vampires purpose here was to cause a phenomenon known as [[The Convergence]]. While The Rift was contained only to Madlands/Enderaal, The Convergence is speculated to be an event where reality and The Madness combine into one plane of existence.
+Powerful vampires known only as “lords” rapidly lead their malicious armies through the unprepared Madlands/Enderaal. While the vampires universally saw humans as their enemies, they also warred with each other for dominance and control over sections of land. Their intentions were not known to the human world until the [[Augustinian Oligarchy]] successfully captured and interrogated a vampire lord for information. From this, humans gained the insight that the vampires purpose here was to cause a phenomenon known as [[The Convergence]]. While The Rift was contained only to Madlands/Enderaal, The Convergence is speculated to be an event where reality and The Madness combine into one plane of existence.
 
-Until now, [Kingdom Name] had set up a large [[The Great Eastern Wall|wall]] manned with a majority of the kingdom’s total army. The army has been instructed not to let anyone through regardless of status, beliefs, occupation, age, gender, etc. Anyone who tries to cross the wall is to be immediately executed. The reasoning for this is that vampires are able to blend in with humans, they not only appear very similar but are also able to shapeshift and take on other forms. Nobody is allowed in or out of Madlands/Enderaal. 
+Until now, [[Augustinian Oligarchy|Augustine]] had set up a large [[The Great Eastern Wall|wall]] manned with a majority of the kingdom’s total army. The army has been instructed not to let anyone through regardless of status, beliefs, occupation, age, gender, etc. Anyone who tries to cross the wall is to be immediately executed. The reasoning for this is that vampires are able to blend in with humans, they not only appear very similar but are also able to shapeshift and take on other forms. Nobody is allowed in or out of Madlands/Enderaal. 
 
   
 
 ## Magic and its rise to prominence:
 
-Magic never existed as a force of nature or anything in reality prior to [[The Rift]]. As up to date human knowledge goes, magic and its users were created as a result of The Rift. Scholars' main theory to explain the existence of magic is that The Madness is home to “spiritual entities,” featureless and figureless beings constructed of pure power. During the Rift it is speculated that these beings were transferred from The Madness to reality, happening to appear in the exact location of a person in reality. This would then merge the person with the entity, causing the person to become imbued with magical powers. These special people became known as sorcerers. From the original sorcerers came an entire wave of devout students and disciples of them that vowed to study sorcerers and magic in order to try and communicate with entities. These disciples have seen moderate success with their studies, although are not able to channel raw magic quite like the original sorcerers. 
+Magic never existed as a force of nature or anything in reality prior to [[The Rift]]. As up to date human knowledge goes, magic and its users were created as a result of The Rift. Scholars' main theory to explain the existence of magic is that The Madness is home to “spirit entities,” featureless and figureless beings constructed of pure power. They are invisible, pretty much imperceivable spirits that inhabit and control the flow of magic around the world. During the Rift it is speculated that these beings were transferred from The Madness to reality, happening to appear in the exact location of a person in reality. This would then merge the person with the entity, causing the person to become imbued with magical powers. These special people became known as sorcerers. From the original sorcerers came an entire wave of devout students and disciples of them that vowed to study sorcerers and magic in order to try and communicate with entities. These disciples have seen moderate success with their studies, although are not able to channel raw magic quite like the original sorcerers. 
 
-Warlocks are an interestingly rare group of people. Being very secretive to their techniques, very few exist. It’s unknown whether it’s because groups of warlocks are very selective of their initiates or if the initiates simply die during the process. Either way most speculate the process to have something to do with spiritual entities.
+Warlocks are an interestingly rare group of people. Being very secretive to their techniques, very few exist. It’s unknown whether it’s because groups of warlocks are very selective of their initiates or if the initiates simply die during the process. Either way most speculate the process to have something to do with spirit entities.
 
 Regardless of magic class, most mages are looked down upon by the common eye. Although many have helped the world, most common folk are simply scared by their supernatural abilities. Most governments however, consider them useful for affairs such as constructing buildings, military service, or as governmental advisors. Most mages are often academics with a keen interest in The Madness. 
 
@@ -89,7 +89,7 @@ Three major cities below:
 5. Why are the player characters inside the wall?
     
 
-Many people were simply trapped inside the [[The Great Eastern Wall|wall]] when [[Augustinian Oligarchy|the Oligarchy]] gave the order to isolate [[Enderaal]] two years after [[The Rift]]. These people range very widely in profession and social class. Other people inside the wall chose to illegally pass into Enderaal in search of wealth, fame, power, or knowledge. Many small time smugglers, gangs, criminals, and bandits crossed into Enderaal in hopes of staking claim over some of the now abandoned land. Other illegal guests include many mages and academics, hoping to gain an insight into The Madness, spiritual entities, or [[Vampires|vampires]].
+Many people were simply trapped inside the [[The Great Eastern Wall|wall]] when [[Augustinian Oligarchy|the Oligarchy]] gave the order to isolate [[Enderaal]] two years after [[The Rift]]. These people range very widely in profession and social class. Other people inside the wall chose to illegally pass into Enderaal in search of wealth, fame, power, or knowledge. Many small time smugglers, gangs, criminals, and bandits crossed into Enderaal in hopes of staking claim over some of the now abandoned land. Other illegal guests include many mages and academics, hoping to gain an insight into The Madness, spirit entities, or [[Vampires|vampires]].
 
 6. Which races can players choose? Are there any that don't exist in this world?
     
@@ -114,9 +114,9 @@ Ranger - same as previous two
 
 Sorcerer, Wizard, Warlock - Explained earlier
 
-Blood Hunter - People who have undergone secret trials in order to artificially infuse them with force entities. Trials are not known to the public, most see them in a similar way to other mages. Blood Hunters are very rare as %99.9 of candidates die during the trials.
+Blood Hunter - People who have undergone secret trials in order to artificially infuse them with spirit entities. Trials are not known to the public, most see them in a similar way to other mages. Blood Hunters are very rare as %99.9 of candidates die during the trials.
 
-Paladin, Cleric - More culty than a mainstream religion. All of them were devout believers of some kind of deity (varying greatly by region/culture). After the rift, believers who were merged with spiritual entities gained their “divine” powers. It is unknown to people at this time why the effects of merges were so different on these people. Most consolidated under the banner of the Hand of the Divine. The Hand is the religion encompassing every “pagan” into a singular order. The Hand as an order is less focused on worshiping gods now as much as the “worship” those blessed with holy powers. They believe their clerics and paladins to be messengers or executors of various gods’ wills.
+Paladin, Cleric - More culty than a mainstream religion. All of them were devout believers of some kind of deity (varying greatly by region/culture). After the rift, believers who were merged with spirit entities gained their “divine” powers. It is unknown to people at this time why the effects of merges were so different on these people. Most consolidated under the banner of the Hand of the Divine. The Hand is the religion encompassing every “pagan” into a singular order. The Hand as an order is less focused on worshiping gods now as much as the “worship” those blessed with holy powers. They believe their clerics and paladins to be messengers or executors of various gods’ wills.
 
 Druids/Monks - Even more culty than The Hand. Druids are very odd secretive circles that meet only at natural landmarks in the world. Each circle has its own rules and beliefs and circles barely interact with each other. However, they all have one thing in common, a respect for nature and the matter of both worlds. Most believe them to be weird or even crazy. They often believe that The Convergence is already upon the world and have discovered ways to “reach into the other side” and draw on spiritual powers of nature.
 
@@ -152,7 +152,7 @@ The three major cities are still around although significantly changed from what
 19. How do survivors get food, trade and defend themselves?
     
 
-Survivors theoretically get food from monthly supply crates sent in from the outside world. These crates are carried in convoys and are the source of the only life that goes into the zone. The convoys are manned by convicts and prisoners as once they go in, they don’t come back out. Convoys are often lost or robbed on their way to their destinations.
+Survivors theoretically get food from monthly supply crates sent in from the outside world. These crates are carried in convoys and are the source of the only life that goes into the zone. The convoys are manned by convicts and prisoners as once they go in, they don’t come back out. Convoys are often lost or robbed on their way to their destinations. There are multiple supply runs into Enderaal each month through different points, not just one. The convoys bring in a lot of goods, but the cities still produce goods of their own. It just isn't enough to maintain the populations that live there.
 
 20. What currency is used inside the wall? Is coin still worth anything there?
     
@@ -265,10 +265,10 @@ Sorcerers are extremely rare with just over a hundred known to exist in the enti
 
 Mage schools are uncommon but do exist. Wizards usually see themselves as generic scholars who happen to gain unnatural abilities through their studies of the unknown.
 
-43. How do mages communicate with spiritual entities?
+43. How do mages communicate with spirit entities?
     
 
-Spiritual entities do not have a voice of their own and do not speak. They just exist. Sorcerers know and can feel one residing inside them but are unable to communicate with it.
+Spirit entities do not have a voice of their own and do not speak. They just exist. Sorcerers know and can feel one residing inside them but are unable to communicate with it.
 
 44. What happens to someone who fails the warlock initiation?
     
