@@ -9,12 +9,19 @@ tags: [player, pc, dm-only]
 ## Summary
 Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wall]] who paid to be smuggled into [[Enderaal]] for riches and to help the people he once ignored. In a ruined border town he picked up a sword-shaped pendant that made him a warlock bound to an unknown patron in the Madness, which is now pulling him toward it.
 
+## The pendant
+- Nol doesn't know what the pendant does yet. Finding out is one of his goals.
+- By picking it up, he has essentially made a pact with a [[Vampires|vampire]]. His patron is that vampire, and he's now something like a slave to them.
+
+## To do
+- [ ] Flesh out the pendant's owner. Current idea: it belonged to a higher-up vampire, but not the highest. They're still subservient to a vampire lord. They lost the pendant or died, and that's how Nol gained his powers.
+
 ## People they know
 - **Asra Dolus** – the smuggler who got him across the Wall.
 - **The drunk at the bar** – unnamed; his talk of riches sent Nol over the Wall.
 - [[Cedric Smith]] – found him unconscious in the ruins and took him in.
 - [[Edward Lau]], [[Elator Vaelen]], [[Nerira Vaelen]], [[Lucius Fahlo]] – the others at Cedric's camp in [[Session 0]].
-- **His patron** – unknown, somewhere in the Madness. Not yet met.
+- **His patron** – a vampire, through the pendant. Not yet met.
 - His fellow guards and officers at the Wall.
 
 ## Places they've been

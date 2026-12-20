@@ -21,7 +21,7 @@ player:
 - DM-only summary: [[Nol Zerik (DM)]]
 - Next time he sleeps after [[Session 0]]: visions of a grand gothic castle along the coast, and a voice telling him to seek it and gain its power and knowledge. (Likely the vampire castle west of [[Samudra]].)
 - Who is Asra Dolus, and does he still run people across the Wall?
-- What is the pendant, and what does the patron want?
+- What is the pendant, and what does the patron want? Nol doesn't know yet; finding out is one of his goals. (Answer in [[Nol Zerik (DM)]].)
 - The shadowy humanoid watching Nol in the tent in [[Session 0]].
 - Nol deserted, and the Wall's rule is to execute anyone who crosses.
 
