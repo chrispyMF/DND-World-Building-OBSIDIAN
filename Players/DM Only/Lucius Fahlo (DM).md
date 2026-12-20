@@ -33,6 +33,6 @@ Lucius is an aging, Enderaal-born cleric from [[Girand]] who lost faith in the H
 
 ## Lore ties
 - **Girand:** [[Impact Mining]]'s city, the richest in Enderaal. It poached ex-soldiers from [[Samudra]] and feuded with [[Solyan]].
-- **The Hand of the Divine:** a cult-like order uniting the "pagan" faiths. It reveres people blessed with holy powers, who got those powers by merging with spiritual entities.
+- **The Hand of the Divine:** a cult-like order uniting the "pagan" faiths. It reveres people blessed with holy powers, who got those powers by merging with spirit entities.
 - **His quest:** the origins of the Rift fit the mages and academics who came into Enderaal to study the Madness. The cause is speculated to be a vampire powerful enough to open a tear.
 - **Toward Samudra:** in the Baylock ending there's a sickness there; in the Vargborn ending the Baylocks are harming innocents there.

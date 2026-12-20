@@ -59,7 +59,7 @@ Stepping outside of the tent reveals a beautiful, sparse forest, its snow covere
 
 - Unlike her quiet, reserved brother, she is more outspoken.
 - She is still somewhat secretive about who she is and what her "condition" is.
-    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Rift]].
+    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spirit entity occupied exactly the same position as a person during [[The Rift]].
 
 If Nol or Lucius chooses to speak to her:
 
