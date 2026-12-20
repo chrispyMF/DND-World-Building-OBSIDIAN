@@ -29,7 +29,7 @@ aliases: [Ren, Renny]
 - What became of Rowan and the other boys the army took? (See [[Ren Wynknight (DM)]].)
 - Where is Sarah now? Did she stay at the orphanage?
 - How did he cross into the human realm? (See [[Ren Wynknight (DM)]].)
-- His half-vampire side: he doesn't need to drink blood (see [[Ren Wynknight (DM)]]). Does he have fangs to hide?
+- His half-vampire side: he doesn't need to drink blood (see [[Ren Wynknight (DM)]]). He still has his fangs.
 - His pull toward [[Samudra]] after [[Session 0]]: TBD.
 
 ## Backstory (from the player's sheet)

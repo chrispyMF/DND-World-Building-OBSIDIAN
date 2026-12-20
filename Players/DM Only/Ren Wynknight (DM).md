@@ -30,7 +30,8 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - He was caught trying to cross [[The Great Eastern Wall|the Wall]], because he feels something pulling him away from Enderaal.
 
 ## The convoy and the lab
-- Anyone who "scans" him knows he's classified as government property. The people at the Wall are very loyal to the government, so instead of executing him they sent him back.
+- The "scan" isn't technology, just a spell like *detect evil and good*: a human reads as good, a vampire as evil. Ren reads oddly, as both, because half-vampires are especially rare.
+- He's classified as government property. (How the guards know this is still open.) The people at the Wall are very loyal to the government, so instead of executing him they sent him back.
 - After his capture at the Wall, unbeknownst to him, he's cargo on the transport to [[Samudra]].
 - In Samudra there is a still-operational underground lab where they manufacture blood hunters and run experiments. It's run by the [[Augustinian Oligarchy|Augustinian government]], so the weapon they released is being brought back in.
 
@@ -57,7 +58,7 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 ## Lore ties
 - **The Madness:** it's the vampire realm, described as not too different from Enderaal, with vampire society built around dominating others ([[Enderaal Background & Info]]).
 - **His mother's kidnapping:** it fits the old "tales or legends" of blood-drinking humans from before the Rift.
-- **Being half-vampire:** half-vampires normally must constantly feed and hide among humans, but Ren has been genetically modified so he doesn't need to drink blood. Fangs usually give vampires away, and mages can magically reveal them.
+- **Being half-vampire:** half-vampires normally must constantly feed and hide among humans, but Ren has been genetically modified so he doesn't need to drink blood. Fangs usually give vampires away, and Ren still has his. Mages can magically reveal vampires.
 - **Blood hunters:** they're made by secret trials that infuse "spirit entities," and 99.9% of candidates die.
 - **The army:** the vampire lords led armies through Enderaal at the Rift. Rowan was taken into his lord's army before it.
 - **The convoy:** the convoys are pushed by convicts and prisoners who never come back out. The road heads toward [[Samudra]], where the lab is.
