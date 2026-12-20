@@ -156,7 +156,7 @@ Surelya, a shrewd trader, wants to be paid in information as well as money.
 
 Surelya accepts Holloway's deal and makes her way down to the convoy.
 
-**THE CONVOY.** - *Paid on delivery. Prisoners push it in; they never come back out.*
+**THE CONVOY.** - *Bound for [[Samudra]]. Paid on delivery. Prisoners push it in; they never come back out.*
 
 > [!quote] Read aloud
 > The snow keeps falling steadily as a horse-drawn wagon appears from the other side of the Wall, filled to the brim with barrels and crates of supplies. Prisoners push it through, each wrapped in a single pelt that is nowhere near warm enough; they look half-dead from the cold. As the wagon rolls inside, the iron gate slams down behind it. Waiting to meet it is a group of volunteers looking to guard it, a mixed lot. Some of them look a good deal more trustworthy than others.
@@ -196,7 +196,7 @@ The convoy sets off, with Ren pushing it alongside the other prisoners, Surelya 
 > [!quote] Read aloud
 > The road ahead isn't much of a road at all: a dirt path, edged here and there with stones. Snow lies thick on either side, broken only by stands of trees. Every so often a weathered sign points the way, and the convoy follows them toward Samudra. The volunteer guards amble along beside the wagon in no kind of formation, sloppy and unhurried, chatting among themselves as if they haven't a care in the world. They don't look like especially well trained fighters.
 
-- The path heads in the direction of [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
+- This convoy's destination is [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
 
 ---
 
