@@ -28,4 +28,4 @@ Surelya is a shrewd Enderaal trader in her mid-thirties who loves the danger of 
 - **Trapped inside:** she's an Enderaal native who was likely trapped when the Wall went up. The isolation order came two years after the Rift.
 - **Coin:** inside the Wall, coin is valued for its metal. Silver and gold still count; iron gets melted down.
 - **Who took Sawyer:** the rumors she chases match what's known about vampires, who can pass as human and shapeshift.
-- **The convoys:** the monthly supply convoys are the only goods coming in from outside, and they're often robbed. That's her market and her competition.
+- **Her supplies:** the monthly convoys bring in a lot of goods from outside, but the cities still produce their own, just not enough to sustain their populations. She trades in that gap. The convoys are often robbed, which keeps demand high.
