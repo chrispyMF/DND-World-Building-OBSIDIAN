@@ -9,6 +9,11 @@ tags: [player, pc, dm-only]
 ## Summary
 Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], he was captured, and experiments inside [[Enderaal]] made him a blood hunter able to shape weapons from blood. He survived, escaped and spent 3 years searching for Rowan and Sarah, only to be caught again. Now, without knowing it, he's cargo bound for a secret blood hunter lab in [[Samudra]].
 
+## The "orphanage"
+- Ren remembers it as an orphanage, or an orphanage-like experience. In reality, he was more like a child slave to a very powerful vampire lord.
+- That's how vampire culture works on the other side. It's hyper-competitive and brutal about power, and everyone does what's in their own interest to gain it, including kidnapping children.
+- Rowan and Sarah are vampires.
+
 ## How he crossed over
 - Early in [[The Rift]], Ren came from the vampire world into the human world. He doesn't remember how.
 - He was then captured. This was before many powerful vampires had taken root in [[Enderaal]] and before [[The Great Eastern Wall|the Wall]] went up.
@@ -22,9 +27,9 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 
 ## People they know
 - **His mother** – a human kidnapped into the vampire realm before the Rift. She died in prison a few years after he was born.
-- **Rowan** – his best friend, two years older. He called Ren "Renny." The army took him seven months before the Rift.
-- **Sarah** – fourteen years older, a mother figure. She found him on the streets and brought him to the orphanage.
-- **The orphanage** – about 15 kids and 4 adults.
+- **Rowan** – a vampire, and his best friend, two years older. He called Ren "Renny." The army took him seven months before the Rift.
+- **Sarah** – a vampire, fourteen years older, and a mother figure. She found him on the streets and brought him to the orphanage.
+- **The "orphanage"** – about 15 kids and 4 adults, as he remembers it. In reality it served a powerful vampire lord.
 - **The army** – took the promising boys from the orphanage.
 - **His captors** – from the human world, which wanted to experiment on vampires.
 - **Whoever caught him after his escape**, and the other convoy prisoners, in [[Session 0]].
