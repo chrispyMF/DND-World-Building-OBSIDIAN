@@ -239,6 +239,7 @@ The Baylock riders stop the cart.
 - If the players choose no side, they are all knocked out.
     - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
     - The Vargborn bring them back to their camp. The players wake up there in the care of the Vargborn, who recognize that they aren't like the other people who were there. The Vargborn treat them as friendly enough, like acquaintances.
+    - Halvard still offers [[Nol Zerik|Nol]] answers through [[Ragna|Ragna the Seer]].
 
 **AFTERMATH.** - *Either way, the plot leads into Samudra.*
 
