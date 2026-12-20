@@ -88,6 +88,9 @@ Cedric gathers everyone around the fire for his "announcement."
     - **Head-on** – actively protect the convoy alongside the guards, acting as a scout unit that goes ahead of it.
         - They know the convoy is going to [[Samudra]], so they scout ahead along the path the cart will take. They don't meet group two before the ambush.
         - While scouting ahead, they may find [[The Vargborn]].
+- **The Escape Plan** – he mentions that if anything goes really bad, he has a teleportation scroll that lets him teleport away.
+    - ***Cedric*** (earnest, steady) "And if it all goes wrong, don't wait on me. I've a scroll that'll get me clear."
+    - **DM only:** if the characters end up fighting against him, he teleports away. He's a relatively important NPC.
 - If the players refuse to go along with him (unlikely), Cedric can quietly remind them that he saved them and they owe him a favor. Keep this low-key.
 - After a little time for talk and role play, the group heads out immediately. We next see them when the convoy is being ambushed.
 
@@ -236,7 +239,7 @@ The Baylock riders stop the cart.
 - **Freeze time here.** Give the players time to decide who to fight for.
     - *Insight* while deciding: the Baylocks essentially run Samudra and are a very big organization, so having them as an ally would be good. The characters don't know this unless they make the check.
 - Cedric, Edward, Elator and Nerira fight on whichever side the players pick.
-    - Except Cedric: he refuses to fight for the Baylocks. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks. They recognize they can't take down both sides, so they need to pick one.
+    - Except Cedric: he refuses to fight for the Baylocks. If the players end up fighting him, he uses his teleportation scroll to escape. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks. They recognize they can't take down both sides, so they need to pick one.
 - If the players choose no side, they are all knocked out.
     - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
     - The Vargborn bring them back to their camp. The players wake up there in the care of the Vargborn, who recognize that they aren't like the other people who were there. The Vargborn treat them as friendly enough, like acquaintances.
