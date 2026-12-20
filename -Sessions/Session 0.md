@@ -23,7 +23,7 @@ It's a chilly autumn morning, light beams into a tent as the smell of burnt hair
 ***[[Edward Lau]] – Human Camp Chef*** (jovial, joking) - A large, rotund human from the province of [[Jin'Torei]], a medium sized region composed predominantly of mountain and jungle.
 
 - The chef of Cedric's crew and a master of [[Tau'Quan]].
-- He has been traveling with Cedric for over 5 years. He arrived in Enderaal and became trapped when the [[The Great Eastern Wall|Eastern Wall]] finished construction.
+- He and Cedric have been friends for over 5 years. They weren't traveling together before Cedric left the military. He arrived in Enderaal and became trapped when the [[The Great Eastern Wall|Eastern Wall]] finished construction.
 - He's an extremely friendly and social person, often joking and taking situations very light heartedly.
 - He offers to talk very briefly with Nol, but leaves after noticing the burning smell, storming out demanding to know who decided to start cooking without him.
     - ***Edward*** "Oh no, why did they start cooking without me?"
@@ -53,13 +53,16 @@ Stepping outside of the tent reveals a beautiful, sparse forest, its snow covere
     - DC 17 – The whole story of how he and his sister came to be on the run. Their parents are nobles from [[Aleon]], and their uncle currently holds the province's seat in the [[Augustinian Oligarchy|Augustinian Government]]. His family had very friendly relations with the [[Bramwell Family]] before [[The Rift|the Rift]], so he was offered a place at the prestigious Bramwell Academy in Girand. He and Nerira have been trapped in Enderaal since the Wall went up a year ago.
 - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
 - Will never reveal: anything about his sister's special powers, or who is looking for them.
-    - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer.
+    - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer, an experiment of the [[Augustinian Oligarchy|Augustinian government]] that isn't doing what it wanted.
 
 ***[[Nerira Vaelen]] – Elf, Elator's Older Sister*** (bright, direct, quick to smile) - Nerira shares many of her brother's characteristics, most prominently the refined, scholarly look. Unlike him, she has extremely blonde, almost ashen hair. She wears a light blue robe-like dress with a simple dagger sheathed at her waist.
 
 - Unlike her quiet, reserved brother, she is more outspoken.
 - She is still somewhat secretive about who she is and what her "condition" is.
-    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spiritual entity occupied exactly the same position as a person during [[The Rift]].
+    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is normally only created when a spirit entity occupied exactly the same position as a person during [[The Rift]].
+        - Nerira is different: she's an artificially created sorcerer. The [[Augustinian Oligarchy|Augustinian government]] subjected her to experiments, which is why her hair is white and why she has magical powers.
+        - She has a hard time remembering what happened around when the Rift came.
+        - Like [[Ren Wynknight|Ren]], she isn't exactly a failed experiment. She's on the run because she isn't doing what they wanted her to do.
 
 If Nol or Lucius chooses to speak to her:
 
@@ -86,6 +89,11 @@ Cedric gathers everyone around the fire for his "announcement."
 - **The Plan** – he asks the group how they'd like to go about it. Two options:
     - **Sneaky** – hide in the bushes along the route, wait for the convoy to be intercepted, then jump in and help the guards.
     - **Head-on** – actively protect the convoy alongside the guards, acting as a scout unit that goes ahead of it.
+        - They know the convoy is going to [[Samudra]], so they scout ahead along the path the cart will take. They don't meet group two before the ambush.
+        - While scouting ahead, they may find [[The Vargborn]].
+- **The Escape Plan** – he mentions that if anything goes really bad, he has a teleportation scroll that lets him teleport away.
+    - ***Cedric*** (earnest, steady) "And if it all goes wrong, don't wait on me. I've a scroll that'll get me clear."
+    - **DM only:** if the characters end up fighting against him, he teleports away. He's a relatively important NPC.
 - If the players refuse to go along with him (unlikely), Cedric can quietly remind them that he saved them and they owe him a favor. Keep this low-key.
 - After a little time for talk and role play, the group heads out immediately. We next see them when the convoy is being ambushed.
 
@@ -105,9 +113,9 @@ Cedric gathers everyone around the fire for his "announcement."
 - **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
     - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
 
-***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come in to sign up. He waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, he stalks it.
+***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but it doesn't come in to sign up. It waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, it stalks it.
 
-- His reason for being here: TBD.
+- Its reason for being here: TBD.
 
 **---INSIDE THE FORT---**
 
@@ -140,6 +148,7 @@ Surelya, a shrewd trader, wants to be paid in information as well as money.
 
 - ***Holloway*** (gruff, impatient) "Another one. Let me guess, you saw the posting."
     - "Pay's on delivery. Get the convoy where it's going and you'll be paid. Silver, not iron."
+        - **DM only:** on arrival in [[Samudra]], volunteers are supposed to be paid by the [[Augustinian Military]] that's theoretically in control there, or by its affiliated company, [[Deep Blue Piscary]]. That company hasn't really been around since just before the Wall went up, and the Military hasn't recognized that yet.
 - If Surelya presses about her child:
     - ***Holloway*** "I've heard things. A child, traveling in strange company. The details you get when the job's done."
         - He knows nothing; he's just playing along with the tip she was given.
@@ -156,7 +165,7 @@ Surelya, a shrewd trader, wants to be paid in information as well as money.
 
 Surelya accepts Holloway's deal and makes her way down to the convoy.
 
-**THE CONVOY.** - *Paid on delivery. Prisoners push it in; they never come back out.*
+**THE CONVOY.** - *Bound for [[Samudra]]. Paid on delivery. Prisoners push it in; they never come back out.*
 
 > [!quote] Read aloud
 > The snow keeps falling steadily as a horse-drawn wagon appears from the other side of the Wall, filled to the brim with barrels and crates of supplies. Prisoners push it through, each wrapped in a single pelt that is nowhere near warm enough; they look half-dead from the cold. As the wagon rolls inside, the iron gate slams down behind it. Waiting to meet it is a group of volunteers looking to guard it, a mixed lot. Some of them look a good deal more trustworthy than others.
@@ -166,7 +175,9 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
 - **The Prisoners** – convoys aren't really guarded by guards. The Military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
     - They're borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
 
-***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He heard rumors that one of his friends may be in Enderaal, and was caught trying to cross the border into Enderaal without being detected.
+***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He survived the experiments that made him a blood hunter and was tossed out. He feels something pulling him away from Enderaal, and was caught trying to cross the Wall out of it.
+
+- **DM only:** unbeknownst to him, he's cargo on the transport to [[Samudra]], where a still-operational underground lab, run by the [[Augustinian Oligarchy|Augustinian government]], manufactures blood hunters and runs experiments.
 
 - **The Volunteers** – the guards who go with a convoy are usually volunteers, sometimes military soldiers.
     - **DM only:** every one of the volunteers with this convoy, trustworthy-looking or not, is a member of [[The Baylock Syndicate]] in disguise.
@@ -190,11 +201,12 @@ The convoy sets off, with Ren pushing it alongside the other prisoners, Surelya 
 > Behind you, the gate slams closed. Over the sound of it, you catch whispers from the soldiers on the other side.
 
 - *Passive Perception 13*: the whispers are the soldiers wondering why they even bother sending the supplies in, if they never make it.
+    - It isn't up to the soldiers whether the convoys stop or go. They don't really care; they just want to live. Some think the convoys maybe arrive, some think they don't.
 
 > [!quote] Read aloud
 > The road ahead isn't much of a road at all: a dirt path, edged here and there with stones. Snow lies thick on either side, broken only by stands of trees. Every so often a weathered sign points the way, and the convoy follows them toward Samudra. The volunteer guards amble along beside the wagon in no kind of formation, sloppy and unhurried, chatting among themselves as if they haven't a care in the world. They don't look like especially well trained fighters.
 
-- The path heads in the direction of [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
+- This convoy's destination is [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
 
 ---
 
@@ -231,7 +243,13 @@ The Baylock riders stop the cart.
 - **Freeze time here.** Give the players time to decide who to fight for.
     - *Insight* while deciding: the Baylocks essentially run Samudra and are a very big organization, so having them as an ally would be good. The characters don't know this unless they make the check.
 - Cedric, Edward, Elator and Nerira fight on whichever side the players pick. They recognize they can't take down both sides, so they need to pick one.
+    - Except Cedric: he refuses to fight for the Baylocks. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks.
+        - If the players end up fighting him, he uses his teleportation scroll to escape.
+        - Edward, Elator and Nerira follow Cedric. Elator and Nerira don't know the players all that well.
 - If the players choose no side, they are all knocked out.
+    - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
+    - The Vargborn bring them back to their camp. The players wake up there in the care of the Vargborn, who recognize that they aren't like the other people who were there. The Vargborn treat them as friendly enough, like acquaintances.
+    - Halvard still offers [[Nol Zerik|Nol]] answers through [[Ragna|Ragna the Seer]].
 
 **AFTERMATH.** - *Either way, the plot leads into Samudra.*
 
@@ -259,19 +277,24 @@ After the fight, the leader of whichever faction they fought for approaches them
         - **Riding Horse** (CR 1/4): AC 10, HP 13 (2d10+2), Speed 60 ft. Hooves +5, 8 (2d4+3) bludgeoning. [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
 - **Loot:** the convoy's supplies (wheat, barley and other grains, fresh meat, medicinal herbs), spilled across the road.
 - **Secrets / threads:**
-    - Nerira is a sorcerer; she and Elator are being hunted.
+    - Nerira is an artificially created sorcerer, made by the Augustinian government's experiments; she and Elator are being hunted because she isn't doing what they wanted.
     - Holloway knows nothing about Surelya's son.
     - The volunteers are disguised Baylocks; the Syndicate resells convoy supplies in Samudra at a markup.
-    - The shadowy humanoid watching Nol in the tent.
+    - The shadowy humanoid watching Nol in the tent is, unbeknownst to him, his patron: the very powerful vampire he is now unknowingly a servant of, scrying on him.
+    - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
+    - **Cedric's crew** doesn't travel with the party. Cedric has other people to save. He wants to help Nerira and Elator, and he still wants to be friends with the party. Edward follows Cedric wherever he goes, and Elator follows Nerira.
     - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
     - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
+    - **Work in progress – the hook that keeps the party together:** when Nol talks to her, [[Ragna]] tells him something powerful is blocking her view of the entity inhabiting his pendant. That sets the party on a quest to a nearby settlement that's been overrun, say by undead. From there, they learn of a [[Vampires|vampire]] set up near [[Samudra]].
+        - By this point Samudra is more or less under siege by that vampire. The Baylocks are doing their best to contain it, but it grows more powerful by the day and will eventually take Samudra.
+        - The Wanderer would want to kill the vampire that's becoming a nuisance to Samudra.
     - **Reasons to go to [[Samudra]]:** each character should want to go there. Many of these carry over between the two endings.
         - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
         - **Lucius:**
             - *Baylock ending:* the Baylocks say there's a sickness going around in Samudra.
             - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
-        - **The Wanderer** (Vargborn ending): if he questions the Jarl, Halvard is open to telling him how people are treated in Samudra and about the power at play there.
-            - Alternatively, a *History check (DC 12)* lets him recall how Samudra is run now.
+        - **The Wanderer** (Vargborn ending): if it questions the Jarl, Halvard is open to telling it how people are treated in Samudra and about the power at play there.
+            - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
         - **Surelya:** TBD (she already has reasons of her own).
         - **Ren:** TBD.
