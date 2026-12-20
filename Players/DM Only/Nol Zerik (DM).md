@@ -36,4 +36,4 @@ Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wa
 - **Desertion:** anyone who crosses the Wall is to be executed on sight, and his dog tags still mark him as a soldier (see [[Enderaal Background & Info]]).
 - **Smuggling:** smuggling people in is a real and fairly easy business, which fits Asra.
 - **Warlocks:** they're rare and secretive, and patrons usually keep their warlocks as near-slaves. Patrons are usually unknown to the warlock.
-- **Where this leads:** his visions point to the gothic castle on the coast, likely the vampire castle west of [[Samudra]]. [[Ragna]] can sense his tie to it.
+- **Where this leads:** his visions point to the gothic castle on the coast, likely the vampire castle west of [[Samudra]]. When [[Ragna]] tries to read him, she senses her magic sense is being blocked by something.

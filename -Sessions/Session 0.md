@@ -284,7 +284,7 @@ After the fight, the leader of whichever faction they fought for approaches them
     - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
     - **Cedric's crew** doesn't travel with the party. Cedric has other people to save. He wants to help Nerira and Elator, and he still wants to be friends with the party. Edward follows Cedric wherever he goes, and Elator follows Nerira.
-    - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
+    - When they do talk, [[Ragna]] senses that her magic sense is being blocked by something.
     - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     - **Work in progress – the hook that keeps the party together:** when Nol talks to her, [[Ragna]] tells him something powerful is blocking her view of the entity inhabiting his pendant. That sets the party on a quest to a nearby settlement that's been overrun, say by undead. From there, they learn of a [[Vampires|vampire]] set up near [[Samudra]].
         - By this point Samudra is more or less under siege by that vampire. The Baylocks are doing their best to contain it, but it grows more powerful by the day and will eventually take Samudra.
