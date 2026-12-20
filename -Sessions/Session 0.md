@@ -299,4 +299,4 @@ After the fight, the leader of whichever faction they fought for approaches them
         - **The Wanderer** (Vargborn ending): if it questions the Jarl, Halvard is open to telling it how people are treated in Samudra and about the power at play there.
             - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
         - **Surelya:** the vampire lord near [[Samudra]] may know something about her son. [[The Baylock Syndicate|The Baylocks]] have a lot of connections too, so they might also know something.
-        - **Ren:** he searches out the vampires near [[Samudra]] on his own.
+        - **Ren:** he searches out the vampires near [[Samudra]] on his own, whether or not he has a direct lead.

@@ -37,7 +37,7 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 - In Samudra there is a still-operational underground lab where they manufacture blood hunters and run experiments. It's run by the [[Augustinian Oligarchy|Augustinian government]], so the weapon they released is being brought back in.
 
 ## Toward Samudra
-- He searches out the vampires near [[Samudra]] on his own.
+- He searches out the vampires near [[Samudra]] on his own, whether or not he has a direct lead.
 
 ## To do
 - [ ] Decide what is pulling Ren away from Enderaal.
