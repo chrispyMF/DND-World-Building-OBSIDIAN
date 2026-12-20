@@ -4,4 +4,6 @@ Samudra was owned by [[Deep Blue Piscary]] until the company was overthrown by i
 
 A vampire castle was recently built just to the west of Samudra (DM only: first mentioned as next-session prep in [[Session 0]]).
 
+**DM only:** the vampire lord in that castle is a servant of a more powerful vampire lord, [[Nol Zerik|Nol]]'s patron (see [[Nol Zerik (DM)]]).
+
 **DM only:** there is a still-operational underground lab in Samudra, run by the [[Augustinian Oligarchy|Augustinian government]], where they manufacture blood hunters and run experiments. [[Ren Wynknight]] is being shipped there as cargo on the [[Session 0]] convoy.

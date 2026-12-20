@@ -13,6 +13,7 @@ Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wa
 - Nol doesn't know what the pendant does yet. Finding out is one of his goals.
 - By picking it up, he has essentially made a pact with a [[Vampires|vampire]]. His patron is that vampire, and he's now something like a slave to them.
 - The shadowy humanoid watching him in the tent at the start of [[Session 0]] is his patron, scrying on him.
+- His patron is a very powerful vampire lord. The vampire lord in the castle west of [[Samudra]] is a servant of Nol's patron.
 
 ## To do
 - [ ] Flesh out the pendant's owner. Current idea: it belonged to a higher-up vampire, but not the highest. They're still subservient to a vampire lord. They lost the pendant or died, and that's how Nol gained his powers.
