@@ -239,7 +239,8 @@ The Baylock riders stop the cart.
 - **Freeze time here.** Give the players time to decide who to fight for.
     - *Insight* while deciding: the Baylocks essentially run Samudra and are a very big organization, so having them as an ally would be good. The characters don't know this unless they make the check.
 - Cedric, Edward, Elator and Nerira fight on whichever side the players pick.
-    - Except Cedric: he refuses to fight for the Baylocks. If the players end up fighting him, he uses his teleportation scroll to escape. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks. They recognize they can't take down both sides, so they need to pick one.
+    - Except Cedric: he refuses to fight for the Baylocks. If the players end up fighting him, he uses his teleportation scroll to escape.
+    - Edward, Elator and Nerira follow Cedric. Elator and Nerira don't know the players all that well. He doesn't fight for thugs. He helps the Vargborn, because he believes them to be an honorable people, even though they're out for themselves. They're definitely not as bad as the Baylocks. They recognize they can't take down both sides, so they need to pick one.
 - If the players choose no side, they are all knocked out.
     - The Vargborn win by default, a nomadic clan of warriors against a bunch of bandits.
     - The Vargborn bring them back to their camp. The players wake up there in the care of the Vargborn, who recognize that they aren't like the other people who were there. The Vargborn treat them as friendly enough, like acquaintances.
