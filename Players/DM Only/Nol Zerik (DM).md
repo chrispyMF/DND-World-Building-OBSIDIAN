@@ -7,7 +7,7 @@ tags: [player, pc, dm-only]
 **DM only.** Summary of [[Nol Zerik]] for the DM.
 
 ## Summary
-Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wall]] who paid to be smuggled into [[Enderaal]] for riches and to help the people he once ignored. In a ruined border town he picked up a sword-shaped pendant that made him a warlock bound to an unknown patron in the Madness, which is now pulling him toward it.
+Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wall]] who paid to be smuggled into [[Enderaal]] for riches and to help the people he once ignored. In a ruined border town he picked up a sword-shaped pendant that made him a warlock, unknowingly bound to a vampire patron who is now pulling him toward the Madness.
 
 ## The pendant
 - Nol doesn't know what the pendant does yet. Finding out is one of his goals.
