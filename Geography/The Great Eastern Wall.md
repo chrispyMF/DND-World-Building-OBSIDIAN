@@ -5,3 +5,7 @@ After [[The Rift]], some villages just across the border from Enderaal, in the n
 
 ## Why people didn't leave
 A lot of people inside Enderaal thought the bad thing was only happening for now. It was isolated to one province, and they expected the government and the [[Augustinian Military|military]] to come in, kill everything and put it all down. The three companies were very big and basically had their own private militaries. And the vampires coming out at the beginning of the Rift weren't very strong, so people thought they were stronger than the vampires.
+
+People also trusted the government. The [[Augustinian Oligarchy|Oligarchy]] is in control of every province, with no war between them, and people were very loyal to it and to their companies. The government told them it was fine and that it had everything contained. It never let the public know what was really going on.
+
+The isolation order, the law that says people must stay inside and cannot leave, is recent. It came two years after the Rift.
