@@ -11,7 +11,7 @@ People also trusted the government. The [[Augustinian Oligarchy|Oligarchy]] is i
 The isolation order, the law that says people must stay inside and cannot leave, is recent. It came two years after the Rift.
 
 ## After the Wall
-When the Wall went up, loyalty dropped sharply. Enderaal had essentially been abandoned by its government. The three big companies ([[Impact Mining]], [[Deep Blue Piscary]] and [[Flatbed Harvesting]]) are now all gone, overthrown by various groups or evolved into completely different entities.
+When the Wall went up, loyalty dropped sharply. Enderaal had essentially been abandoned by its government. The three big companies ([[Impact Mining]], [[Deep Blue Piscary]] and [[Flatbed Harvesting]]) aren't technically gone, but most have evolved into something other than the companies they once were. One is basically gone, one is still more or less operational, and one has changed what it does entirely.
 
 Enderaal is cut off from the rest of the world in pretty much every way. The exceptions are the supply convoys and, secretly, the government's experiments (**DM only**, see [[Augustinian Oligarchy]]).
 
