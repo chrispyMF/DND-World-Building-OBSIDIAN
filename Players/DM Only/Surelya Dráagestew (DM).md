@@ -12,7 +12,7 @@ Surelya is a shrewd Enderaal trader in her mid-thirties who loves the danger of 
 ## Plans for later sessions (tentative)
 - Sawyer is alive. Much later, she'll find he has been put up for trial in experiments that try to artificially create sorcerers and mages by injecting people with concentrated spirit entities. He wasn't sacrificed, but he was put up for the trials. (Compare the blood hunter trials in [[Enderaal Background & Info]] and [[Ren Wynknight (DM)]].)
 - Sawyer's father is also alive, and is probably going to be evil.
-- **Toward Samudra:** the vampire lord near [[Samudra]] may know something about Sawyer.
+- **Toward Samudra:** the vampire lord near [[Samudra]] may know something about Sawyer. [[The Baylock Syndicate|The Baylocks]] have a lot of connections, so they might also know something.
 
 ## People they know
 - **Harold** – her father, a modest trader who raised her and taught her to read trail signs and road postings.
