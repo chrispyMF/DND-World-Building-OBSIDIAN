@@ -21,4 +21,5 @@ The Wanderer is a bandaged, half-mythical figure that turns up wherever blood is
 ## Lore ties
 - **Its targets:** its anti-hierarchy goal points at the powers of Enderaal. Those are [[The Baylock Syndicate]] in [[Samudra]], the three companies ([[Impact Mining]], [[Deep Blue Piscary]], [[Flatbed Harvesting]]), the vampire lords and the [[Augustinian Oligarchy]].
 - **Its powers:** the glare around its face and the flicker it vanishes in look like magic. Magic only exists since [[The Rift]].
+- **The vampire near Samudra:** the Wanderer would want to kill the vampire besieging [[Samudra]].
 - **Toward Samudra:** in the Vargborn ending, [[Halvard Ulfsson|Jarl Halvard]] can tell it how people are treated in Samudra and who holds power there.
