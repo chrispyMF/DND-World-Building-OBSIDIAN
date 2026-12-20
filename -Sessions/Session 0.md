@@ -168,7 +168,7 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
 
 ***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He survived the experiments that made him a blood hunter and was tossed out. He feels something pulling him away from Enderaal, and was caught trying to cross the Wall out of it.
 
-- **DM only:** unbeknownst to him, he's cargo on the transport to [[Samudra]], where a still-operational underground lab manufactures blood hunters and runs experiments.
+- **DM only:** unbeknownst to him, he's cargo on the transport to [[Samudra]], where a still-operational underground lab, run by the [[Augustinian Oligarchy|Augustinian government]], manufactures blood hunters and runs experiments.
 
 - **The Volunteers** – the guards who go with a convoy are usually volunteers, sometimes military soldiers.
     - **DM only:** every one of the volunteers with this convoy, trustworthy-looking or not, is a member of [[The Baylock Syndicate]] in disguise.

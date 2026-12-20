@@ -29,7 +29,7 @@ Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], 
 
 ## The convoy and the lab
 - After his capture at the Wall, unbeknownst to him, he's cargo on the transport to [[Samudra]].
-- In Samudra there is a still-operational underground lab where they manufacture blood hunters and run experiments.
+- In Samudra there is a still-operational underground lab where they manufacture blood hunters and run experiments. It's run by the [[Augustinian Oligarchy|Augustinian government]], so the weapon they released is being brought back in.
 
 ## To do
 - [ ] Decide what is pulling Ren away from Enderaal.
