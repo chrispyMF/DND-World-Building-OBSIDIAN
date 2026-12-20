@@ -91,6 +91,7 @@ Cedric gathers everyone around the fire for his "announcement."
     - **Head-on** – actively protect the convoy alongside the guards, acting as a scout unit that goes ahead of it.
         - They know the convoy is going to [[Samudra]], so they scout ahead along the path the cart will take. They don't meet group two before the ambush.
         - While scouting ahead, they may find [[The Vargborn]].
+            - Even from a distance, it's very obvious who they are. The Vargborn are a very well-known tribe: morally gray, but pretty much the good guys.
             - If they do, the Vargborn tell them what's going on and ask whether they'd be willing to help in the fight to claim back the supplies from [[The Baylock Syndicate]].
 - **The Escape Plan** – he mentions that if anything goes really bad, he has a teleportation scroll that lets him teleport away.
     - ***Cedric*** (earnest, steady) "And if it all goes wrong, don't wait on me. I've a scroll that'll get me clear."
