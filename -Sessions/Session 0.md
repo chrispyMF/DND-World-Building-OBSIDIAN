@@ -53,13 +53,16 @@ Stepping outside of the tent reveals a beautiful, sparse forest, its snow covere
     - DC 17 – The whole story of how he and his sister came to be on the run. Their parents are nobles from [[Aleon]], and their uncle currently holds the province's seat in the [[Augustinian Oligarchy|Augustinian Government]]. His family had very friendly relations with the [[Bramwell Family]] before [[The Rift|the Rift]], so he was offered a place at the prestigious Bramwell Academy in Girand. He and Nerira have been trapped in Enderaal since the Wall went up a year ago.
 - If asked why he carries a sword when he clearly isn't a soldier or mercenary, he deflects and says he was trained in fencing.
 - Will never reveal: anything about his sister's special powers, or who is looking for them.
-    - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer.
+    - **DM only:** Elator is timid by nature, a student forced into a life of fighting because the two of them are being chased. They're being hunted because Nerira is a sorcerer, an experiment of the [[Augustinian Oligarchy|Augustinian government]] that isn't doing what it wanted.
 
 ***[[Nerira Vaelen]] – Elf, Elator's Older Sister*** (bright, direct, quick to smile) - Nerira shares many of her brother's characteristics, most prominently the refined, scholarly look. Unlike him, she has extremely blonde, almost ashen hair. She wears a light blue robe-like dress with a simple dagger sheathed at her waist.
 
 - Unlike her quiet, reserved brother, she is more outspoken.
 - She is still somewhat secretive about who she is and what her "condition" is.
-    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is only created when a spirit entity occupied exactly the same position as a person during [[The Rift]].
+    - **DM only (players don't know):** her "condition" is that she is a sorcerer. Sorcerers are extremely rare and are often abused for their power, since one is normally only created when a spirit entity occupied exactly the same position as a person during [[The Rift]].
+        - Nerira is different: she's an artificially created sorcerer. The [[Augustinian Oligarchy|Augustinian government]] subjected her to experiments, which is why her hair is white and why she has magical powers.
+        - She has a hard time remembering what happened around when the Rift came.
+        - Like [[Ren Wynknight|Ren]], she isn't exactly a failed experiment. She's on the run because she isn't doing what they wanted her to do.
 
 If Nol or Lucius chooses to speak to her:
 
@@ -272,7 +275,7 @@ After the fight, the leader of whichever faction they fought for approaches them
         - **Riding Horse** (CR 1/4): AC 10, HP 13 (2d10+2), Speed 60 ft. Hooves +5, 8 (2d4+3) bludgeoning. [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
 - **Loot:** the convoy's supplies (wheat, barley and other grains, fresh meat, medicinal herbs), spilled across the road.
 - **Secrets / threads:**
-    - Nerira is a sorcerer; she and Elator are being hunted.
+    - Nerira is an artificially created sorcerer, made by the Augustinian government's experiments; she and Elator are being hunted because she isn't doing what they wanted.
     - Holloway knows nothing about Surelya's son.
     - The volunteers are disguised Baylocks; the Syndicate resells convoy supplies in Samudra at a markup.
     - The shadowy humanoid watching Nol in the tent.
