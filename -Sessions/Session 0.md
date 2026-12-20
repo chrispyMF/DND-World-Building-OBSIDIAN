@@ -91,6 +91,8 @@ Cedric gathers everyone around the fire for his "announcement."
     - **Head-on** – actively protect the convoy alongside the guards, acting as a scout unit that goes ahead of it.
         - They know the convoy is going to [[Samudra]], so they scout ahead along the path the cart will take. They don't meet group two before the ambush.
         - While scouting ahead, they may find [[The Vargborn]].
+            - Even from a distance, it's very obvious who they are. The Vargborn are a very well-known tribe: morally gray, but pretty much the good guys.
+            - If they do, the Vargborn tell them what's going on and ask whether they'd be willing to help in the fight to claim back the supplies from [[The Baylock Syndicate]].
 - **The Escape Plan** – he mentions that if anything goes really bad, he has a teleportation scroll that lets him teleport away.
     - ***Cedric*** (earnest, steady) "And if it all goes wrong, don't wait on me. I've a scroll that'll get me clear."
     - **DM only:** if the characters end up fighting against him, he teleports away. He's a relatively important NPC.
@@ -284,7 +286,7 @@ After the fight, the leader of whichever faction they fought for approaches them
     - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
     - **Cedric's crew** doesn't travel with the party. Cedric has other people to save. He wants to help Nerira and Elator, and he still wants to be friends with the party. Edward follows Cedric wherever he goes, and Elator follows Nerira.
-    - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
+    - When they do talk, [[Ragna]] senses that her magic sense is being blocked by something.
     - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     - **Work in progress – the hook that keeps the party together:** when Nol talks to her, [[Ragna]] tells him something powerful is blocking her view of the entity inhabiting his pendant. That sets the party on a quest to a nearby settlement that's been overrun, say by undead. From there, they learn of a [[Vampires|vampire]] set up near [[Samudra]].
         - By this point Samudra is more or less under siege by that vampire. The Baylocks are doing their best to contain it, but it grows more powerful by the day and will eventually take Samudra.
@@ -296,5 +298,5 @@ After the fight, the leader of whichever faction they fought for approaches them
             - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
         - **The Wanderer** (Vargborn ending): if it questions the Jarl, Halvard is open to telling it how people are treated in Samudra and about the power at play there.
             - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
-        - **Surelya:** TBD (she already has reasons of her own).
-        - **Ren:** TBD.
+        - **Surelya:** the vampire lord near [[Samudra]] may know something about her son. [[The Baylock Syndicate|The Baylocks]] have a lot of connections too, so they might also know something.
+        - **Ren:** he searches out the vampires near [[Samudra]] on his own, whether or not he has a direct lead.
