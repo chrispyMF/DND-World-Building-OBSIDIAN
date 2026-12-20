@@ -9,13 +9,18 @@ tags: [player, pc, dm-only]
 ## Summary
 Ren is a half-vampire born and raised in the vampire realm. After [[The Rift]], failed experiments infused him with entities, made him a blood hunter able to shape weapons from blood, and dumped him in the human realm. Closed-off and untrusting, he has spent 3 years searching for Rowan and Sarah, and was caught sneaking across the border after hearing that one of his friends may be in [[Enderaal]].
 
+## How he crossed over
+- Early in [[The Rift]], Ren came from the vampire world into the human world. He doesn't remember how.
+- He was then captured. This was before many powerful vampires had taken root in [[Enderaal]] and before [[The Great Eastern Wall|the Wall]] went up.
+- The human world wanted to experiment on vampires and their species.
+
 ## People they know
 - **His mother** – a human kidnapped into the vampire realm before the Rift. She died in prison a few years after he was born.
 - **Rowan** – his best friend, two years older. He called Ren "Renny." The army took him seven months before the Rift.
 - **Sarah** – fourteen years older, a mother figure. She found him on the streets and brought him to the orphanage.
 - **The orphanage** – about 15 kids and 4 adults.
 - **The army** – took the promising boys from the orphanage.
-- **Whoever experimented on him** – unknown.
+- **His captors** – from the human world, which wanted to experiment on vampires.
 - **The Wall patrol that caught him**, and the other convoy prisoners, in [[Session 0]].
 
 ## Places they've been
