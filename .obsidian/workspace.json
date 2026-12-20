@@ -233,12 +233,13 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "publish:Publish changes...": false,
-      "calendarium:Open Calendarium": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "calendarium:Open Calendarium": false
     }
   },
   "active": "00d5618f2857d78c",
   "lastOpenFiles": [
+    "Players/Ren Wynknight.md",
     "History/The Rift.md",
     "History/The Convergence.md",
     "Civilizations/Samudra.md",
@@ -265,7 +266,6 @@
     "zUnorganized/Elator Vaelen.md",
     "zUnorganized/Edward Lau.md",
     "zUnorganized/Bramwell Family.md",
-    "zUnorganized/Bramwell Academy.md",
     "zUnorganized",
     "People",
     "Organizations",
