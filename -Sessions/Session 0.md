@@ -105,9 +105,9 @@ Cedric gathers everyone around the fire for his "announcement."
 - **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
     - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
 
-***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but he doesn't come in to sign up. He waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, he stalks it.
+***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but it doesn't come in to sign up. It waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, it stalks it.
 
-- His reason for being here: TBD.
+- Its reason for being here: TBD.
 
 **---INSIDE THE FORT---**
 
@@ -271,7 +271,7 @@ After the fight, the leader of whichever faction they fought for approaches them
         - **Lucius:**
             - *Baylock ending:* the Baylocks say there's a sickness going around in Samudra.
             - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
-        - **The Wanderer** (Vargborn ending): if he questions the Jarl, Halvard is open to telling him how people are treated in Samudra and about the power at play there.
-            - Alternatively, a *History check (DC 12)* lets him recall how Samudra is run now.
+        - **The Wanderer** (Vargborn ending): if it questions the Jarl, Halvard is open to telling it how people are treated in Samudra and about the power at play there.
+            - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
         - **Surelya:** TBD (she already has reasons of her own).
         - **Ren:** TBD.
