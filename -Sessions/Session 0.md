@@ -298,5 +298,5 @@ After the fight, the leader of whichever faction they fought for approaches them
             - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
         - **The Wanderer** (Vargborn ending): if it questions the Jarl, Halvard is open to telling it how people are treated in Samudra and about the power at play there.
             - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
-        - **Surelya:** TBD (she already has reasons of her own).
+        - **Surelya:** the vampire lord near [[Samudra]] may know something about her son.
         - **Ren:** TBD.
