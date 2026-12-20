@@ -14,3 +14,8 @@ The isolation order, the law that says people must stay inside and cannot leave,
 When the Wall went up, loyalty dropped sharply. Enderaal had essentially been abandoned by its government. The three big companies ([[Impact Mining]], [[Deep Blue Piscary]] and [[Flatbed Harvesting]]) are now all gone, overthrown by various groups or evolved into completely different entities.
 
 Enderaal is cut off from the rest of the world in pretty much every way. The exceptions are the supply convoys and, secretly, the government's experiments (**DM only**, see [[Augustinian Oligarchy]]).
+
+## Guarding the Wall now
+Trust in the government has dropped a lot, especially in and around Enderaal and the Wall. Soldiers kill the people trying to leave Enderaal, many of whom just want to go back to their original homes, more out of fear than loyalty, though some still do it out of loyalty. Some soldiers deserted rather than kill innocent people, like [[Cedric Smith|Cedric]] and [[Nol Zerik|Nol]].
+
+Nobody really cares who goes in, because anyone who goes in won't come out. That's why it's very easy to smuggle people into Enderaal.
