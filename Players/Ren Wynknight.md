@@ -18,19 +18,18 @@ aliases: [Ren, Renny]
 - **Separation:** seven months before the Rift, the army came to the orphanage and took most of the boys who seemed promising. Rowan, athletic and naturally built, was taken. Ren wasn't.
 - **The trials:** after the Rift, he doesn't know how he ended up in the human realm. He remembers being experimented on and infused with forced entities. They didn't get the results they wanted and tossed him out into the human realm. The trials made him a blood hunter, with a unique ability to make weapons out of blood.
 - **Goal:** for the last 3 years he's been searching for Rowan and Sarah.
-- **Capture:** he heard rumors that one of his friends may be in Enderaal, and was caught trying to cross the border into Enderaal without being detected. In [[Session 0]] he's one of the prisoners pushing the convoy.
+- **Capture:** he survived the experiments and escaped, but was caught again. In [[Session 0]] he's one of the prisoners on the convoy. He has never been outside the Wall.
 - **Blood weapons:** reserved for when there's no other option. He uses normal gear to blend in.
 - **Look:** he has trained a lot over these 3 years and become pretty built.
 - **Outlook:** after the trials and his time in the vampire realm, he's very closed-off and untrusting.
 
 ## DM threads
 - DM-only summary: [[Ren Wynknight (DM)]]
-- Who ran the trials that infused him, and what results did they want?
+- Who ran the trials that infused him, and what results did they want? (See [[Ren Wynknight (DM)]].)
 - Whose army took Rowan and the other boys, and what became of them?
 - Where is Sarah now? Did she stay at the orphanage?
-- How did he cross into the human realm?
+- How did he cross into the human realm? (See [[Ren Wynknight (DM)]].)
 - His half-vampire side: does he need to feed, and does he have fangs to hide? (See Vampires/Half-Vampires in [[Enderaal Background & Info]].)
-- Which friend the rumor was about, and who started it.
 - His pull toward [[Samudra]] after [[Session 0]]: TBD.
 
 ## Backstory (from the player's sheet)

@@ -166,7 +166,9 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
 - **The Prisoners** – convoys aren't really guarded by guards. The Military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
     - They're borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
 
-***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He heard rumors that one of his friends may be in Enderaal, and was caught trying to cross the border into Enderaal without being detected.
+***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He survived the experiments that made him a blood hunter and escaped, but was caught again.
+
+- **DM only:** unbeknownst to him, he's cargo on the transport to [[Samudra]], where a still-operational underground lab manufactures blood hunters and runs experiments.
 
 - **The Volunteers** – the guards who go with a convoy are usually volunteers, sometimes military soldiers.
     - **DM only:** every one of the volunteers with this convoy, trustworthy-looking or not, is a member of [[The Baylock Syndicate]] in disguise.
@@ -263,6 +265,7 @@ After the fight, the leader of whichever faction they fought for approaches them
     - Holloway knows nothing about Surelya's son.
     - The volunteers are disguised Baylocks; the Syndicate resells convoy supplies in Samudra at a markup.
     - The shadowy humanoid watching Nol in the tent.
+    - Ren is cargo, bound for the underground blood hunter lab in Samudra.
 - **Next session prep:** Session 0 ends before Nol gets to talk to Ragna.
     - When they do talk, [[Ragna]] senses that Nol is tied to something beyond her power. She knows its location is somewhere just outside [[Samudra]], or seemingly inside it; it's hard to tell.
     - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
