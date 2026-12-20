@@ -14,6 +14,7 @@ player:
 - **Class:** Warlock.
 - **Patron:** the visions come from a patron in the Madness. Nol doesn't know who or what it is, or what it wants.
 - **Rescued by:** [[Cedric Smith]], who found him unconscious in ruins still wearing his Augustinian dog tags (see [[Session 0]]).
+    - Canon: he wakes up at Cedric's camp, and [[Session 0]] picks up right at the end of his backstory. The sheet's line about Cedric taking him to a small town near the Wall doesn't happen (agreed with the player).
 - **Goal right now:** he needs money, so he's looking for work.
 
 ## DM threads

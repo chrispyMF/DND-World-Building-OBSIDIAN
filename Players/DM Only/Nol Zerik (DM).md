@@ -21,7 +21,7 @@ Nol is an [[Augustinian Military]] deserter from [[The Great Eastern Wall|the Wa
 - [[The Great Eastern Wall]] – his old post.
 - The bar outside the Wall where he heard about the riches.
 - An abandoned border town just inside the Wall, foggy and empty. The pendant was in the last house at the end of the road.
-- [[Session 0|Cedric's camp]].
+- [[Session 0|Cedric's camp]], where he wakes up. Session 0 picks up right at the end of his backstory; he never goes to the small town near the Wall.
 
 ## Lore ties
 - **Desertion:** anyone who crosses the Wall is to be executed on sight, and his dog tags still mark him as a soldier (see [[Enderaal Background & Info]]).
