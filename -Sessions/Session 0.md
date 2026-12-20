@@ -201,6 +201,7 @@ The convoy sets off, with Ren pushing it alongside the other prisoners, Surelya 
 > Behind you, the gate slams closed. Over the sound of it, you catch whispers from the soldiers on the other side.
 
 - *Passive Perception 13*: the whispers are the soldiers wondering why they even bother sending the supplies in, if they never make it.
+    - It isn't up to the soldiers whether the convoys stop or go. They don't really care; they just want to live. Some think the convoys maybe arrive, some think they don't.
 
 > [!quote] Read aloud
 > The road ahead isn't much of a road at all: a dirt path, edged here and there with stones. Snow lies thick on either side, broken only by stands of trees. Every so often a weathered sign points the way, and the convoy follows them toward Samudra. The volunteer guards amble along beside the wagon in no kind of formation, sloppy and unhurried, chatting among themselves as if they haven't a care in the world. They don't look like especially well trained fighters.
