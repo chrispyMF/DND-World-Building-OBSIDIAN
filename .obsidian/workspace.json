@@ -11,14 +11,14 @@
             "id": "edfdad978ad8ed38",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "-Sessions/Session 0.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Players/DM Only/Lucius Fahlo (DM).md",
+                "bFile": "Players/DM Only/Lucius Fahlo (DM).md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Session 0"
+              "icon": "diff",
+              "title": "Diff: Lucius Fahlo (DM)  (Working Tree)"
             }
           }
         ]
@@ -234,16 +234,23 @@
       "command-palette:Open command palette": false,
       "publish:Publish changes...": false,
       "obsidian-git:Open Git source control": false,
+      "print:Print note": false,
       "calendarium:Open Calendarium": false
     }
   },
   "active": "00d5618f2857d78c",
   "lastOpenFiles": [
+    "Players/DM Only/Lucius Fahlo (DM).md",
+    "-Sessions/Session 0.md",
+    "Players/DM Only/Ren Wynknight (DM).md",
+    "Players/DM Only/Nol Zerik (DM).md",
+    "Players/DM Only/The Wanderer (DM).md",
+    "Players/DM Only/Surelya Dráagestew (DM).md",
+    "Players/DM Only",
     "Players/Ren Wynknight.md",
     "History/The Rift.md",
     "History/The Convergence.md",
     "Civilizations/Samudra.md",
-    "-Sessions/Session 0.md",
     "Players/Players.md",
     "Players/The Wanderer.md",
     "Players/Surelya Dráagestew.md",
@@ -261,11 +268,6 @@
     "zUnorganized/The Fall of House Leovald.md",
     "zUnorganized/The Baylock Syndicate.md",
     "zUnorganized/Tau'Quan.md",
-    "zUnorganized/Nerira Vaelen.md",
-    "zUnorganized/Jin'Torei.md",
-    "zUnorganized/Elator Vaelen.md",
-    "zUnorganized/Edward Lau.md",
-    "zUnorganized/Bramwell Family.md",
     "zUnorganized",
     "People",
     "Organizations",
@@ -274,7 +276,6 @@
     "Creatures & Beings",
     "Civilizations",
     "-Sessions",
-    "Untitled.base",
     "Manor2F.jpg",
     "Manor1F.jpg",
     "ManorFull.jpg",

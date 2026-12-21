@@ -1,5 +1,3 @@
-# Session 0 – The Convoy
-
 The party starts split into two groups that run in parallel on the same morning. Group one ([[Nol Zerik|Nol]] & [[Lucius Fahlo|Lucius]]) is at Cedric's camp; group two ([[The Wanderer]] & [[Surelya Dráagestew|Surelya]]) is at [[Ironmouth Gate]]. The two groups converge at one point while the convoy is making its way to its destination. [[Ren Wynknight|Ren]] joins on the convoy itself, as one of the prisoners pushing it.
 
 ---
