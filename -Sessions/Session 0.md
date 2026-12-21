@@ -99,6 +99,8 @@ Cedric gathers everyone around the fire for his "announcement."
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 **IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. Surelya comes for the job; the Wanderer waits outside.*
 
 [[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers. The Military pays volunteers on delivery.
@@ -210,6 +212,8 @@ The convoy sets off, with Ren pushing it alongside the other prisoners, Surelya 
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 **THE AMBUSH.** - *The only combat encounter. The players must pick a side; if they pick no side, they're all knocked out. No PC deaths this session.*
 
 > [!quote] Read aloud
@@ -260,21 +264,11 @@ After the fight, the leader of whichever faction they fought for approaches them
     - Halvard senses something is off about [[Nol Zerik|Nol]]. He finds it odd that a soldier is out here, and during combat he probably saw Nol casting spells as a warlock.
     - He offers Nol answers through the tribe's seer, [[Ragna|Ragna the Seer]]: a medium who can see visions, like a crystal ball.
 
+<div style="page-break-after: always;"></div>
+
 ---
 ### DM-only (not read aloud)
 
-- **Encounters:** The Ambush (party starts at level 3).
-    - **Baylocks:** 10 Bandits, 2 Toughs, 1 Bandit Captain (Corwin).
-    - **Vargborn:** 6 Toughs (most on Riding Horses, some on foot behind), 2 Berserkers, 1 Bandit Captain (Halvard; swap the scimitar and pistol for a spear).
-    - **Tactics:** most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Toughs). Keep the leaders away from the players until the end.
-    - **No deaths:** downed or unconscious is fine. Both sides knock people out rather than kill, the losing side retreats once its leader falls or half its fighters are down, and the NPCs drag downed players clear.
-    - **Terrain:** a dirt road through a valley between two snow-capped mountains, with dense tundra pine forest on either side. The overturned cart and spilled supplies litter the road.
-    - **Stat blocks** (2024 / SRD 5.2; Thugs are called Toughs in the 2024 Monster Manual):
-        - **Tough** (CR 1/2): AC 12, HP 32 (5d8+10), Speed 30 ft. *Pack Tactics* (advantage when an ally is within 5 ft. of the target). Mace +4, 5 (1d6+2) bludgeoning. Heavy Crossbow +3, range 100/400, 6 (1d10+1) piercing. [aidedd](https://www.aidedd.org/monster/tough)
-        - **Berserker** (CR 2): AC 13 (hide), HP 67 (9d8+27), Speed 30 ft. *Bloodied Frenzy* (while Bloodied, advantage on attacks and saves). Greataxe +5, 9 (1d12+3) slashing. [aidedd](https://www.aidedd.org/monster/berserker)
-        - **Bandit Captain** (CR 2): AC 15, HP 52 (8d8+16), Speed 30 ft. Multiattack: two attacks, Scimitar +5, 6 (1d6+3) slashing, or Pistol +5, range 30/90, 8 (1d10+3) piercing. Reaction *Parry*: +2 AC against one melee hit. [aidedd](https://www.aidedd.org/monster/bandit-captain)
-            - The 2024 Bandit Captain carries a pistol; swap it for a shortbow or throwing axes if firearms don't fit Enderaal.
-        - **Riding Horse** (CR 1/4): AC 10, HP 13 (2d10+2), Speed 60 ft. Hooves +5, 8 (2d4+3) bludgeoning. [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
 - **Loot:** the convoy's supplies (wheat, barley and other grains, fresh meat, medicinal herbs), spilled across the road.
 - **Secrets / threads:**
     - Nerira is an artificially created sorcerer, made by the Augustinian government's experiments; she and Elator are being hunted because she isn't doing what they wanted.
@@ -298,3 +292,38 @@ After the fight, the leader of whichever faction they fought for approaches them
             - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
         - **Surelya:** the vampire lord near [[Samudra]] may know something about her son. [[The Baylock Syndicate|The Baylocks]] have a lot of connections too, so they might also know something.
         - **Ren:** he searches out the vampires near [[Samudra]] on his own, whether or not he has a direct lead.
+
+<div style="page-break-after: always;"></div>
+
+### Combat: The Ambush
+
+- **Encounters:** The Ambush (party starts at level 3).
+    - **Baylocks:** 10 Bandits, 2 Toughs, 1 Bandit Captain (Corwin).
+    - **Vargborn:** 6 Toughs (most on Riding Horses, some on foot behind), 2 Berserkers, 1 Bandit Captain (Halvard; swap the scimitar and pistol for a spear).
+    - **Tactics:** most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Toughs). Keep the leaders away from the players until the end.
+    - **No deaths:** downed or unconscious is fine. Both sides knock people out rather than kill, the losing side retreats once its leader falls or half its fighters are down, and the NPCs drag downed players clear.
+    - **Terrain:** a dirt road through a valley between two snow-capped mountains, with dense tundra pine forest on either side. The overturned cart and spilled supplies litter the road.
+
+#### Stat blocks (2024 / SRD 5.2; Thugs are called Toughs in the 2024 Monster Manual):
+
+- **Tough** (CR 1/2):
+    - AC 12, HP 32 (5d8+10), Speed 30 ft.
+    - *Pack Tactics* (advantage when an ally is within 5 ft. of the target).
+    - Mace +4, 5 (1d6+2) bludgeoning.
+    - Heavy Crossbow +3, range 100/400, 6 (1d10+1) piercing.
+    - [aidedd](https://www.aidedd.org/monster/tough)
+- **Berserker** (CR 2):
+    - AC 13 (hide), HP 67 (9d8+27), Speed 30 ft.
+    - *Bloodied Frenzy* (while Bloodied, advantage on attacks and saves).
+    - Greataxe +5, 9 (1d12+3) slashing.
+    - [aidedd](https://www.aidedd.org/monster/berserker)
+- **Bandit Captain** (CR 2):
+    - AC 15, HP 52 (8d8+16), Speed 30 ft.
+    - Multiattack: two attacks, Scimitar +5, 6 (1d6+3) slashing, or Pistol +5, range 30/90, 8 (1d10+3) piercing.
+    - Reaction *Parry*: +2 AC against one melee hit.
+    - [aidedd](https://www.aidedd.org/monster/bandit-captain)
+    - The 2024 Bandit Captain carries a pistol; swap it for a shortbow or throwing axes if firearms don't fit Enderaal.
+- **Riding Horse** (CR 1/4):
+    - AC 10, HP 13 (2d10+2), Speed 60 ft.
+    - Hooves +5, 8 (2d4+3) bludgeoning.
+    - [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
