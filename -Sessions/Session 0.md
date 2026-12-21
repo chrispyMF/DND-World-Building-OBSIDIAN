@@ -298,37 +298,39 @@ After the fight, the leader of whichever faction they fought for approaches them
 ### Combat: The Ambush
 
 - **Encounters:** The Ambush (party starts at level 3).
-    - **Baylocks:** 10 Bandits, 2 Toughs, 1 Bandit Captain (Corwin).
-    - **Vargborn:** 6 Toughs (most on Riding Horses, some on foot behind), 2 Berserkers, 1 Bandit Captain (Halvard; swap the scimitar and pistol for a spear).
-    - **Tactics:** most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Toughs). Keep the leaders away from the players until the end.
+    - **Baylocks:** 10 Bandits, 2 Thugs, 1 Bandit Captain (Corwin).
+    - **Vargborn:** 6 Thugs (most on Riding Horses, some on foot behind), 2 Berserkers, 1 Bandit Captain (Halvard; swap the scimitar and daggers for a spear).
+    - **Tactics:** most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Thugs). Keep the leaders away from the players until the end.
     - **No deaths:** downed or unconscious is fine. Both sides knock people out rather than kill, the losing side retreats once its leader falls or half its fighters are down, and the NPCs drag downed players clear.
     - **Terrain:** a dirt road through a valley between two snow-capped mountains, with dense tundra pine forest on either side. The overturned cart and spilled supplies litter the road.
 
-#### Stat blocks (2024 / SRD 5.2; Thugs are called Toughs in the 2024 Monster Manual):
+#### Stat blocks (Monster Manual)
 
 - **Bandit** (CR 1/8):
     - AC 12 (leather armor), HP 11 (2d8 + 2), Speed 30 ft.
     - Scimitar +3, 4 (1d6 + 1) slashing.
     - Light Crossbow +3, range 80/320, 5 (1d8 + 1) piercing.
     - Monster Manual, p. 343
-- **Tough** (CR 1/2):
-    - AC 12, HP 32 (5d8+10), Speed 30 ft.
-    - *Pack Tactics* (advantage when an ally is within 5 ft. of the target).
-    - Mace +4, 5 (1d6+2) bludgeoning.
-    - Heavy Crossbow +3, range 100/400, 6 (1d10+1) piercing.
-    - [aidedd](https://www.aidedd.org/monster/tough)
+- **Thug** (CR 1/2):
+    - AC 11 (leather armor), HP 32 (5d8 + 10), Speed 30 ft.
+    - *Pack Tactics:* advantage on an attack roll against a creature if at least one of the thug's allies is within 5 ft. of it and isn't incapacitated.
+    - Multiattack: two melee attacks.
+    - Mace +4, 5 (1d6 + 2) bludgeoning.
+    - Heavy Crossbow +2, range 100/400, 5 (1d10) piercing.
+    - Monster Manual, p. 350
 - **Berserker** (CR 2):
-    - AC 13 (hide), HP 67 (9d8+27), Speed 30 ft.
-    - *Bloodied Frenzy* (while Bloodied, advantage on attacks and saves).
-    - Greataxe +5, 9 (1d12+3) slashing.
-    - [aidedd](https://www.aidedd.org/monster/berserker)
+    - AC 13 (hide armor), HP 67 (9d8 + 27), Speed 30 ft.
+    - *Reckless:* at the start of its turn, it can gain advantage on all melee weapon attack rolls that turn, but attack rolls against it have advantage until the start of its next turn.
+    - Greataxe +5, 9 (1d12 + 3) slashing.
+    - Monster Manual, p. 344
 - **Bandit Captain** (CR 2):
-    - AC 15, HP 52 (8d8+16), Speed 30 ft.
-    - Multiattack: two attacks, Scimitar +5, 6 (1d6+3) slashing, or Pistol +5, range 30/90, 8 (1d10+3) piercing.
-    - Reaction *Parry*: +2 AC against one melee hit.
-    - [aidedd](https://www.aidedd.org/monster/bandit-captain)
-    - The 2024 Bandit Captain carries a pistol; swap it for a shortbow or throwing axes if firearms don't fit Enderaal.
+    - AC 15 (studded leather), HP 65 (10d8 + 20), Speed 30 ft.
+    - Multiattack: three melee attacks (two scimitar, one dagger), or two ranged dagger attacks.
+    - Scimitar +5, 6 (1d6 + 3) slashing.
+    - Dagger +5, reach 5 ft. or range 20/60, 5 (1d4 + 3) piercing.
+    - Reaction *Parry:* +2 AC against one melee attack that would hit it, if it can see the attacker and is wielding a melee weapon.
+    - Monster Manual, p. 344
 - **Riding Horse** (CR 1/4):
-    - AC 10, HP 13 (2d10+2), Speed 60 ft.
-    - Hooves +5, 8 (2d4+3) bludgeoning.
-    - [Monster Almanac](https://monster-almanac.rpgtools.workers.dev/monsters/riding-horse)
+    - AC 10, HP 13 (2d10 + 2), Speed 60 ft.
+    - Hooves +2, 8 (2d4 + 3) bludgeoning.
+    - Monster Manual, p. 336
