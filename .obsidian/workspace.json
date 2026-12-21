@@ -11,14 +11,14 @@
             "id": "edfdad978ad8ed38",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "Players/DM Only/Lucius Fahlo (DM).md",
-                "bFile": "Players/DM Only/Lucius Fahlo (DM).md",
-                "aRef": ""
+                "file": "-Sessions/Session 0.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Lucius Fahlo (DM)  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Session 0"
             }
           }
         ]
@@ -238,7 +238,7 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "00d5618f2857d78c",
+  "active": "edfdad978ad8ed38",
   "lastOpenFiles": [
     "Players/DM Only/Lucius Fahlo (DM).md",
     "-Sessions/Session 0.md",
