@@ -306,6 +306,11 @@ After the fight, the leader of whichever faction they fought for approaches them
 
 #### Stat blocks (2024 / SRD 5.2; Thugs are called Toughs in the 2024 Monster Manual):
 
+- **Bandit** (CR 1/8):
+    - AC 12 (leather armor), HP 11 (2d8 + 2), Speed 30 ft.
+    - Scimitar +3, 4 (1d6 + 1) slashing.
+    - Light Crossbow +3, range 80/320, 5 (1d8 + 1) piercing.
+    - Monster Manual, p. 343
 - **Tough** (CR 1/2):
     - AC 12, HP 32 (5d8+10), Speed 30 ft.
     - *Pack Tactics* (advantage when an ally is within 5 ft. of the target).
