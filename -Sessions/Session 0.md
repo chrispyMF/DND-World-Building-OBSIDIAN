@@ -298,8 +298,12 @@ After the fight, the leader of whichever faction they fought for approaches them
 ### Combat: The Ambush
 
 - **Encounters:** The Ambush (party starts at level 3).
-    - **Baylocks:** 10 Bandits, 2 Thugs, 1 Bandit Captain (Corwin).
-    - **Vargborn:** 6 Thugs (most on Riding Horses, some on foot behind), 2 Berserkers, 1 Bandit Captain (Halvard; swap the scimitar and daggers for a spear).
+    - **The whole battle (narration only, not rolled):** lots of people fighting all around the players.
+        - **Baylocks:** 10 Bandits, 2 Thugs, 1 Bandit Captain (Corwin).
+        - **Vargborn:** 6 Thugs (most on Riding Horses, some on foot behind), 2 Berserkers, 1 Bandit Captain (Halvard; swap the scimitar and daggers for a spear).
+    - **The actual combat:** a small fight. On the party's side, just the players and Cedric's group (Cedric, Edward, Elator and Nerira). The enemies are whichever side the party fights against.
+        - **Against the Baylocks:** 2 Thugs and 4 Bandits engage them at first. Corwin (Bandit Captain) joins at the end. Medium without Corwin, hard once he joins.
+        - **Against the Vargborn:** 1 Berserker and 2 Thugs engage them at first. Halvard (Bandit Captain with a spear) joins at the end. Hard without Halvard, deadly with him; drop to 1 Thug to make it gentler.
     - **Tactics:** most of them fight each other in the background. Only 3-4 enemies engage the players at a time (e.g. 1 Berserker + 2 Thugs). Keep the leaders away from the players until the end.
     - **No deaths:** downed or unconscious is fine. Both sides knock people out rather than kill, the losing side retreats once its leader falls or half its fighters are down, and the NPCs drag downed players clear.
     - **Terrain:** a dirt road through a valley between two snow-capped mountains, with dense tundra pine forest on either side. The overturned cart and spilled supplies litter the road.
