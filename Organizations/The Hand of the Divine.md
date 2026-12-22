@@ -11,9 +11,11 @@ What they shared was a belief in something greater. Each one chose to believe in
 There was also no magic in the world. People believed in their gods, but nobody was casting spells in their name.
 
 ## After the Rift
-Magic first appeared with [[The Rift]], 3 years ago. Around then, some of the most devout believers gained "divine" powers. They came from different faiths and followed different gods.
+Magic first appeared with [[The Rift]], 3 years ago. Around then, prominent believers in these religions were bestowed with holy power. They came from different faiths and followed different gods. The more zealous believers took it as proof that these people were blessed.
 
-Most of them consolidated under one banner, and the old faiths came together as the Hand of the Divine.
+The blessed then formed the Hand of the Divine, consolidating their power into one organization, for better or for worse.
+
+Not everybody with holy power is part of the Hand, although most are.
 
 ## What the Hand believes
 - **Every faith has a place.** The Hand encompasses all of the "pagan" faiths in one order.
@@ -30,6 +32,6 @@ Most common folk are scared of magic and look down on those who use it, whatever
 Druids and monks are even more cult-like than the Hand. They keep to secretive circles that meet only at natural landmarks. Each circle has its own rules and beliefs, and the circles barely interact with each other. What they share is a respect for nature and for the matter of both worlds. Most people think they're weird or even crazy.
 
 ## Playing a cleric or paladin
-- Your character was a devout believer in some kind of deity. Which one depends on the region and culture they come from.
+- Your character was a devout believer in some kind of deity, entity or force. Which one depends on the region and culture they come from.
 - Their powers are new. Nobody had magic before the Rift, so they've had them for 3 years at most.
 - Most clerics and paladins are part of the Hand, but not all of them.
