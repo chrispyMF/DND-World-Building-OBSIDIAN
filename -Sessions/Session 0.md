@@ -7,7 +7,7 @@ The party starts split into two groups that run in parallel on the same morning.
 > [!quote] Read aloud
 > You wake slowly, groggy, your head heavy, beneath a layer of animal pelts. Thin beams of chilly autumn morning light slip into the tent around you. From outside comes the sound of chatter, ordinary voices that now and then rise loud. Much closer, practically right beside you, someone is snoring. And there's a smell hanging in the air: something burning. It smells like burnt hair.
 
-It's a chilly autumn morning, light beams into a tent as the smell of burnt hair fills the air. A groggy eyed [[Nol Zerik]] awakens beneath a layer of animal pelts. As he rubs his eyes, he sees an odd humanoid, dark as night glaring at him from the corner of the tent. As he becomes fully conscious, Cedric enters his tent as the being disappears.
+As [[Nol Zerik|Nol]] rubs his eyes, he sees an odd humanoid, dark as night, glaring at him from the corner of the tent. As he becomes fully conscious, Cedric enters the tent and the being disappears.
 
 ***[[Cedric Smith]] – Deserter, "Knight of the People"*** (earnest, steady) - Formerly a member of the [[Augustinian Military]], Cedric abandoned his post when he was ordered to slaughter anyone trying to leave [[Enderaal]].
 
@@ -32,7 +32,7 @@ It's a chilly autumn morning, light beams into a tent as the smell of burnt hair
 > [!quote] Read aloud
 > You step out of the tent into the cold. Around you stretches a sparse forest, its trees few and far between, and a thin layer of snow covers the ground as more drifts lightly down. Directly in front of the tent's opening, in the middle of the camp, a campfire burns. Atop it, a wild boar has been impaled on a spit and is slowly being turned over the flames. The source of that burnt smell is now very clear.
 
-Stepping outside of the tent reveals a beautiful, sparse forest, its snow covered ground lined with trees that have long since shed their leaves. The campfire roars high in the cold morning. Beside the fire sit four people *(Edward, Elator, Nerira & Lucius)*: Edward Lau, a pair of elves, one male one female, and a quiet man in weathered clerical robes sitting a little apart from the others.
+Beside the fire sit four people *(Edward, Elator, Nerira & Lucius)*: Edward Lau, a pair of elves, one male one female, and a quiet man in weathered clerical robes sitting a little apart from the others.
 
 - **The Boar** – presumably put on the fire by Elator and Nerira, who have no clue how to cook. Edward is usually the camp cook, but he was asleep.
 - Before Cedric's announcement, Nol is given a brief time to prepare and talk to the other patrons of the camp.
@@ -103,7 +103,7 @@ Cedric gathers everyone around the fire for his "announcement."
 
 **IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. Surelya comes for the job; Helt is already at the gate.*
 
-[[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers. The Military pays volunteers on delivery.
+[[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers.
 
 ***[[Surelya Dráagestew]] – PC*** - Before the session, Surelya found a posted sheet saying the [[Augustinian Military]] was looking for volunteers already inside Enderaal to protect transports on their way to their destination, paid on delivery. Alongside the flyer, a soldier of the Augustinian Military told her that the commander of this fort knew something about a child. That's why she has come.
 
@@ -112,7 +112,7 @@ Cedric gathers everyone around the fire for his "announcement."
 > [!quote] Read aloud (to Surelya)
 > You trudge through the snow toward the fort, the flyer folded in your pocket. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable. A man stands before them, deep in conversation with the guards.
 
-- **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
+- **The Gate Guards** – armed with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
     - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
 
 ***[[Helt Dagsbrun]] – Human Cleric (PC)*** - Helt is actively talking to the guards at the front gate when Surelya approaches from the snow. His ancestry is rooted in Enderaal, though he isn't from there.
@@ -139,7 +139,7 @@ Cedric gathers everyone around the fire for his "announcement."
 
 - The side doors lead to storage and a bedroom. She doesn't need to be told; she can infer it.
 
-***[[Bertram Holloway|Commander Bertram Holloway]] – Human Garrison Commander*** (gruff, impatient, eyes on his food) - A heavyset human man with brown hair, sitting behind his desk in his throne-like chair.
+***[[Bertram Holloway|Commander Bertram Holloway]] – Human Garrison Commander*** (gruff, impatient, eyes on his food) - A heavyset human man with brown hair.
 
 - The commander of [[Ironmouth Gate]].
 - He claims he knows something, or has heard things, about her child, but won't tell her anything unless she goes and protects the convoy. They currently don't have enough people to guard it.
@@ -172,10 +172,8 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
 > [!quote] Read aloud
 > The snow keeps falling steadily as a horse-drawn wagon appears from the other side of the Wall, filled to the brim with barrels and crates of supplies. Prisoners push it through, each wrapped in a single pelt that is nowhere near warm enough; they look half-dead from the cold. As the wagon rolls inside, the iron gate slams down behind it. Waiting to meet it is a group of volunteers looking to guard it, a mixed lot. Some of them look a good deal more trustworthy than others.
 
-- **The Wagon** – horse-drawn, filled to the brim with barrels and crates.
-    - If they inspect it: wheat, barley and other grains, loads of fresh meat, and medicinal herbs, among other supplies.
+- **The Wagon** – if they inspect it: wheat, barley and other grains, loads of fresh meat, and medicinal herbs, among other supplies.
 - **The Prisoners** – convoys aren't really guarded by guards. The Military takes a group of its prisoners from outside the Wall and forces them to push the convoy inside. They're basically sacrifices, since they'll never be allowed back out.
-    - They're borderline dying of hypothermia. Each has been given a pelt, but it isn't nearly warm enough.
 
 ***[[Ren Wynknight]] – PC*** - Ren is one of the prisoners pushing the wagon. He survived the experiments that made him a blood hunter and was tossed out. He feels something pulling him away from Enderaal, and was caught trying to cross the Wall out of it.
 
@@ -208,7 +206,7 @@ The convoy sets off, with Ren pushing it alongside the other prisoners, and Sure
 > [!quote] Read aloud
 > The road ahead isn't much of a road at all: a dirt path, edged here and there with stones. Snow lies thick on either side, broken only by stands of trees. Every so often a weathered sign points the way, and the convoy follows them toward Samudra. The volunteer guards amble along beside the wagon in no kind of formation, sloppy and unhurried, chatting among themselves as if they haven't a care in the world. They don't look like especially well trained fighters.
 
-- This convoy's destination is [[Samudra]]. Most of the journey is through snow and trees, until the convoy reaches the valley where the ambush happens.
+- The convoy follows the road toward [[Samudra]] until it reaches the valley where the ambush happens.
 
 ---
 
