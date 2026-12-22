@@ -1,4 +1,4 @@
-The party starts split into two groups that run in parallel on the same morning. Group one ([[Nol Zerik|Nol]] & [[Lucius Fahlo|Lucius]]) is at Cedric's camp; group two ([[The Wanderer]] & [[Surelya Dráagestew|Surelya]]) is at [[Ironmouth Gate]]. The two groups converge at one point while the convoy is making its way to its destination. [[Ren Wynknight|Ren]] joins on the convoy itself, as one of the prisoners pushing it.
+The party starts split into two groups that run in parallel on the same morning. Group one ([[Nol Zerik|Nol]] & [[Lucius Fahlo|Lucius]]) is at Cedric's camp; group two ([[Helt Dagsbrun|Helt]] & [[Surelya Dráagestew|Surelya]]) is at [[Ironmouth Gate]]. The two groups converge at one point while the convoy is making its way to its destination. [[Ren Wynknight|Ren]] joins on the convoy itself, as one of the prisoners pushing it.
 
 ---
 
@@ -101,7 +101,7 @@ Cedric gathers everyone around the fire for his "announcement."
 
 <div style="page-break-after: always;"></div>
 
-**IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. Surelya comes for the job; the Wanderer waits outside.*
+**IRONMOUTH GATE.** - *Group two. Same morning, in parallel with Cedric's camp. Surelya comes for the job; Helt is already at the gate.*
 
 [[Ironmouth Gate]] is a garrison fort built into the Wall around the gate where deliveries are sent into Enderaal. It's home to a garrison of Augustinian soldiers. The Military pays volunteers on delivery.
 
@@ -110,14 +110,14 @@ Cedric gathers everyone around the fire for his "announcement."
 - **DM only:** the tip was a lie. They just wanted to recruit somebody gullible enough to fall for it.
 
 > [!quote] Read aloud (to Surelya)
-> You trudge through the snow toward the fort, the flyer folded in your pocket. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable.
+> You trudge through the snow toward the fort, the flyer folded in your pocket. Snow is falling steadily now, more than a light dusting but not yet heavy, and a thick layer of it covers everything in sight. Ahead, the fort rises out of the white: surprisingly well constructed, almost a fortress, its walls built from great blocks of stone, with a watchtower turret crowning each of its corners. At the front gate stand two soldiers in heavy, well-made armor. They are clearly cold and uncomfortable. A man stands before them, deep in conversation with the guards.
 
 - **The Gate Guards** – two very well armored soldiers with halberds. They're ready to strike down anyone suspicious, but they won't attack on sight.
     - When she shows them the posting, they tell her to go talk to the commander, Commander Bertram Holloway.
 
-***[[The Wanderer]] – PC*** - The Wanderer also has the flyer in hand, but it doesn't come in to sign up. It waits outside the fort, lurking, waiting for something to happen. When the convoy leaves, it stalks it.
+***[[Helt Dagsbrun]] – Human Paladin (PC)*** - Helt is actively talking to the guards at the front gate when Surelya approaches from the snow. His ancestry is rooted in Enderaal, though he isn't from there.
 
-- Its reason for being here: TBD.
+- His reason for being here: TBD.
 
 **---INSIDE THE FORT---**
 
@@ -186,16 +186,16 @@ Surelya accepts Holloway's deal and makes her way down to the convoy.
 
 Group two's options:
 
-- **Option 1** – Surelya simply protects the convoy as she was hired to, unaware that the disguised Baylocks are "protecting" it alongside them.
+- **Option 1** – Surelya (and Helt) simply protect the convoy as they were hired to, unaware that the disguised Baylocks are "protecting" it alongside them.
 - **Option 2** – unlocked by overhearing the disguised Baylocks.
-    - *Perception (DC 15)*: Surelya (or the Wanderer, while stalking) overhears some of the volunteers:
+    - *Perception (DC 15)*: Surelya (or Helt) overhears some of the volunteers:
         - trying to recruit the prisoners into the Syndicate.
         - talking among themselves about their plan: the Syndicate will intercept the convoy, take the supplies back to [[Samudra]], and resell them at a markup to the people who need them, getting rich.
     - If they find out, they'll presumably consult the guards, and possibly the commander. The guards dismiss them and tell them to talk to the commander.
     - ***Holloway*** (nearly asleep after devouring his meal) "If they're as untrustworthy as you tell me, then follow behind at a distance, and if anything sketchy happens, intervene."
         - They say this because they simply don't have enough volunteers to protect the convoy, and they don't want to sacrifice their own men to do it.
 
-The convoy sets off, with Ren pushing it alongside the other prisoners, Surelya marching beside it, and the Wanderer stalking it from a distance.
+The convoy sets off, with Ren pushing it alongside the other prisoners, and Surelya and Helt marching beside it.
 
 **ON THE ROAD.**
 
@@ -282,14 +282,12 @@ After the fight, the leader of whichever faction they fought for approaches them
     - If Nol asks the Jarl, or almost anyone knowledgeable in the tribe, they tell him a vampire castle was recently built just to the west of Samudra, and that it might be a good place to look.
     - **Work in progress – the hook that keeps the party together:** when Nol talks to her, [[Ragna]] tells him something powerful is blocking her view of the entity inhabiting his pendant. That sets the party on a quest to a nearby settlement that's been overrun, say by undead. From there, they learn of a [[Vampires|vampire]] set up near [[Samudra]].
         - By this point Samudra is more or less under siege by that vampire. The Baylocks are doing their best to contain it, but it grows more powerful by the day and will eventually take Samudra.
-        - The Wanderer would want to kill the vampire that's becoming a nuisance to Samudra.
     - **Reasons to go to [[Samudra]]:** each character should want to go there. Many of these carry over between the two endings.
         - **Nol:** the next time he goes to sleep, he has visions of a grand gothic castle along the coast. In the vision, a voice calls out to him, telling him to seek it and gain its power and knowledge.
         - **Lucius:**
             - *Baylock ending:* the Baylocks say there's a sickness going around in Samudra.
             - *Vargborn ending:* the Vargborn know the Baylocks don't treat people well, and often harm or even kill innocent people there.
-        - **The Wanderer** (Vargborn ending): if it questions the Jarl, Halvard is open to telling it how people are treated in Samudra and about the power at play there.
-            - Alternatively, a *History check (DC 12)* lets it recall how Samudra is run now.
+        - **Helt:** TBD.
         - **Surelya:** the vampire lord near [[Samudra]] may know something about her son. [[The Baylock Syndicate|The Baylocks]] have a lot of connections too, so they might also know something.
         - **Ren:** he searches out the vampires near [[Samudra]] on his own, whether or not he has a direct lead.
 
