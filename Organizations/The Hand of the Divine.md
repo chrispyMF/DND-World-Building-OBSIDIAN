@@ -23,7 +23,9 @@ Not everybody with holy power is part of the Hand, although most are.
 - **Clerics and paladins carry out the gods' wills.** They're seen as messengers or executors of the various gods.
 
 ## Where holy powers come from
-Nobody really knows. Most people imagine it as being blessed by a god.
+**In the world, nobody knows.** Most people imagine it as being blessed by a god, and that includes the clerics and paladins themselves.
+
+**Out of character (your character does NOT know this):** holy power comes from spirit entities, the same as other magic. They're invisible beings of pure power from the Madness, and during the Rift some of them merged with people. When one merged with a devout believer, it became holy power. Please don't have your character act on this unless they learn it in the game.
 
 ## How people see holy magic
 Most common folk are scared of magic and look down on those who use it, whatever kind it is. Inside [[Enderaal]], mages are still feared but generally respected, since most are there to try to stop [[The Convergence]].
