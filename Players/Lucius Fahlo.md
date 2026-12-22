@@ -6,13 +6,13 @@ aliases: [Fahlo, Lucius]
 ---
 # Lucius Fahlo
 
-**Player Character**. "The Wandering Cleric." He was born in [[Enderaal]], left the Hand of the Divine, and now travels to help people harmed by the Madness.
+**Player Character**. "The Wandering Cleric." He was born in [[Enderaal]], left [[The Hand of the Divine|the Hand of the Divine]], and now travels to help people harmed by the Madness.
 
 ## At a glance
 - **Origins:** born in Enderaal long before [[The Rift]]. His family moved to [[Girand]] through connections with the local mining families.
 - **Childhood:** he was quiet, bookish and small, so other kids bullied him. He learned to fight with his fists and later a blade.
 - **Elian Voss:** his childhood best friend, the son of a Girand mining family. The two explored old mine entrances and promised to leave Girand together. They drifted apart, and Lucius left without knowing what became of him.
-- **Faith:** as the Rift approached he joined the Hand of the Divine. The suffering he saw made him doubt it, and he eventually left both the Hand and his family.
+- **Faith:** as the Rift approached he joined [[The Hand of the Divine|the Hand of the Divine]]. The suffering he saw made him doubt it, and he eventually left both the Hand and his family.
 - **Magic:** self-taught, mostly defensive and restorative, learned from old writings, scrolls, experiments and occasional teachers. He still fights with a blade or his fists when magic isn't enough.
 - **Goal:** find the origins of the Rift and restore Enderaal. Underneath that, he hopes to find his family and Elian.
 - **Look:** 5'8", about 160 lbs, slim and fit. Blue eyes, black hair going gray, graying facial hair. He wears weathered clerical robes under colorful garments picked up on the road.
@@ -24,7 +24,7 @@ aliases: [Fahlo, Lucius]
 - Pull toward [[Samudra]] after [[Session 0]]: if the party sides with the Baylocks, they say there's a sickness going around there; if with [[The Vargborn]], the Vargborn tell him the Baylocks harm and even kill innocent people there.
 - What became of Elian Voss and the Voss mining family? (Likely tied to [[Impact Mining]].)
 - Where is Lucius's family now, inside the Wall or out?
-- Why he left the Hand of the Divine, and whether it wants him back.
+- Why he left [[The Hand of the Divine|the Hand of the Divine]], and whether it wants him back.
 - His search for the Rift's origins fits the mage-academics studying the Madness (see [[Enderaal Background & Info]]).
 
 ## Backstory (from the player's sheet)
