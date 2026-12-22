@@ -6,6 +6,8 @@ aliases: [Wanderer]
 ---
 # The Wanderer
 
+> **Removed from the campaign** as a player character, replaced by [[Helt Dagsbrun]]. This page is kept for reference.
+
 **Player Character**. A legend whispered across [[Enderaal]]: a lanky figure that turns up wherever there's blood.
 
 ## At a glance

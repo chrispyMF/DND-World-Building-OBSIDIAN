@@ -4,6 +4,8 @@ tags: [player, pc, dm-only]
 ---
 # The Wanderer (DM only)
 
+> **Removed from the campaign** as a player character, replaced by [[Helt Dagsbrun]]. This page is kept for reference.
+
 **DM only.** Summary of [[The Wanderer]] for the DM.
 
 ## Summary
