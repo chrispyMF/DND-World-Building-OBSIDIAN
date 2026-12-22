@@ -23,7 +23,7 @@ Not everybody with holy power is part of the Hand, although most are.
 - **Clerics and paladins carry out the gods' wills.** They're seen as messengers or executors of the various gods.
 
 ## Where holy powers come from
-**In the world, nobody knows.** Most people imagine it as being blessed by a god, and that includes the clerics and paladins themselves.
+**In the world, nobody knows,** not even clerics and paladins. Most people imagine it as being blessed by a god.
 
 **Out of character (your character does NOT know this):** holy power comes from spirit entities, the same as other magic. They're invisible beings of pure power from the Madness, and during the Rift some of them merged with people. When one merged with a devout believer, it became holy power. Please don't have your character act on this unless they learn it in the game.
 
@@ -36,4 +36,3 @@ Druids and monks are even more cult-like than the Hand. They keep to secretive c
 ## Playing a cleric or paladin
 - Your character was a devout believer in some kind of deity, entity or force. Which one depends on the region and culture they come from.
 - Their powers are new. Nobody had magic before the Rift, so they've had them for 3 years at most.
-- Most clerics and paladins are part of the Hand, but not all of them.
