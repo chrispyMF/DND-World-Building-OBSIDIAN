@@ -117,7 +117,7 @@ Cedric gathers everyone around the fire for his "announcement."
 
 ***[[Helt Dagsbrun]] – Human Paladin (PC)*** - Helt is actively talking to the guards at the front gate when Surelya approaches from the snow. His ancestry is rooted in Enderaal, though he isn't from there.
 
-- His reason for being here: TBD.
+- His reason for being here (tentative until his character sheet arrives): he probably has the same flyer, and he's offering aid. Like Surelya, he just wants to help people, the hero type.
 
 **---INSIDE THE FORT---**
 
