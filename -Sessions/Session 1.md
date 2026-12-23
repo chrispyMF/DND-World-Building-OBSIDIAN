@@ -84,7 +84,8 @@ Halvard and his warriors ask the questions here. Go around the fire so every pla
 **---RUMORS---**
 
 - If they ask Halvard, or almost anyone knowledgeable in the tribe:
-    - ***Vargborn Warrior*** (lowering their voice) "There's a castle just west of [[Samudra]]. It wasn't there before. Vampires built it."
+    - ***Vargborn Warrior*** (lowering their voice) "Something's wrong out by [[Samudra]]. Vampires, people say, and it's getting worse. Nobody I know has gone close enough to find out."
+        - **DM only:** it's the vampire castle. The party hasn't discovered it yet, so nobody at camp mentions a castle.
 - If they ask about Samudra:
     - ***Vargborn Warrior*** "The Baylocks run it now. People who cross them get hurt, or killed. So do people who don't."
 
@@ -112,17 +113,34 @@ Then make it personal. When a character opens up about their problem, whoever th
 - **Anyone who wants [[Corwin Hale|Corwin]]:**
     - ***Halvard*** "You want to know where that captain crawled off to? Ragna may be able to see it."
 
-**SEEING RAGNA.** - *After the celebration.*
+**SEEING RAGNA.** - *After the celebration. All roads lead to [[Samudra]].*
 
-The party goes to see [[Ragna|Ragna the Seer]].
+The party goes to see [[Ragna|Ragna the Seer]]. Whatever each of them asks, her answer points toward [[Samudra]].
 
-*To be written.*
+- **DM only:** past Samudra, it all leads to the vampire castle just outside the city, which the party hasn't discovered yet. How much Ragna gives away about it is still to be decided.
+
+What each reading leads to:
+
+- **[[Nol Zerik|Nol]]** – something is blocking her magic sense. He's tied to something beyond her power, just outside Samudra or seemingly inside it.
+    - ***Ragna*** "Something stands between us, and it doesn't want me to look. I can't see its face. I can only tell you where it pulls. Samudra."
+    - **DM only:** it's his patron. The vampire lord in the castle is that patron's servant.
+- **[[Surelya Dráagestew|Surelya]]** – the trail of her son leads toward Samudra.
+    - ***Ragna*** "I can't show you your boy. But there's someone who may know of him, and the road to them runs through Samudra."
+    - **DM only:** the vampire lord near Samudra may know something about Sawyer, and the Baylocks' connections might too.
+- **[[Ren Wynknight|Ren]]** – there are vampires near Samudra, which is a place to start looking for Rowan and Sarah.
+    - ***Ragna*** "The ones you're looking for are hidden from me. Their kind isn't. They gather near Samudra."
+    - **DM only:** Samudra is also where the lab is, the place the convoy was taking him.
+- **[[Lucius Fahlo|Lucius]]** – innocent people are being hurt and killed in Samudra.
+    - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
+- **[[Helt Dagsbrun|Helt]]** – TBD.
 
 ---
 ### DM-only (not read aloud)
 
 - **Still open:**
-    - What happens when they see [[Ragna]], and what she can tell each of them.
+    - How much [[Ragna]] reveals about the castle.
+    - What Ragna can say about where [[Corwin Hale]] is.
+    - Whether the overrun settlement from the [[Session 0]] prep is still a stop on the way to [[Samudra]].
     - What [[Helt Dagsbrun|Helt]] would want to ask her.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
@@ -130,4 +148,4 @@ The party goes to see [[Ragna|Ragna the Seer]].
 - **Secrets / threads:**
     - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and where it took him is still open.
     - Cedric's group doesn't travel with the party after this (planned in [[Session 0]]).
-    - When [[Ragna]] and Nol talk, she senses that something is blocking her magic sense.
+    - The vampire castle just outside [[Samudra]] is undiscovered. Everything in this session leads to Samudra first, and to the castle from there.
