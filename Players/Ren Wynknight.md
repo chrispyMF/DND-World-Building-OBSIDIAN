@@ -19,6 +19,7 @@ aliases: [Ren, Renny]
 - **The trials:** after the Rift, he doesn't know how he ended up in the human realm. He remembers being experimented on and infused with spirit entities. They didn't get the results they wanted and tossed him out into the human realm. The trials made him a blood hunter, with a unique ability to make weapons out of blood.
 - **Goal:** for the last 3 years he's been searching for Rowan and Sarah.
 - **Capture:** he survived the experiments and was tossed out. He feels something pulling him away from Enderaal, and was caught trying to cross the Wall out of it. In [[Session 0]] he's one of the prisoners on the convoy. He has never been outside the Wall.
+- **After the ambush:** he's alive, but pretty much dying of hypothermia, because as a prisoner he was wearing essentially nothing (see [[Session 0 Recap]]).
 - **Blood weapons:** reserved for when there's no other option. He uses normal gear to blend in.
 - **Look:** he has trained a lot over these 3 years and become pretty built.
 - **Outlook:** after the trials and his time in the vampire realm, he's very closed-off and untrusting.
