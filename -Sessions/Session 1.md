@@ -5,7 +5,7 @@ Picks up right at the end of the ambush in [[Session 0]], on the road in the val
 **AFTER THE BATTLE.** - *Halvard invites the party back to the Vargborn camp.*
 
 > [!quote] Read aloud
-> The last of the fighting dies away, and the valley goes quiet. The cart lies on its side, its crates and barrels scattered across the red-stained snow. Bodies lie among them, and none of them are moving. Aside from the Vargborn, you are just about the only ones still standing. Then you notice the warriors have stopped to look at you. They part, and their Jarl walks through them with his long spear in hand, wolf pelt on his shoulders, his eyes going from one of you to the next.
+> The last of the fighting dies away, and the valley goes quiet. The cart lies on its side, its crates and barrels scattered across the red-stained snow. Bodies lie among them, and none of them are moving. Aside from the Vargborn, you and Cedric's crew *(Cedric, Edward, Elator & Nerira)* are just about the only ones still standing. Then you notice the warriors have stopped to look at you. They part, and their Jarl walks through them with his long spear in hand, wolf pelt on his shoulders, his eyes going from one of you to the next.
 
 ***[[Halvard Ulfsson|Jarl Halvard Ulfsson]] – Human Jarl of [[The Vargborn]]*** (booming; warm with friends) - Tall and broad-shouldered, in his forties, with a weathered face and a braided red-brown beard streaked with gray.
 
@@ -17,6 +17,17 @@ Picks up right at the end of the ambush in [[Session 0]], on the road in the val
     - "I saw what some of you did out there. That was no trick of steel. That was magic."
     - "Tonight my people celebrate as warriors do, and you fought as warriors. Come back to our camp. Celebrate with us."
 - He stops there and waits for an answer. This is an obvious moment for the players to talk to him.
+
+***[[Ren Wynknight]] – PC*** - Ren is alive at the ambush site, but he's close to dying of hypothermia. He came in as a prisoner and is wearing essentially nothing.
+
+- **Why he goes with them:** if he stays out here alone, he dies.
+
+> [!quote] Read aloud (to Ren)
+> The fight is over, and now the cold catches up with you. What little you're wearing does nothing against it. You can barely feel your hands or your feet, and the shivering won't stop. There is no shelter in this valley, only snow. If you stay out here alone, you will die.
+
+- Make his condition obvious to everyone, no check needed. It's a chance for the others to talk to him or help him.
+- If he hesitates, or nobody speaks up for him:
+    - ***Halvard*** "You. You're half frozen already. Stay here and you're dead. We have fires. Come."
 
 If they ask about Corwin, or want to chase him:
 
@@ -52,8 +63,7 @@ If [[Nol Zerik|Nol]] talks to him:
 ### DM-only (not read aloud)
 
 - **Still open:**
-    - Whether [[Ren Wynknight|Ren]] is with the party.
-    - What became of [[Cedric Smith|Cedric]], [[Edward Lau|Edward]], [[Elator Vaelen|Elator]] and [[Nerira Vaelen|Nerira]] after the fight.
+    - Whether [[Cedric Smith|Cedric]], [[Edward Lau|Edward]], [[Elator Vaelen|Elator]] and [[Nerira Vaelen|Nerira]] come to the camp. All four survived the fight. The prep in [[Session 0]] has them going their own way instead of traveling with the party.
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
 - **Secrets / threads:**
