@@ -2,10 +2,10 @@ Corwin Hale is the [[The Baylock Syndicate|Baylock]] captain who leads the convo
 
 In [[Session 0]], he rides up to the convoy and gives the order: "All right, boys, here we are. Drop the act." If the players side with the Baylocks, he's the one who invites them back to Samudra.
 
+First appears in [[Session 0]].
+
 **DM only (long-term secret):** Corwin never makes it back to [[Samudra]], but the party should believe he did.
 - He's captured by the necromancer who governs the undead settlement (see [[Session 1]], Act Two).
 - From there he's transported, almost in an instant, to the vampire castle near [[Samudra]] for further experimentation. How is still open.
 - The players won't find this out for a long time. The reveal comes when they raid the castle: a big boss fight against a giant, mutated, monstrous Corwin.
 - He has a crazed disdain for the Cleric of Jor ([[Helt Dagsbrun]]) after everything he did to him.
-
-First appears in [[Session 0]].

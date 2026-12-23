@@ -41,7 +41,7 @@ If they ask about Corwin, or want to chase him:
     - *Insight (DC 10)*: he means it.
 - **[[Helt Dagsbrun|Helt]] is the likeliest to push for this.** He spent much of the last fight trying to capture Corwin and only just failed. Right now he can still track the horse Corwin is on, because he cast *Mind Spike* on it.
     - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane. It needs concentration and lasts up to 1 hour. (Player's Handbook 2024, p. 298)
-    - **DM only:** the tracking could give away the secret, because the horse carries Corwin to the undead settlement and not to Samudra.
+    - **DM only:** the tracking could give away the secret, because Corwin ends up with the necromancer at the undead settlement and not in Samudra.
     - **Ruling still open:** when the tracking ends. He may want to ride after Corwin before then.
 
 If they ask why he's inviting them:
