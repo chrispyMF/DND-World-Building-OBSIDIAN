@@ -22,13 +22,16 @@ aliases: [Helt, The Cleric of Jor]
 - **Goal:** to be a hero like Jor: free the oppressed, protect the weak, equal the odds. Most of all, he wants to be loved.
 - **Look:** shining armor, a helmet he never takes off, a confident posture, shield and sword in hand.
 - **[[Session 0]]:** he's at [[Ironmouth Gate]], actively talking to the guards at the gate when [[Surelya Dráagestew|Surelya]] approaches from the snow. He's there to be a hero, no matter the cost. (Tentative: he probably has the convoy flyer too.)
+    - During the fight, he spent much of his time trying to capture [[Corwin Hale]], and only just failed.
+    - He cast *Mind Spike* on the horse Corwin escaped on, so he can track where it is.
 
 ## DM threads
 - Keep NPCs from using his name or forcing the helmet off. The reveal is his to make.
 - Did his name already come out in [[Session 0]]?
 - What does he look like under the helmet? The sheet says neighbors thought him a "strange creature," that he winces at his reflection, and that he wants to prove he's the same as everyone else. It doesn't say why.
 - Where is the town of [[Jor]], and which "far away northern land" did Jor come from?
-- His pull toward [[Samudra]]: people there need protecting (see [[Session 1]]).
+- His pull toward [[Samudra]]: he wants to chase down [[Corwin Hale]] (see [[Session 1]]).
+- *Mind Spike* lasts up to 1 hour with concentration (Player's Handbook 2024, p. 298). How long can he keep tracking the horse?
 
 ## Backstory (from the player's sheet)
 > Throughout Helt’s life, his greatest fascination has been literature. Yes, an expensive hobby for a farmer boy, but his mother did her best to encourage. She saw, even early in his life, that he was very different from the long line of farmers he came from. She knew one day he would be a hero. But Helt didn’t. His childhood was spent finding nooks and shelters from bullies in the streets of Jor. His obsession with heroes of old, religious texts, and just general education made him stand out in a community where school ended as soon as one was strong enough to tend a field.

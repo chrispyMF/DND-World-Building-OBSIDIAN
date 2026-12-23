@@ -39,6 +39,9 @@ If they ask about Corwin, or want to chase him:
 
 - ***Halvard*** "Their captain? If it's him you want, you will find him. Not today, but you will. And when you go looking, the Vargborn will help you."
     - *Insight (DC 10)*: he means it.
+- **[[Helt Dagsbrun|Helt]] is the likeliest to push for this.** He spent much of the last fight trying to capture Corwin and only just failed. Right now he can still track the horse Corwin is on, because he cast *Mind Spike* on it.
+    - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane. It needs concentration and lasts up to 1 hour. (Player's Handbook 2024, p. 298)
+    - **Ruling still open:** what happens to the tracking when the hour is up. He may want to ride after Corwin before then.
 
 If they ask why he's inviting them:
 
@@ -112,10 +115,10 @@ Then make it personal. When a character opens up about their problem, whoever th
 - **[[Lucius Fahlo|Lucius]]** – what caused [[The Rift]], and finding his family and Elian.
     - If he mentions any of it: ***Vargborn Warrior*** "Big questions, for a man that quiet. Ragna likes those."
     - If he doesn't: ***Vargborn Warrior*** "You've got the look of a man with a question. Take it to Ragna."
-- **[[Helt Dagsbrun|Helt]]** – becoming a hero like Jor.
-    - If he talks about Jor, or about being a hero: ***Vargborn Warrior*** "You want to know where a hero is needed? Ragna can tell you that."
-    - If he doesn't: ***Vargborn Warrior*** "Keep the helmet on, holy man. Ragna doesn't need to see a face to see a person."
-- **Anyone who wants [[Corwin Hale|Corwin]]:**
+- **[[Helt Dagsbrun|Helt]]** – chasing down [[Corwin Hale|Corwin]], who barely got away from him.
+    - If he brings it up: ***Halvard*** "I saw you go after him. You nearly had him, too. Ask Ragna where he's running."
+    - If he doesn't: ***Vargborn Warrior*** "You're the one who almost caught their captain! If you mean to finish that, Ragna can help."
+- **Anyone else who wants Corwin:**
     - ***Halvard*** "You want to know where that captain crawled off to? Ragna may be able to see it."
 
 **SEEING RAGNA.** - *After the celebration. All roads lead to [[Samudra]].*
@@ -137,8 +140,8 @@ What each reading leads to:
     - **DM only:** Samudra is also where the lab is, the place the convoy was taking him.
 - **[[Lucius Fahlo|Lucius]]** – innocent people are being hurt and killed in Samudra.
     - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
-- **[[Helt Dagsbrun|Helt]]** – he wants to free the oppressed and protect the weak, and Samudra is full of people who need it.
-    - ***Ragna*** "You want to be a hero. Then go where there are none. Go to Samudra."
+- **[[Helt Dagsbrun|Helt]]** – [[Corwin Hale|Corwin]]'s trail leads to Samudra.
+    - ***Ragna*** "The man who slipped through your fingers. His road ends in Samudra, among his own people. Yours can too."
     - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
 
 ---
@@ -158,7 +161,8 @@ What each reading leads to:
 
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
-    - What Ragna can say about where [[Corwin Hale]] is.
+    - How long Helt can keep tracking Corwin's horse, and what happens if the party chases Corwin instead of going to camp.
+    - Whether Corwin has actually reached [[Samudra]], or is only headed there.
     - Act Two: the settlement (probably still the overrun one from the [[Session 0]] prep) and the dungeon.
     - How Act One leads into Act Two. Ragna's readings point to [[Samudra]], and nothing sends the party to the settlement yet.
     - Act Three: how the session closes.
@@ -166,6 +170,6 @@ What each reading leads to:
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
 - **Secrets / threads:**
-    - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and where it took him is still open.
+    - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and where it took him is still open. Helt is tracking the horse with *Mind Spike*.
     - Cedric's group doesn't travel with the party after this (planned in [[Session 0]]).
     - The vampire castle just outside [[Samudra]] is undiscovered. Everything in this session leads to Samudra first, and to the castle from there.
