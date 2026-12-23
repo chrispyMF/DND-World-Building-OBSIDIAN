@@ -140,8 +140,9 @@ What each reading leads to:
     - **DM only:** Samudra is also where the lab is, the place the convoy was taking him.
 - **[[Lucius Fahlo|Lucius]]** – innocent people are being hurt and killed in Samudra.
     - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
-- **[[Helt Dagsbrun|Helt]]** – [[Corwin Hale|Corwin]]'s trail leads to Samudra.
-    - ***Ragna*** "The man who slipped through your fingers. His road ends in Samudra, among his own people. Yours can too."
+- **[[Helt Dagsbrun|Helt]]** – [[Corwin Hale|Corwin]] was headed for Samudra.
+    - ***Ragna*** "The man who slipped through your fingers. He's running for home, for Samudra. Follow that road."
+    - **DM only:** Corwin never makes it back to Samudra. Ragna can say where he's headed, but not that he gets there.
     - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
 
 ---
@@ -162,7 +163,7 @@ What each reading leads to:
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
     - How long Helt can keep tracking Corwin's horse, and what happens if the party chases Corwin instead of going to camp.
-    - Whether Corwin has actually reached [[Samudra]], or is only headed there.
+    - What stops Corwin from getting back to [[Samudra]], and where he ends up.
     - Act Two: the settlement (probably still the overrun one from the [[Session 0]] prep) and the dungeon.
     - How Act One leads into Act Two. Ragna's readings point to [[Samudra]], and nothing sends the party to the settlement yet.
     - Act Three: how the session closes.
@@ -170,6 +171,6 @@ What each reading leads to:
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
 - **Secrets / threads:**
-    - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and where it took him is still open. Helt is tracking the horse with *Mind Spike*.
+    - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and he never makes it back to [[Samudra]]. Where he ends up is still open. He's the de facto leader of [[The Baylock Syndicate]], so it's now without him. Helt is tracking the horse with *Mind Spike*.
     - Cedric's group doesn't travel with the party after this (planned in [[Session 0]]).
     - The vampire castle just outside [[Samudra]] is undiscovered. Everything in this session leads to Samudra first, and to the castle from there.
