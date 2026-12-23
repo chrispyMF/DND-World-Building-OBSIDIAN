@@ -2,4 +2,6 @@ Corwin Hale is the [[The Baylock Syndicate|Baylock]] captain who leads the convo
 
 In [[Session 0]], he rides up to the convoy and gives the order: "All right, boys, here we are. Drop the act." If the players side with the Baylocks, he's the one who invites them back to Samudra.
 
+During the fight, the party almost killed him. He barely got away, unconscious on the back of a horse that was fleeing out of fear (see [[Session 0 Recap]]).
+
 First appears in [[Session 0]].

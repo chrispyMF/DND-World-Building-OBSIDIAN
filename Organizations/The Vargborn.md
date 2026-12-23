@@ -12,4 +12,6 @@ They are led by [[Halvard Ulfsson|Jarl Halvard Ulfsson]]. The tribe has a seer, 
 
 Neither the Vargborn nor the Baylocks are fully good or fully bad.
 
+The party fought on the Vargborn's side against the Baylocks in the ambush (see [[Session 0 Recap]]).
+
 First appears in [[Session 0]].
