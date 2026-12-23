@@ -88,18 +88,42 @@ Halvard and his warriors ask the questions here. Go around the fire so every pla
 - If they ask about Samudra:
     - ***Vargborn Warrior*** "The Baylocks run it now. People who cross them get hurt, or killed. So do people who don't."
 
-**---HALVARD MENTIONS RAGNA---**
+**---WHAT RAGNA CAN DO---**
 
-At some point during the celebration, Halvard brings up the tribe's seer.
+At some point during the celebration, Halvard brings up the tribe's seer. Say it plainly: every player should leave this scene knowing that [[Ragna]] is a seer and that she could help with their own problem.
 
-- ***Halvard*** "There's one of us with the gift. Only one. Ragna, our seer. She sees what the rest of us can't."
-    - To Nol, quieter: "Something about you is strange, soldier. I think you know it. If you want answers, she may have them."
+- ***Halvard*** "There's one of us with the gift. Only one. Ragna, our seer. She has visions. She sees what the rest of us can't."
+    - "If something's wrong with you and nobody can tell you what, ask Ragna. If you're looking for something, or someone, ask Ragna."
+
+Then make it personal. When a character opens up about their problem, whoever they're talking to points them to her. If a player holds back, use the line that doesn't need them to share anything.
+
+- **[[Nol Zerik|Nol]]** – the pendant, the visions, and whatever is behind them.
+    - ***Halvard*** (quieter) "Something about you is strange, soldier. I think you know it. If there's something in you that isn't you, Ragna is the one to ask."
+- **[[Surelya Dráagestew|Surelya]]** – finding her son.
+    - If she mentions him: ***Vargborn Warrior*** "Your boy? Then what are you doing talking to me? Go to Ragna. Finding what's lost is what a seer is for."
+    - If she doesn't: ***Vargborn Warrior*** "You keep looking past me, like you're searching for somebody. Ragna could help with that."
+- **[[Ren Wynknight|Ren]]** – finding Rowan and Sarah, and what was done to him.
+    - If he mentions them: ***Vargborn Warrior*** "Two people, and three years looking? Ask Ragna. She sees further than any rider."
+    - If he doesn't: ***Vargborn Warrior*** "Somebody did something to you. I won't ask what. Ragna might be able to tell you."
+- **[[Lucius Fahlo|Lucius]]** – what caused [[The Rift]], and finding his family and Elian.
+    - If he mentions any of it: ***Vargborn Warrior*** "Big questions, for a man that quiet. Ragna likes those."
+    - If he doesn't: ***Vargborn Warrior*** "You've got the look of a man with a question. Take it to Ragna."
+- **[[Helt Dagsbrun|Helt]]** – TBD. His problem isn't in the notes yet.
+- **Anyone who wants [[Corwin Hale|Corwin]]:**
+    - ***Halvard*** "You want to know where that captain crawled off to? Ragna may be able to see it."
+
+**SEEING RAGNA.** - *After the celebration.*
+
+The party goes to see [[Ragna|Ragna the Seer]].
+
+*To be written.*
 
 ---
 ### DM-only (not read aloud)
 
 - **Still open:**
-    - What happens after the celebration, and whether they go to see [[Ragna]].
+    - What happens when they see [[Ragna]], and what she can tell each of them.
+    - What [[Helt Dagsbrun|Helt]] would want to ask her.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
