@@ -2,7 +2,7 @@ Picks up right at the end of the ambush in [[Session 0]], on the road in the val
 
 ---
 
-**AFTER THE BATTLE.** - *Halvard invites the party back to the Vargborn camp.*
+**AFTER THE BATTLE.** - *Halvard brings everyone together and invites them back to the Vargborn camp.*
 
 > [!quote] Read aloud
 > The last of the fighting dies away, and the valley goes quiet. The cart lies on its side, its crates and barrels scattered across the red-stained snow. Bodies lie among them, and none of them are moving. Aside from the Vargborn, you and Cedric's crew *(Cedric, Edward, Elator & Nerira)* are just about the only ones still standing. Then you notice the warriors have stopped to look at you. They part, and their Jarl walks through them with his long spear in hand, wolf pelt on his shoulders, his eyes going from one of you to the next.
@@ -10,12 +10,16 @@ Picks up right at the end of the ambush in [[Session 0]], on the road in the val
 ***[[Halvard Ulfsson|Jarl Halvard Ulfsson]] – Human Jarl of [[The Vargborn]]*** (booming; warm with friends) - Tall and broad-shouldered, in his forties, with a weathered face and a braided red-brown beard streaked with gray.
 
 - He saw some of the party use magic during the battle, and he saw that they're essentially the only ones who lived through it.
-- He welcomes them back to the Vargborn's camp for a warriors' celebration.
+- He keeps it brief. He gets the party to come together, talks to [[Cedric Smith|Cedric]], [[Edward Lau|Edward]], [[Elator Vaelen|Elator]] and [[Nerira Vaelen|Nerira]] too, and invites them all back to the Vargborn's camp for a warriors' celebration.
+- He tells them who the Vargborn are, what they came here to do, and why they have such disdain for [[The Baylock Syndicate]].
 - He assures them that if they wish to find [[Corwin Hale]], they will find him in the future, and the Vargborn will help.
 
-- ***Halvard*** (looking them over, then booming) "Look around you. All these dead, and you still stand!"
+- ***Halvard*** (looking them over, then booming) "Look around you. All these dead, and you still stand! Come here, all of you. Closer. I won't shout across corpses."
+    - To Cedric's group: "You too. You fought beside us, same as they did."
+    - "I am Halvard Ulfsson, Jarl of the Vargborn. We ride these roads, and we protect them."
+    - "We came for the Baylocks, and for what they came to steal. They've been taking these convoys for a long time. In [[Samudra]] they do worse, and to people who've done nothing to deserve it."
     - "I saw what some of you did out there. That was no trick of steel. That was magic."
-    - "Tonight my people celebrate as warriors do, and you fought as warriors. Come back to our camp. Celebrate with us."
+    - "Tonight my people celebrate as warriors do, and you fought as warriors. Come back to our camp, every one of you. Celebrate with us."
 - He stops there and waits for an answer. This is an obvious moment for the players to talk to him.
 
 ***[[Ren Wynknight]] – PC*** - Ren is alive at the ambush site, but he's close to dying of hypothermia. He came in as a prisoner and is wearing essentially nothing.
@@ -38,34 +42,68 @@ If they ask why he's inviting them:
 
 - ***Halvard*** "You stood with us when you could have stood with them. What more do I need to know?"
 
-If they ask who the Vargborn are:
-
-- ***Halvard*** "We ride these roads, and we protect them. Stand against us and you'll regret it. Stand with us, and there's a place at our fire."
-
-If they ask about the Baylocks:
-
-- ***Halvard*** (the warmth drops) "Thieves. They've been taking these convoys for a long time. In [[Samudra]] they do worse, and to people who've done nothing to deserve it."
-
 If one of them asks about the magic he saw, or tries to deny it:
 
 - ***Halvard*** (amused) "I have eyes, friend. Keep your secrets if you like. You're still welcome at our fire."
 
-If [[Nol Zerik|Nol]] talks to him:
+**THE WARRIORS' CELEBRATION.** - *At the Vargborn camp. A long role-play scene: questions, drinks and rumors.*
 
-- He finds it odd that a soldier is out here, and he senses something is off about Nol.
-- ***Halvard*** (quieter) "A soldier, this far from the Wall, with power like that. If you want answers, we have a seer. Ragna. She sees what the rest of us can't."
+> [!quote] Read aloud
+> You smell the camp before you see it: woodsmoke, horses, and meat roasting over open flame. Then the fires come into view, and the tents around them, and the whole tribe seems to come out to meet you at once. There's a roar of welcome for the riders, and then every eye settles on you. Someone presses a full cup into your hands. Somebody else makes room at the biggest fire and slaps the ground beside them, grinning. The whispering has already started: "Is that them? The ones with the magic?"
 
-**THE WARRIORS' CELEBRATION.** - *At the Vargborn camp.*
+- **Magic** – the Vargborn are very interested in people who have it, because they have basically none themselves. Most of the tribe has no magic at all. The exception is [[Ragna|Ragna the Seer]].
+- **Drinks** – cups don't stay empty for long.
+    - *Constitution save (DC 10)* for anyone trying to keep up with the warriors.
+- **Ren** – this is where he gets warm: a place by the fire, furs and something hot to drink.
 
-*To be written.*
+**---QUESTIONS AT THE FIRE---**
+
+Halvard and his warriors ask the questions here. Go around the fire so every player gets one, then let them talk.
+
+- To anyone who used magic:
+    - ***Halvard*** (leaning in, fascinated) "I've fought all my life, and I've never been able to do what you did today. What does it feel like?"
+        - "Were you born with it? Or did it find you?"
+- To [[Nol Zerik|Nol]]: he finds it odd that a soldier is out here, and he senses something is off about him.
+    - ***Halvard*** "They don't teach that at the Wall. So where does a soldier learn it?"
+- To [[Lucius Fahlo|Lucius]] and [[Helt Dagsbrun|Helt]]:
+    - ***Vargborn Warrior*** (blunt, curious) "You're holy men? Then which god do we thank for today?"
+- To [[Surelya Dráagestew|Surelya]]:
+    - ***Halvard*** "You know these roads. I can tell. What keeps a trader out here, with things as they are?"
+- To [[Ren Wynknight|Ren]]:
+    - ***Vargborn Warrior*** (handing him a fur) "They had you pushing that cart half naked in the snow. What did you do to deserve that?"
+        - **DM only:** Ren still has his fangs, and he's sitting in firelight among curious people.
+
+**---CEDRIC'S GROUP---**
+
+- **[[Cedric Smith|Cedric]]** – he believes the Vargborn are an honorable people. He's still very curious about Nol.
+- **[[Edward Lau|Edward]]** – jovial and joking, and a camp chef surrounded by somebody else's cooking.
+- **[[Elator Vaelen|Elator]] & [[Nerira Vaelen|Nerira]]** – a camp asking everyone about magic is the last thing they want. Nerira smiles and changes the subject. Elator stays close to her.
+    - *Insight (DC 14)*: the talk of magic is making them both nervous.
+    - **DM only:** Nerira is a sorcerer and is being hunted. Neither of them will reveal it.
+
+**---RUMORS---**
+
+- If they ask Halvard, or almost anyone knowledgeable in the tribe:
+    - ***Vargborn Warrior*** (lowering their voice) "There's a castle just west of [[Samudra]]. It wasn't there before. Vampires built it."
+- If they ask about Samudra:
+    - ***Vargborn Warrior*** "The Baylocks run it now. People who cross them get hurt, or killed. So do people who don't."
+
+**---HALVARD MENTIONS RAGNA---**
+
+At some point during the celebration, Halvard brings up the tribe's seer.
+
+- ***Halvard*** "There's one of us with the gift. Only one. Ragna, our seer. She sees what the rest of us can't."
+    - To Nol, quieter: "Something about you is strange, soldier. I think you know it. If you want answers, she may have them."
 
 ---
 ### DM-only (not read aloud)
 
 - **Still open:**
-    - Whether [[Cedric Smith|Cedric]], [[Edward Lau|Edward]], [[Elator Vaelen|Elator]] and [[Nerira Vaelen|Nerira]] come to the camp. All four survived the fight. The prep in [[Session 0]] has them going their own way instead of traveling with the party.
+    - What happens after the celebration, and whether they go to see [[Ragna]].
+    - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
 - **Secrets / threads:**
     - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and where it took him is still open.
-    - [[Ragna|Ragna the Seer]] is at the camp. When she and Nol talk, she senses that something is blocking her magic sense.
+    - Cedric's group doesn't travel with the party after this (planned in [[Session 0]]).
+    - When [[Ragna]] and Nol talk, she senses that something is blocking her magic sense.
