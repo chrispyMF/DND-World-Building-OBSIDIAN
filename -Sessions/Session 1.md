@@ -67,6 +67,7 @@ Halvard and his warriors ask the questions here. Go around the fire so every pla
     - ***Halvard*** "They don't teach that at the Wall. So where does a soldier learn it?"
 - To [[Lucius Fahlo|Lucius]] and [[Helt Dagsbrun|Helt]]:
     - ***Vargborn Warrior*** (blunt, curious) "You're holy men? Then which god do we thank for today?"
+        - **DM only:** Helt goes by "The Cleric of Jor." He never shares his name or takes off his helmet, and he's saving both for a grand reveal. Nobody at camp calls him Helt or pushes him to show his face, even over food and drink.
 - To [[Surelya Dráagestew|Surelya]]:
     - ***Halvard*** "You know these roads. I can tell. What keeps a trader out here, with things as they are?"
 - To [[Ren Wynknight|Ren]]:
@@ -109,7 +110,9 @@ Then make it personal. When a character opens up about their problem, whoever th
 - **[[Lucius Fahlo|Lucius]]** – what caused [[The Rift]], and finding his family and Elian.
     - If he mentions any of it: ***Vargborn Warrior*** "Big questions, for a man that quiet. Ragna likes those."
     - If he doesn't: ***Vargborn Warrior*** "You've got the look of a man with a question. Take it to Ragna."
-- **[[Helt Dagsbrun|Helt]]** – TBD. His problem isn't in the notes yet.
+- **[[Helt Dagsbrun|Helt]]** – becoming a hero like Jor.
+    - If he talks about Jor, or about being a hero: ***Vargborn Warrior*** "You want to know where a hero is needed? Ragna can tell you that."
+    - If he doesn't: ***Vargborn Warrior*** "Keep the helmet on, holy man. Ragna doesn't need to see a face to see a person."
 - **Anyone who wants [[Corwin Hale|Corwin]]:**
     - ***Halvard*** "You want to know where that captain crawled off to? Ragna may be able to see it."
 
@@ -132,7 +135,9 @@ What each reading leads to:
     - **DM only:** Samudra is also where the lab is, the place the convoy was taking him.
 - **[[Lucius Fahlo|Lucius]]** – innocent people are being hurt and killed in Samudra.
     - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
-- **[[Helt Dagsbrun|Helt]]** – TBD.
+- **[[Helt Dagsbrun|Helt]]** – he wants to free the oppressed and protect the weak, and Samudra is full of people who need it.
+    - ***Ragna*** "You want to be a hero. Then go where there are none. Go to Samudra."
+    - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
 
 ---
 ### DM-only (not read aloud)
@@ -141,7 +146,6 @@ What each reading leads to:
     - How much [[Ragna]] reveals about the castle.
     - What Ragna can say about where [[Corwin Hale]] is.
     - Whether the overrun settlement from the [[Session 0]] prep is still a stop on the way to [[Samudra]].
-    - What [[Helt Dagsbrun|Helt]] would want to ask her.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
