@@ -160,10 +160,40 @@ What each reading leads to:
 
 # Act Two: The Settlement and Dungeon
 
-*To be written.* The settlement is overrun by undead and governed by a necromancer. The starting point is "Next session prep" in [[Session 0]].
+*Rough outline. Lines marked **TBD** still need to be filled in.*
+
+**THE ROAD TO THE SETTLEMENT.**
 
 - **Why they'd stop here:** Helt's vision showed its cemetery, full of undead, on Corwin's trail. If he hasn't told the others about it, remind him what he saw.
-- **DM only:** the party can know Corwin passed this way. Nothing here should show that he was captured or taken somewhere.
+- The Vargborn know where the smaller settlements are, so they can tell the party where this one is.
+- **TBD:** how far it is, and whether anything happens on the way.
+
+**THE SETTLEMENT.** - *Overrun by undead.*
+
+- Small towns in [[Enderaal]] are ghost towns 90% of the time, and usually home to vampires, bandits or monsters from the Madness.
+- **The Cemetery** – crooked headstones, row after row of them, with undead walking between the graves. It should match what Helt saw.
+- **The Undead** – among the more common monsters in Enderaal. They aren't native to this world, and there were none before [[The Rift]].
+    - **TBD:** which kinds, and how many.
+- **TBD:** its name, what it used to be, and what the party sees when they arrive.
+- **TBD:** whether anyone is still alive here to talk to.
+- **The players' plan** – once they've had a look at the place, give them the layout and what's in it, then let them decide how to get in.
+
+**THE DUNGEON.**
+
+- **TBD:** what it is, where the way in is, and what's inside.
+
+**THE NECROMANCER.** - *Governs the settlement and its undead.*
+
+- **TBD:** name, look, voice, and what they want.
+- **TBD:** whether the party meets them in this session, and whether it comes to a fight.
+- **DM only:** the necromancer captured [[Corwin Hale|Corwin]], who was then sent to the vampire castle. The party can know Corwin passed this way, but nothing here should show that he was captured or taken somewhere.
+- **TBD (DM only):** how the necromancer and the vampire lord in the castle are connected.
+
+**WHAT THEY LEARN HERE.**
+
+- They find out that there's a [[Vampires|vampire]] set up near [[Samudra]] (planned in [[Session 0]]).
+    - **DM only:** Samudra is more or less under siege by it. The Baylocks are doing their best to contain it, but it grows more powerful by the day.
+- **TBD:** how they find out.
 
 ---
 
@@ -177,7 +207,8 @@ What each reading leads to:
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
     - What happens if the party chases Corwin instead of going to camp.
-    - Act Two: the settlement, its necromancer and the dungeon.
+    - Act Two: everything marked TBD.
+    - Whether [[Nol Zerik|Nol]] has his dream the night they spend at camp. As planned in [[Session 0]], it shows him a grand gothic castle along the coast the next time he sleeps, which would show him the castle early.
     - Act Three: how the session closes.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
