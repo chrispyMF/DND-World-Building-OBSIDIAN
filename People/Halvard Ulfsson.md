@@ -4,4 +4,6 @@ In [[Session 0]], he leads the Vargborn charge on the Baylocks' ambush, impales 
 
 In [[Session 0]], if the party helps the Vargborn, Halvard senses something is off about [[Nol Zerik]]. It's odd to him that a soldier is out here, and during the fight he probably saw Nol casting spells as a warlock. He offers Nol answers through the tribe's seer, [[Ragna|Ragna the Seer]].
 
+He came through the fight, and saw some of the party's characters use magic during it (see [[Session 0 Recap]]).
+
 First appears in [[Session 0]].
