@@ -49,6 +49,18 @@ Minor or one-off details stay inside the session page or a parent page. If somet
 
 ---
 
+## Session prep reminders
+
+Go over these whenever you write or prep a future session. They don't change session sheets that already exist unless I ask.
+
+- **Length:** Plan for about 4 hours of play. The first session started 2 hours late and only ran about 3 (10 to 1), so the next one needs to be longer.
+- **Role-play:** Build in more role-playing moments and checks that are forced, incentivized or obvious. Group one didn't role-play much in the first session, probably because they aren't used to it, and I want them to get more comfortable with it.
+- **Obviousness:** Make role-play moments, checks and options more obvious to the players.
+- **Openness:** Keep how things can go more open.
+- **Player agency:** Remind me about player agency when we prep. Some railroading is fine, and there should be a central quest.
+
+---
+
 ## How to work with me
 
 1. **Listen.** I may ramble, jump around, or correct myself mid-thought. Pull out the facts, entities and events.
