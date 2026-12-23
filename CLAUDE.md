@@ -57,6 +57,7 @@ Go over these whenever you write or prep a future session. They don't change ses
 - **Role-play:** Build in more role-playing moments and checks that are forced, incentivized or obvious. Group one didn't role-play much in the first session, probably because they aren't used to it, and I want them to get more comfortable with it.
 - **Obviousness:** Make role-play moments, checks and options more obvious to the players.
 - **Openness:** Keep how things can go more open.
+- **Let the players plan:** In situations like the one where group one took the sneaky route in the first session, give the players the layout of what pieces are in play and let them come up with their own plan.
 - **Player agency:** Remind me about player agency when we prep. Some railroading is fine, and there should be a central quest.
 
 ---
