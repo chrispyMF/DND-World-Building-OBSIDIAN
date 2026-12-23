@@ -32,7 +32,7 @@ aliases: [Helt, The Cleric of Jor]
 - What does he look like under the helmet? The sheet says neighbors thought him a "strange creature," that he winces at his reflection, and that he wants to prove he's the same as everyone else. It doesn't say why.
 - Where is the town of [[Jor]], and which "far away northern land" did Jor come from?
 - His pull toward [[Samudra]]: he wants to chase down [[Corwin Hale]] (see [[Session 1]]).
-- *Mind Spike* normally lasts up to 1 hour with concentration (Player's Handbook 2024, p. 298). Ruling: if he does nothing else, he can hold it a little longer, long enough to reach [[Ragna]] in [[Session 1]].
+- *Mind Spike* ruling: the tracking lasts as long as he purely focuses on the horse's location. (By the book, it's concentration, up to 1 hour. Player's Handbook 2024, p. 298.) He holds it until he reaches [[Ragna]] in [[Session 1]].
 
 ## Backstory (from the player's sheet)
 > Throughout Helt’s life, his greatest fascination has been literature. Yes, an expensive hobby for a farmer boy, but his mother did her best to encourage. She saw, even early in his life, that he was very different from the long line of farmers he came from. She knew one day he would be a hero. But Helt didn’t. His childhood was spent finding nooks and shelters from bullies in the streets of Jor. His obsession with heroes of old, religious texts, and just general education made him stand out in a community where school ended as soon as one was strong enough to tend a field.

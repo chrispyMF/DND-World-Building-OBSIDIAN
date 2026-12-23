@@ -40,8 +40,8 @@ If they ask about Corwin, or want to chase him:
 - ***Halvard*** "Their captain? If it's him you want, you will find him. Not today, but you will. And when you go looking, the Vargborn will help you."
     - *Insight (DC 10)*: he means it.
 - **[[Helt Dagsbrun|Helt]] is the likeliest to push for this.** He spent much of the last fight trying to capture Corwin and only just failed. Right now he can still track the horse Corwin is on, because he cast *Mind Spike* on it.
-    - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane. It needs concentration and lasts up to 1 hour. (Player's Handbook 2024, p. 298)
-    - **Ruling:** if he does nothing but concentrate, he can hold it a little past the hour, long enough to reach Ragna at camp (see **HELT SEES RAGNA FIRST**).
+    - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane.
+    - **Ruling:** it lasts as long as he does nothing but focus on the horse's location, with no fixed limit. Doing anything else ends it. (By the book, it's concentration, up to 1 hour. Player's Handbook 2024, p. 298)
 
 If they ask why he's inviting them:
 
