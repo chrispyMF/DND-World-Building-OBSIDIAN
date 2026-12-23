@@ -26,6 +26,7 @@ aliases: [Helt, The Cleric of Jor]
     - He cast *Mind Spike* on the horse Corwin escaped on, so he can track where it is.
 
 ## DM threads
+- DM-only summary: [[Helt Dagsbrun (DM)]]
 - Keep NPCs from using his name or forcing the helmet off. The reveal is his to make.
 - His name didn't come out in [[Session 0]]. The party still knows him only as The Cleric of Jor.
 - What does he look like under the helmet? The sheet says neighbors thought him a "strange creature," that he winces at his reflection, and that he wants to prove he's the same as everyone else. It doesn't say why.

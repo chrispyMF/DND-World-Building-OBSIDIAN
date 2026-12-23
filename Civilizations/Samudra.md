@@ -6,4 +6,6 @@ A vampire castle was recently built just to the west of Samudra (DM only: first 
 
 **DM only:** the vampire lord in that castle is a servant of a more powerful vampire lord, [[Nol Zerik|Nol]]'s patron (see [[Nol Zerik (DM)]]).
 
+**DM only:** [[Corwin Hale]] is taken to that castle and experimented on. He's the boss the party eventually faces there (see his page).
+
 **DM only:** there is a still-operational underground lab in Samudra, run by the [[Augustinian Oligarchy|Augustinian government]], where they manufacture blood hunters and run experiments. [[Ren Wynknight]] is being shipped there as cargo on the [[Session 0]] convoy.

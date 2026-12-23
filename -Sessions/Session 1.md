@@ -41,7 +41,8 @@ If they ask about Corwin, or want to chase him:
     - *Insight (DC 10)*: he means it.
 - **[[Helt Dagsbrun|Helt]] is the likeliest to push for this.** He spent much of the last fight trying to capture Corwin and only just failed. Right now he can still track the horse Corwin is on, because he cast *Mind Spike* on it.
     - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane. It needs concentration and lasts up to 1 hour. (Player's Handbook 2024, p. 298)
-    - **Ruling still open:** what happens to the tracking when the hour is up. He may want to ride after Corwin before then.
+    - **DM only:** the tracking could give away the secret, because the horse carries Corwin to the undead settlement and not to Samudra.
+    - **Ruling still open:** when the tracking ends. He may want to ride after Corwin before then.
 
 If they ask why he's inviting them:
 
@@ -142,14 +143,16 @@ What each reading leads to:
     - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
 - **[[Helt Dagsbrun|Helt]]** – [[Corwin Hale|Corwin]] was headed for Samudra.
     - ***Ragna*** "The man who slipped through your fingers. He's running for home, for Samudra. Follow that road."
-    - **DM only:** Corwin never makes it back to Samudra. Ragna can say where he's headed, but not that he gets there.
+    - **DM only:** Corwin never makes it back, but the party should come away believing he did. If they press her, she stays with "Samudra" and gives no sign that anything is wrong.
     - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
 
 ---
 
 # Act Two: The Settlement and Dungeon
 
-*To be written.* The starting point is the overrun settlement under "Next session prep" in [[Session 0]].
+*To be written.* The settlement is overrun by undead and governed by a necromancer. The starting point is "Next session prep" in [[Session 0]].
+
+- **DM only:** nothing here should hint that Corwin came through. No horse, no fine dark coat, and nobody who mentions him.
 
 ---
 
@@ -163,14 +166,13 @@ What each reading leads to:
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
     - How long Helt can keep tracking Corwin's horse, and what happens if the party chases Corwin instead of going to camp.
-    - What stops Corwin from getting back to [[Samudra]], and where he ends up.
-    - Act Two: the settlement (probably still the overrun one from the [[Session 0]] prep) and the dungeon.
+    - Act Two: the settlement, its necromancer and the dungeon.
     - How Act One leads into Act Two. Ragna's readings point to [[Samudra]], and nothing sends the party to the settlement yet.
     - Act Three: how the session closes.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
 - **Secrets / threads:**
-    - [[Corwin Hale]] is alive. He got away unconscious on a fleeing horse, and he never makes it back to [[Samudra]]. Where he ends up is still open. He's the de facto leader of [[The Baylock Syndicate]], so it's now without him. Helt is tracking the horse with *Mind Spike*.
+    - **[[Corwin Hale]]'s real fate:** the necromancer captures him, and he never makes it back to [[Samudra]]. The party should believe he did. The full plan is on his page.
     - Cedric's group doesn't travel with the party after this (planned in [[Session 0]]).
     - The vampire castle just outside [[Samudra]] is undiscovered. Everything in this session leads to Samudra first, and to the castle from there.
