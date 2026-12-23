@@ -2,6 +2,8 @@ Picks up right at the end of the ambush in [[Session 0]], on the road in the val
 
 ---
 
+# Act One: The Camp
+
 **AFTER THE BATTLE.** - *Halvard brings everyone together and invites them back to the Vargborn camp.*
 
 > [!quote] Read aloud
@@ -140,12 +142,26 @@ What each reading leads to:
     - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
 
 ---
+
+# Act Two: The Settlement and Dungeon
+
+*To be written.* The starting point is the overrun settlement under "Next session prep" in [[Session 0]].
+
+---
+
+# Act Three: The Closing
+
+*To be written.*
+
+---
 ### DM-only (not read aloud)
 
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
     - What Ragna can say about where [[Corwin Hale]] is.
-    - Whether the overrun settlement from the [[Session 0]] prep is still a stop on the way to [[Samudra]].
+    - Act Two: the settlement (probably still the overrun one from the [[Session 0]] prep) and the dungeon.
+    - How Act One leads into Act Two. Ragna's readings point to [[Samudra]], and nothing sends the party to the settlement yet.
+    - Act Three: how the session closes.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
     - What happens if the party turns the invitation down.
