@@ -7,6 +7,6 @@ First appears in [[Session 0]].
 **DM only (long-term secret):** Corwin never makes it back to [[Samudra]], but the party should believe he did.
 - He's captured by the necromancer who governs the undead settlement (see [[Session 1]], Act Two).
 - From there he's transported, almost in an instant, to the vampire castle near [[Samudra]] for further experimentation. How is still open.
-- In [[Session 1]], [[Ragna]] follows his trail through Helt's *Mind Spike*. They see the undead cemetery, then darkness, then [[Samudra]], so it looks like he's in the city. He's really in the castle right beside it.
+- In [[Session 1]], [[Ragna]] follows his trail through Helt's *Mind Spike*. She and Helt see the undead cemetery, then darkness, then [[Samudra]], so it looks like he's in the city. He's really in the castle right beside it.
 - The players won't find this out for a long time. The reveal comes when they raid the castle: a big boss fight against a giant, mutated, monstrous Corwin.
 - He has a crazed disdain for the Cleric of Jor ([[Helt Dagsbrun]]) after everything he did to him.

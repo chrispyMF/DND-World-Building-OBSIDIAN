@@ -41,7 +41,7 @@ If they ask about Corwin, or want to chase him:
     - *Insight (DC 10)*: he means it.
 - **[[Helt Dagsbrun|Helt]] is the likeliest to push for this.** He spent much of the last fight trying to capture Corwin and only just failed. Right now he can still track the horse Corwin is on, because he cast *Mind Spike* on it.
     - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane. It needs concentration and lasts up to 1 hour. (Player's Handbook 2024, p. 298)
-    - **Ruling:** if he does nothing but concentrate, he can hold it a little past the hour, long enough to reach Ragna (see **SEEING RAGNA**).
+    - **Ruling:** if he does nothing but concentrate, he can hold it a little past the hour, long enough to reach Ragna at camp (see **HELT SEES RAGNA FIRST**).
 
 If they ask why he's inviting them:
 
@@ -60,6 +60,22 @@ If one of them asks about the magic he saw, or tries to deny it:
 - **Drinks** – cups don't stay empty for long.
     - *Constitution save (DC 10)* for anyone trying to keep up with the warriors.
 - **Ren** – this is where he gets warm: a place by the fire, furs and something hot to drink.
+
+**---HELT SEES RAGNA FIRST---**
+
+As soon as they reach camp, Halvard sends [[Helt Dagsbrun|Helt]] straight to [[Ragna|Ragna the Seer]] while the others start celebrating. He joins them afterward.
+
+- ***Halvard*** (to Helt) "You still have hold of him, don't you? Then the drinking can wait. Go and see Ragna, our seer, right now, and get this figured out. We'll save you a cup."
+- Helt is still holding on to *Mind Spike*. Ragna taps into his mind to follow [[Corwin Hale|Corwin]]'s trail more accurately, and the two of them see it together.
+    - ***Ragna*** "You still have hold of him. Good. Don't let go. Think of where he is, and let me look."
+
+> [!quote] Read aloud (to Helt)
+> The camp falls away. You're racing low over snow, following a trail you can feel more than see. Shapes rise out of the white ahead: crooked headstones, row after row of them, and between the graves, figures. They're moving. They're not alive. Then everything goes dark. No sound, no snow, nothing at all. And then, just as suddenly, there's light again, and the smell of salt. Rooftops, docks, a cold gray sea. Samudra.
+
+- ***Ragna*** (after the vision) "Samudra. That's where your man is."
+- He's free to let go of the spell now and join the celebration. The others weren't there, so it's up to him to tell them what he saw.
+- **DM only:** Corwin isn't in Samudra. He was captured at the settlement, and he's now in the vampire castle right beside the city. The darkness is the moment he was moved. The party should come away believing he made it home, so don't show or mention a castle. If he asks about the darkness, Ragna doesn't know what it was.
+- **DM only:** Ragna doesn't say his name out loud or mention what's under the helmet.
 
 **---QUESTIONS AT THE FIRE---**
 
@@ -97,7 +113,7 @@ Halvard and his warriors ask the questions here. Go around the fire so every pla
 
 **---WHAT RAGNA CAN DO---**
 
-At some point during the celebration, Halvard brings up the tribe's seer. Say it plainly: every player should leave this scene knowing that [[Ragna]] is a seer and that she could help with their own problem.
+At some point during the celebration, Halvard tells everyone about the tribe's seer. Say it plainly: every player should leave this scene knowing that [[Ragna]] is a seer and that she could help with their own problem.
 
 - ***Halvard*** "There's one of us with the gift. Only one. Ragna, our seer. She has visions. She sees what the rest of us can't."
     - "If something's wrong with you and nobody can tell you what, ask Ragna. If you're looking for something, or someone, ask Ragna."
@@ -115,15 +131,13 @@ Then make it personal. When a character opens up about their problem, whoever th
 - **[[Lucius Fahlo|Lucius]]** – what caused [[The Rift]], and finding his family and Elian.
     - If he mentions any of it: ***Vargborn Warrior*** "Big questions, for a man that quiet. Ragna likes those."
     - If he doesn't: ***Vargborn Warrior*** "You've got the look of a man with a question. Take it to Ragna."
-- **[[Helt Dagsbrun|Helt]]** – chasing down [[Corwin Hale|Corwin]], who barely got away from him.
-    - If he brings it up: ***Halvard*** "I saw you go after him. You nearly had him, too. Ask Ragna where he's running."
-    - If he doesn't: ***Vargborn Warrior*** "You're the one who almost caught their captain! If you mean to finish that, Ragna can help."
+- **[[Helt Dagsbrun|Helt]]** – he comes back from Ragna having just seen what she can do. He's the best proof the others could get.
 - **Anyone else who wants Corwin:**
     - ***Halvard*** "You want to know where that captain crawled off to? Ragna may be able to see it."
 
 **SEEING RAGNA.** - *After the celebration. All roads lead to [[Samudra]].*
 
-The party goes to see [[Ragna|Ragna the Seer]]. Whatever each of them asks, her answer points toward [[Samudra]].
+The rest of the party goes to see [[Ragna|Ragna the Seer]]. Whatever each of them asks, her answer points toward [[Samudra]].
 
 - **DM only:** past Samudra, it all leads to the vampire castle just outside the city, which the party hasn't discovered yet. How much Ragna gives away about it is still to be decided.
 
@@ -140,15 +154,7 @@ What each reading leads to:
     - **DM only:** Samudra is also where the lab is, the place the convoy was taking him.
 - **[[Lucius Fahlo|Lucius]]** – innocent people are being hurt and killed in Samudra.
     - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
-- **[[Helt Dagsbrun|Helt]]** – where [[Corwin Hale|Corwin]] went. Helt is still holding on to *Mind Spike*, and Ragna taps into his mind to follow the trail more accurately. Everyone watching sees what she sees.
-    - ***Ragna*** "You still have hold of him. Good. Don't let go. Think of where he is, and let me look."
-    - Then read the vision below.
-    - ***Ragna*** (after the vision) "Samudra. That's where your man is."
-    - **DM only:** Corwin isn't in Samudra. He was captured at the settlement, and he's now in the vampire castle right beside the city. The darkness is the moment he was moved. The party should come away believing he made it home, so don't show or mention a castle. If they ask about the darkness, Ragna doesn't know what it was.
-    - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
-
-> [!quote] Read aloud (the vision)
-> The tent falls away. You're racing low over snow, following a trail you can feel more than see. Shapes rise out of the white ahead: crooked headstones, row after row of them, and between the graves, figures. They're moving. They're not alive. Then everything goes dark. No sound, no snow, nothing at all. And then, just as suddenly, there's light again, and the smell of salt. Rooftops, docks, a cold gray sea. Samudra.
+- **[[Helt Dagsbrun|Helt]]** – he already had his vision (see **HELT SEES RAGNA FIRST**).
 
 ---
 
@@ -156,7 +162,7 @@ What each reading leads to:
 
 *To be written.* The settlement is overrun by undead and governed by a necromancer. The starting point is "Next session prep" in [[Session 0]].
 
-- **Why they'd stop here:** Ragna's vision showed them its cemetery, full of undead, on Corwin's trail.
+- **Why they'd stop here:** Helt's vision showed its cemetery, full of undead, on Corwin's trail. If he hasn't told the others about it, remind him what he saw.
 - **DM only:** the party can know Corwin passed this way. Nothing here should show that he was captured or taken somewhere.
 
 ---
@@ -170,7 +176,6 @@ What each reading leads to:
 
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
-    - How Helt takes part in the celebration while he's doing nothing but concentrating, and who tells him early enough that Ragna can use the trail.
     - What happens if the party chases Corwin instead of going to camp.
     - Act Two: the settlement, its necromancer and the dungeon.
     - Act Three: how the session closes.
