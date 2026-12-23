@@ -59,6 +59,7 @@ Go over these whenever you write or prep a future session. They don't change ses
 - **Openness:** Keep how things can go more open.
 - **Let the players plan:** In situations like the one where group one took the sneaky route in the first session, give the players the layout of what pieces are in play and let them come up with their own plan.
 - **Quality bar:** The fortress garrison section with group two ([[Ironmouth Gate]] in [[Session 0]]) had more role-play and was quite good compared to the rest of the session. That's what I want to see more of.
+    - Why it worked: those players knew how to role-play, I had a better feel for how the characters should be, and it was better thought out. So think each scene's NPCs through well enough that I know how to play them.
     - *Claude's reading of what that section does, not my words:* a character arrives wanting something personal (Surelya's child), one NPC with a clear want of his own stands in the way (Holloway wants to eat), his lines are written out by what the player might ask, and low-DC checks reward talking.
 - **Player agency:** Remind me about player agency when we prep. Some railroading is fine, and there should be a central quest.
 
