@@ -4,4 +4,6 @@ In [[Session 0]], he rides up to the convoy and gives the order: "All right, boy
 
 During the fight, the party almost killed him. He barely got away, unconscious on the back of a horse that was fleeing out of fear (see [[Session 0 Recap]]).
 
+[[Helt Dagsbrun|Helt]] spent a lot of the fight trying to capture him and just barely failed. Helt cast *Mind Spike* on the horse, so he can currently track it, and he wants to chase Corwin down.
+
 First appears in [[Session 0]].
