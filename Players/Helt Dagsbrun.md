@@ -27,7 +27,7 @@ aliases: [Helt, The Cleric of Jor]
 
 ## DM threads
 - Keep NPCs from using his name or forcing the helmet off. The reveal is his to make.
-- Did his name already come out in [[Session 0]]?
+- His name didn't come out in [[Session 0]]. The party still knows him only as The Cleric of Jor.
 - What does he look like under the helmet? The sheet says neighbors thought him a "strange creature," that he winces at his reflection, and that he wants to prove he's the same as everyone else. It doesn't say why.
 - Where is the town of [[Jor]], and which "far away northern land" did Jor come from?
 - His pull toward [[Samudra]]: he wants to chase down [[Corwin Hale]] (see [[Session 1]]).
