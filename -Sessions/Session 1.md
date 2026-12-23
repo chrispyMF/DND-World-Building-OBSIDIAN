@@ -41,8 +41,7 @@ If they ask about Corwin, or want to chase him:
     - *Insight (DC 10)*: he means it.
 - **[[Helt Dagsbrun|Helt]] is the likeliest to push for this.** He spent much of the last fight trying to capture Corwin and only just failed. Right now he can still track the horse Corwin is on, because he cast *Mind Spike* on it.
     - **Mind Spike:** the caster always knows the target's location, as long as both are on the same plane. It needs concentration and lasts up to 1 hour. (Player's Handbook 2024, p. 298)
-    - **DM only:** the tracking could give away the secret, because Corwin ends up with the necromancer at the undead settlement and not in Samudra.
-    - **Ruling still open:** when the tracking ends. He may want to ride after Corwin before then.
+    - **Ruling:** if he does nothing but concentrate, he can hold it a little past the hour, long enough to reach Ragna (see **SEEING RAGNA**).
 
 If they ask why he's inviting them:
 
@@ -141,10 +140,15 @@ What each reading leads to:
     - **DM only:** Samudra is also where the lab is, the place the convoy was taking him.
 - **[[Lucius Fahlo|Lucius]]** – innocent people are being hurt and killed in Samudra.
     - ***Ragna*** "Your question is older than my sight. But I see people suffering in Samudra, and nobody coming to help them."
-- **[[Helt Dagsbrun|Helt]]** – [[Corwin Hale|Corwin]] was headed for Samudra.
-    - ***Ragna*** "The man who slipped through your fingers. He's running for home, for Samudra. Follow that road."
-    - **DM only:** Corwin never makes it back, but the party should come away believing he did. If they press her, she stays with "Samudra" and gives no sign that anything is wrong.
+- **[[Helt Dagsbrun|Helt]]** – where [[Corwin Hale|Corwin]] went. Helt is still holding on to *Mind Spike*, and Ragna taps into his mind to follow the trail more accurately. Everyone watching sees what she sees.
+    - ***Ragna*** "You still have hold of him. Good. Don't let go. Think of where he is, and let me look."
+    - Then read the vision below.
+    - ***Ragna*** (after the vision) "Samudra. That's where your man is."
+    - **DM only:** Corwin isn't in Samudra. He was captured at the settlement, and he's now in the vampire castle right beside the city. The darkness is the moment he was moved. The party should come away believing he made it home, so don't show or mention a castle. If they ask about the darkness, Ragna doesn't know what it was.
     - **DM only:** she doesn't say his name out loud or mention what's under the helmet.
+
+> [!quote] Read aloud (the vision)
+> The tent falls away. You're racing low over snow, following a trail you can feel more than see. Shapes rise out of the white ahead: crooked headstones, row after row of them, and between the graves, figures. They're moving. They're not alive. Then everything goes dark. No sound, no snow, nothing at all. And then, just as suddenly, there's light again, and the smell of salt. Rooftops, docks, a cold gray sea. Samudra.
 
 ---
 
@@ -152,7 +156,8 @@ What each reading leads to:
 
 *To be written.* The settlement is overrun by undead and governed by a necromancer. The starting point is "Next session prep" in [[Session 0]].
 
-- **DM only:** nothing here should hint that Corwin came through. No horse, no fine dark coat, and nobody who mentions him.
+- **Why they'd stop here:** Ragna's vision showed them its cemetery, full of undead, on Corwin's trail.
+- **DM only:** the party can know Corwin passed this way. Nothing here should show that he was captured or taken somewhere.
 
 ---
 
@@ -165,9 +170,9 @@ What each reading leads to:
 
 - **Still open:**
     - How much [[Ragna]] reveals about the castle.
-    - How long Helt can keep tracking Corwin's horse, and what happens if the party chases Corwin instead of going to camp.
+    - How Helt takes part in the celebration while he's doing nothing but concentrating, and who tells him early enough that Ragna can use the trail.
+    - What happens if the party chases Corwin instead of going to camp.
     - Act Two: the settlement, its necromancer and the dungeon.
-    - How Act One leads into Act Two. Ragna's readings point to [[Samudra]], and nothing sends the party to the settlement yet.
     - Act Three: how the session closes.
     - More rumors for the camp.
     - Who gets the cart's supplies. The players may ask Halvard.
