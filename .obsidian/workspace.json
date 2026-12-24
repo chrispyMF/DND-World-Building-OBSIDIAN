@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "-Sessions/Session 0.md",
+                "file": "-Sessions/Session 0 - New Beginnings.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Session 0"
+              "title": "Session 0 - New Beginnings"
             }
           }
         ]
@@ -205,8 +205,8 @@
                 },
                 "id": "ID_1bda2ba83908"
               },
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
             }
           },
           {
@@ -236,19 +236,21 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "publish:Publish changes...": false,
+      "calendarium:Open Calendarium": false,
       "obsidian-git:Open Git source control": false,
-      "print:Print note": false,
-      "calendarium:Open Calendarium": false
+      "print:Print note": false
     }
   },
   "active": "edfdad978ad8ed38",
   "lastOpenFiles": [
-    "Players/DM Only/Lucius Fahlo (DM).md",
+    "-Sessions/Session 1.md",
+    "-Sessions/Session 0 - New Beginnings.md",
     "-Sessions/Session 0 Recap.md",
     "-Sessions/Session 0.md",
+    "-l",
+    "Players/DM Only/Lucius Fahlo (DM).md",
     "Players/DM Only/Helt Dagsbrun (DM).md",
     "Geography/Jor.md",
-    "-Sessions/Session 1.md",
     "Organizations/The Hand of the Divine.md",
     "Players/Helt Dagsbrun.md",
     "Civilizations/Augustinian Oligarchy.md",
@@ -270,7 +272,6 @@
     "People/Ragna.md",
     "People/Halvard Ulfsson.md",
     "People/Corwin Hale.md",
-    "People/Bertram Holloway.md",
     "zUnorganized",
     "People",
     "Organizations",
@@ -278,7 +279,6 @@
     "Geography",
     "Creatures & Beings",
     "Civilizations",
-    "-Sessions",
     "Manor2F.jpg",
     "Manor1F.jpg",
     "ManorFull.jpg",
