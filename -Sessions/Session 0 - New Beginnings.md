@@ -1,0 +1,1 @@
+This session introduces the characters to both each other as well as the new campaign ideas and systems. All characters will start in [[Girand]] and will be spending most if not all of the campaign in one of the three main cities. 
