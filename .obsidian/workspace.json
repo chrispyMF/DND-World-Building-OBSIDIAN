@@ -205,8 +205,8 @@
                 },
                 "id": "ID_1bda2ba83908"
               },
-              "icon": "lucide-ghost",
-              "title": "CALENDARIUM"
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
             }
           },
           {
@@ -236,21 +236,21 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "publish:Publish changes...": false,
-      "calendarium:Open Calendarium": false,
       "obsidian-git:Open Git source control": false,
-      "print:Print note": false
+      "print:Print note": false,
+      "calendarium:Open Calendarium": false
     }
   },
   "active": "edfdad978ad8ed38",
   "lastOpenFiles": [
-    "-Sessions/Session 1.md",
-    "-Sessions/Session 0 - New Beginnings.md",
-    "-Sessions/Session 0 Recap.md",
     "-Sessions/Session 0.md",
     "-l",
+    "-Sessions/Session 0 - New Beginnings.md",
     "Players/DM Only/Lucius Fahlo (DM).md",
+    "-Sessions/Session 0 Recap.md",
     "Players/DM Only/Helt Dagsbrun (DM).md",
     "Geography/Jor.md",
+    "-Sessions/Session 1.md",
     "Organizations/The Hand of the Divine.md",
     "Players/Helt Dagsbrun.md",
     "Civilizations/Augustinian Oligarchy.md",
@@ -271,7 +271,6 @@
     "Players",
     "People/Ragna.md",
     "People/Halvard Ulfsson.md",
-    "People/Corwin Hale.md",
     "zUnorganized",
     "People",
     "Organizations",
