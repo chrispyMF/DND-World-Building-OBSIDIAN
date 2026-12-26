@@ -7,6 +7,8 @@
 
 Meanwhile, [[Lord Severin Lauder]] watches and waits for the city to destroy itself, sending small groups of monsters and spies to speed it up.
 
+The first session is [[Session 0 - New Beginnings]].
+
 ## The factions
 | Faction | What they offer | What's wrong with them |
 |---|---|---|
@@ -36,8 +38,8 @@ Claude's read of the act so far, not canon:
 - [ ] **Complete premise** - nearly. The who, what and where are there. Severin's part in [[The Convergence]] is open.
 - [ ] **Seed question** - not chosen. One candidate: "Is order worth it if someone else decides for you?"
 - [x] **A villain with a persuasive answer** - Severin offers order and good treatment to a city that's failing at both.
-- [ ] **Conflict web** - nearly. Each faction already has its own flawed idea of who should rule. The syndicate still needs a valid reason.
+- [ ] **Conflict web** - nearly. Each faction already has its own flawed idea of who should rule. The syndicate's is that the Bramwells have to be removed at the root.
 - [ ] **A personal stake for every character** - waiting on the player characters. Tie each one to a faction or to what happened to the city.
-- [ ] **A first session that raises the question within the first hour** - not planned yet.
+- [x] **A first session that raises the question within the first hour** - planned in [[Session 0 - New Beginnings]], which opens on a burning at the stake.
 
 Before it starts, make sure the players know and agree to the tone: political, city-based and gray. Don't tell them the seed question.

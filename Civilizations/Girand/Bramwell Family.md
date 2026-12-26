@@ -9,6 +9,10 @@ A vampiric invasion forced the shutdown of the mines in the area. That left the 
 - **Their side:** the city was theirs, and the invasion is what shut the mines.
 - **The downside:** they're the ones who put all those families out of work.
 
+## Family members
+- [[Linnea Bramwell]], a younger daughter.
+    - **DM only:** she's a sorcerer. The family knows and keeps it quiet to hold on to some respect, since people with magic aren't well respected.
+
 ## Connections
 - The Vaelens ([[Elator Vaelen]] and [[Nerira Vaelen]]) were very friendly with them before [[The Rift]].
 

@@ -15,6 +15,11 @@ The order hunts evil, and it has learned from what happened to Saint Cinder. Its
 - **Their side:** they fight the vampires, and both generations are trying to keep people safe.
 - **The downside:** the elders' caution has cost lives, and the younger generation's haste risks repeating what was done to Saint Cinder.
 
+## In the first session
+**DM only:** planned for [[Session 0 - New Beginnings]], not played yet.
+- The order feuds in public over whether to burn [[Linnea Bramwell]] at the stake.
+- That night the young Brands put on a theatrical witch hunt in the city center. [[Tobias Ashe]], who was about to burn her, disappears in a purple flash, leaving a glowing purple scar on the ground.
+
 ## Ideas (not canon)
 Suggested by Claude, not confirmed:
 - Initiates press a palm to the sacred flame and carry the scar, their "brand", for life.
